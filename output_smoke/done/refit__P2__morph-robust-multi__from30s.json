@@ -1,0 +1,9 @@
+{
+ "job": "refit/P2/morph-robust-multi/from30s",
+ "results_version": "rebuild-v1",
+ "session": "20261204_070003",
+ "share": "ALL",
+ "machine": "aidev",
+ "gpu": "Tesla P40",
+ "utc": "2026-12-04T07:20:50+00:00"
+}

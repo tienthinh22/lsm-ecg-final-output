@@ -1,0 +1,111 @@
+{
+ "segments": 4,
+ "segment_ms": 250.0,
+ "train": 40,
+ "test": 20,
+ "seeds": {
+  "2026": {
+   "on": {
+    "accuracy_per_segment_oldest_first": [
+     0.55,
+     0.5,
+     0.55,
+     0.6
+    ],
+    "rate_hz": 30.712716049382717
+   },
+   "off": {
+    "accuracy_per_segment_oldest_first": [
+     0.4,
+     0.7,
+     0.65,
+     0.9
+    ],
+    "rate_hz": 0.23148148148148148
+   }
+  },
+  "69": {
+   "on": {
+    "accuracy_per_segment_oldest_first": [
+     0.55,
+     0.4,
+     0.6,
+     1.0
+    ],
+    "rate_hz": 30.513703703703705
+   },
+   "off": {
+    "accuracy_per_segment_oldest_first": [
+     0.75,
+     0.9,
+     0.75,
+     0.95
+    ],
+    "rate_hz": 0.15950617283950616
+   }
+  }
+ },
+ "maass_scale": {
+  "2026": {
+   "g": 4.83286393763682,
+   "input_size": 0.12,
+   "on": {
+    "accuracy_per_segment_oldest_first": [
+     0.45,
+     0.5,
+     0.75,
+     1.0
+    ],
+    "rate_hz": 5.207530864197531
+   },
+   "off": {
+    "accuracy_per_segment_oldest_first": [
+     0.55,
+     0.5,
+     0.65,
+     0.9
+    ],
+    "rate_hz": 2.602222222222222
+   }
+  },
+  "69": {
+   "g": 4.852865690499893,
+   "input_size": 0.12,
+   "on": {
+    "accuracy_per_segment_oldest_first": [
+     0.45,
+     0.65,
+     0.45,
+     0.9
+    ],
+    "rate_hz": 4.938271604938271
+   },
+   "off": {
+    "accuracy_per_segment_oldest_first": [
+     0.2,
+     0.9,
+     0.55,
+     1.0
+    ],
+    "rate_hz": 2.2461728395061726
+   }
+  }
+ },
+ "m1_settings": {
+  "2026": {
+   "g": 100.0,
+   "input_size": 0.0058567738565946876,
+   "target_rate_hz": 30.835482603815937,
+   "template_rate_hz": 1.534796936305157,
+   "bisection_rate_hz": 31.19675925925926
+  },
+  "69": {
+   "g": 100.0,
+   "input_size": 0.0058567738565946876,
+   "target_rate_hz": 31.047718855218854,
+   "template_rate_hz": 1.4768695938819993,
+   "bisection_rate_hz": 30.994907407407407
+  }
+ },
+ "front_end": "median-robust-multi"
+}

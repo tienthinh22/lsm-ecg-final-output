@@ -1,0 +1,111 @@
+{
+ "segments": 4,
+ "segment_ms": 250.0,
+ "train": 40,
+ "test": 20,
+ "seeds": {
+  "2026": {
+   "on": {
+    "accuracy_per_segment_oldest_first": [
+     0.45,
+     0.3,
+     0.55,
+     0.95
+    ],
+    "rate_hz": 2.5596296296296295
+   },
+   "off": {
+    "accuracy_per_segment_oldest_first": [
+     0.65,
+     0.55,
+     0.3,
+     1.0
+    ],
+    "rate_hz": 2.5
+   }
+  },
+  "69": {
+   "on": {
+    "accuracy_per_segment_oldest_first": [
+     0.5,
+     0.45,
+     0.5,
+     0.95
+    ],
+    "rate_hz": 2.5044444444444443
+   },
+   "off": {
+    "accuracy_per_segment_oldest_first": [
+     0.35,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "rate_hz": 2.471111111111111
+   }
+  }
+ },
+ "maass_scale": {
+  "2026": {
+   "g": 4.83286393763682,
+   "input_size": 0.12,
+   "on": {
+    "accuracy_per_segment_oldest_first": [
+     0.45,
+     0.5,
+     0.75,
+     1.0
+    ],
+    "rate_hz": 5.207530864197531
+   },
+   "off": {
+    "accuracy_per_segment_oldest_first": [
+     0.55,
+     0.5,
+     0.65,
+     0.9
+    ],
+    "rate_hz": 2.602222222222222
+   }
+  },
+  "69": {
+   "g": 4.852865690499893,
+   "input_size": 0.12,
+   "on": {
+    "accuracy_per_segment_oldest_first": [
+     0.45,
+     0.65,
+     0.45,
+     0.9
+    ],
+    "rate_hz": 4.938271604938271
+   },
+   "off": {
+    "accuracy_per_segment_oldest_first": [
+     0.2,
+     0.9,
+     0.55,
+     1.0
+    ],
+    "rate_hz": 2.2461728395061726
+   }
+  }
+ },
+ "m1_settings": {
+  "2026": {
+   "g": 0.21428571428571427,
+   "input_size": 0.005985020504366086,
+   "target_rate_hz": 2.5870089786756454,
+   "template_rate_hz": 2.6036147242875574,
+   "bisection_rate_hz": 2.5703703703703704
+  },
+  "69": {
+   "g": 0.21428571428571427,
+   "input_size": 0.005985020504366086,
+   "target_rate_hz": 2.4655162738496075,
+   "template_rate_hz": 2.6036147242875574,
+   "bisection_rate_hz": 2.4805555555555556
+  }
+ },
+ "front_end": "morph-robust-multi"
+}

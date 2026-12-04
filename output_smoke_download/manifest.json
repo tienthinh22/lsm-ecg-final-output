@@ -1,0 +1,14 @@
+{
+ "kind": "lsm_ecg_rebuild",
+ "smoke": true,
+ "results_version": "rebuild-v1",
+ "sessions": [
+  {
+   "session": "20261204_070003",
+   "mode": "SMOKE",
+   "share": "ALL",
+   "merge_dirs": [],
+   "device": "Tesla P40"
+  }
+ ]
+}

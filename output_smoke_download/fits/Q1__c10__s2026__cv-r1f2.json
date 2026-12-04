@@ -1,0 +1,57 @@
+{
+ "fit": "Q1__c10__s2026__cv-r1f2",
+ "row": "Q1",
+ "config": 10,
+ "seed": 2026,
+ "train": "cv-r1f2",
+ "front_end": "morph-robust-latency",
+ "readout": "lr",
+ "n_train": 2426,
+ "eval_set": "DS1",
+ "n_eval": 941,
+ "metrics": {
+  "accuracy": 0.869287991498406,
+  "macro_f1": 0.424718339130625,
+  "macro_recall": 0.43024779771767724,
+  "macro_precision": 0.42070086630861986,
+  "n": 941,
+  "confusion_matrix": [
+   [
+    787,
+    5,
+    66
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    48,
+    4,
+    31
+   ]
+  ],
+  "f1_N": 0.9297105729474305,
+  "recall_N": 0.9172494172494172,
+  "precision_N": 0.9425149700598803,
+  "specificity_N": 0.42168674698795183,
+  "support_N": 858,
+  "f1_SVEB": 0.0,
+  "recall_SVEB": 0.0,
+  "precision_SVEB": 0.0,
+  "specificity_SVEB": 0.9904357066950054,
+  "support_SVEB": 0,
+  "f1_VEB": 0.34444444444444444,
+  "recall_VEB": 0.37349397590361444,
+  "precision_VEB": 0.31958762886597936,
+  "specificity_VEB": 0.9230769230769231,
+  "support_VEB": 83
+ },
+ "fit_seconds": 1.7295494079589844,
+ "results_version": "rebuild-v1",
+ "session": "20261204_070003",
+ "share": "ALL",
+ "machine": "aidev",
+ "gpu": "Tesla P40"
+}

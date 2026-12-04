@@ -1,0 +1,9 @@
+{
+ "job": "B1/median-robust-multi/cv-r1f3",
+ "results_version": "rebuild-v1",
+ "session": "20261204_070003",
+ "share": "ALL",
+ "machine": "aidev",
+ "gpu": "Tesla P40",
+ "utc": "2026-12-04T07:05:38+00:00"
+}

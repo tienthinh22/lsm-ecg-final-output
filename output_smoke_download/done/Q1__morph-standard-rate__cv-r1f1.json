@@ -1,0 +1,9 @@
+{
+ "job": "Q1/morph-standard-rate/cv-r1f1",
+ "results_version": "rebuild-v1",
+ "session": "20261204_070003",
+ "share": "ALL",
+ "machine": "aidev",
+ "gpu": "Tesla P40",
+ "utc": "2026-12-04T07:13:35+00:00"
+}

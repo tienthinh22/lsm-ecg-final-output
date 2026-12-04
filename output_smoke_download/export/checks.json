@@ -1,0 +1,221 @@
+{
+ "check_ALL": {
+  "frontends_vs_authors": {
+   "ok": true,
+   "session": "20261204_070003",
+   "beats": 200,
+   "morph-robust-latency/final": "same",
+   "morph-robust-latency/cv-r1f1": "same",
+   "morph-robust-multi/final": "same",
+   "morph-robust-multi/cv-r1f1": "same",
+   "median-standard-multi/final": "same",
+   "median-standard-multi/cv-r1f1": "same",
+   "median-robust-multi/final": "same",
+   "median-robust-multi/cv-r1f1": "same"
+  },
+  "encoding_alignment_morph": {
+   "ok": true,
+   "session": "20261204_070003",
+   "final/DS1": "0 of 3000 beats differ",
+   "final/DS2": "0 of 3000 beats differ",
+   "cv-r1f1/DS1": "0 of 3000 beats differ"
+  },
+  "controls_without_connections": {
+   "ok": true,
+   "session": "20261204_070003",
+   "paper": "parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True",
+   "maass": "parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True"
+  },
+  "picks_hand_example": {
+   "ok": true,
+   "session": "20261204_070003",
+   "pick_a": 11,
+   "pick_b": 3
+  },
+  "brian2_paper_liquid": {
+   "ok": true,
+   "session": "20261204_070003",
+   "beats": 6,
+   "spikes": 27125,
+   "worst_open_loop_diff": 1.7763568394002505e-15,
+   "closed_loop_identical": true
+  },
+  "fast_path": {
+   "ok": true,
+   "session": "20261204_070003",
+   "paper": true,
+   "maass": true
+  },
+  "folds_and_order_match_authors": {
+   "ok": null,
+   "session": "20261204_070003"
+  },
+  "class_counts_table_3_2": {
+   "ok": null,
+   "session": "20261204_070003",
+   "DS1": [
+    3141,
+    13,
+    213
+   ],
+   "DS2": [
+    2916,
+    87,
+    208
+   ]
+  },
+  "end_of_record": {
+   "ok": true,
+   "session": "20261204_070003",
+   "steps_after_end": 700
+  },
+  "encoding_alignment_median": {
+   "ok": true,
+   "session": "20261204_070003",
+   "final/DS1": "0 of 3000 beats differ",
+   "final/DS2": "0 of 3000 beats differ",
+   "cv-r1f1/DS1": "0 of 3000 beats differ"
+  },
+  "window_alignment_morph": {
+   "ok": true,
+   "session": "20261204_070003",
+   "beats": 300,
+   "differ": 0
+  },
+  "window_alignment_median": {
+   "ok": true,
+   "session": "20261204_070003",
+   "beats": 300,
+   "differ": 0
+  },
+  "segments_vs_one_run": {
+   "ok": true,
+   "session": "20261204_070003",
+   "beats": 280,
+   "differ": 0
+  },
+  "brian2_maass_liquid": {
+   "ok": true,
+   "session": "20261204_070003",
+   "beats": 3,
+   "spikes": 764,
+   "g": 0.21428571428571427,
+   "input_size": 0.005985020504366086,
+   "calibrated": true,
+   "n_sub": 4,
+   "worst_open_loop_diff": 5.551115123125783e-15,
+   "closed_loop_identical": true
+  },
+  "bits_32_vs_64": {
+   "ok": null,
+   "report": true,
+   "session": "20261204_070003",
+   "paper_u": 8.746423523220415e-07,
+   "paper_I1": 3.2782554626464844e-07,
+   "maass_u": 1.5868949153619027e-06,
+   "maass_I1": 6.103113954969083e-08,
+   "maass_I2": 1.447897794335743e-09,
+   "maass_I3": 6.686298403835167e-09,
+   "maass_R": 2.6219099858337813e-05,
+   "maass_q": 1.5638863757827526e-05,
+   "paper_spike_flips": 0,
+   "maass_spike_flips": 0
+  }
+ },
+ "env_ALL": {
+  "python": "3.13.13",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.1.3",
+  "host": "aidev",
+  "device": "cuda",
+  "cpus": 38,
+  "sklearn": "1.7.2",
+  "scipy": "1.14.1",
+  "pandas": "2.2.3",
+  "wfdb": "4.3.1",
+  "snntorch": "0.9.4",
+  "brian2": "2.10.1",
+  "gpu": "Tesla P40",
+  "gpu_mem_gb": 24.0,
+  "cuda": "12.6",
+  "mode": "SMOKE",
+  "share": "ALL",
+  "session": "20261204_070003",
+  "settings": {
+   "INPUT_DIRECTORY": "~/lsm_ecg/mitdb-1.0.0/mit-bih-arrhythmia-database-1.0.0",
+   "WORK_DIRECTORY": "~/lsm_ecg/output",
+   "SCRATCH_DIRECTORY": null,
+   "MODE": "SMOKE",
+   "SELF_TEST": true,
+   "SHARE": "ALL",
+   "GPU": "ALL",
+   "MERGE_DIRECTORIES": [],
+   "DOWNLOAD_DIRECTORY": null,
+   "SESSION_BUDGET_HOUR": 240,
+   "DISK_LIMIT_GB": 700,
+   "LIQUID_RANDOM_SEEDS": [
+    2026,
+    69,
+    420
+   ],
+   "STREAM_CONFIGURATIONS": [
+    11,
+    12,
+    23,
+    24
+   ],
+   "DROP_SECONDS": 30,
+   "OTHER_CUTOFFS": [
+    10,
+    20,
+    60
+   ],
+   "STACK_SEEDS": true,
+   "CHUNK_RECORDS": true,
+   "CHUNK_PIECE_COUNT": 5,
+   "CHUNK_WARMUP_SECONDS": 60,
+   "STREAM_BLOCK_STEPS": 8192,
+   "FIT_THREAD_COUNT": 17,
+   "MAX_PENDING_FIT_COUNT": 32,
+   "SIMULATION_BATCH_COUNT": 2048,
+   "SMOKE_SECONDS": 120,
+   "SMOKE_PER_BEAT_CONFIGURATIONS": [
+    1,
+    10,
+    11,
+    12,
+    17,
+    23,
+    24
+   ],
+   "BENCHMARK_SECONDS": 300
+  },
+  "data_checks": {
+   "class_counts": {
+    "DS1": [
+     3141,
+     13,
+     213
+    ],
+    "DS2": [
+     2916,
+     87,
+     208
+    ]
+   },
+   "expected_counts": {
+    "DS1": [
+     45827,
+     943,
+     3787
+    ],
+    "DS2": [
+     44216,
+     1837,
+     3219
+    ]
+   },
+   "folds_match_authors": null
+  }
+ }
+}

@@ -5,9 +5,9 @@
  "input_neuron_rate_at_maass_size_hz": 132.39200334842664,
  "input_scale_maass": 0.12,
  "g": {
-  "2026": 3.0,
-  "69": 3.0,
-  "420": 3.0
+  "2026": 7.142857142857143,
+  "69": 7.142857142857143,
+  "420": 7.142857142857143
  },
  "best_g": 10.0,
  "sweep": [
@@ -744,5 +744,5 @@
  ],
  "front_end": "median-standard-latency",
  "percentiles": null,
- "seconds": 133.90551233291626
+ "seconds": 133.6422278881073
 }

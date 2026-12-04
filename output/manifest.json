@@ -9,6 +9,27 @@
    "share": "ALL",
    "merge_dirs": [],
    "device": "NVIDIA GeForce RTX 3090"
+  },
+  {
+   "session": "20261204_064317",
+   "mode": "BENCHMARK",
+   "share": "ALL",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
+  },
+  {
+   "session": "20261204_071522",
+   "mode": "BENCHMARK",
+   "share": "ALL",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
+  },
+  {
+   "session": "20261204_072530",
+   "mode": "BENCHMARK",
+   "share": "ALL",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
   }
  ]
 }

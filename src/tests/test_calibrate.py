@@ -23,8 +23,8 @@ def silentLog(message):
 
 
 def testChooseGainRule():
-    """3.4: largest mean difference wins; a g whose mean lies within the best g's range over the seeds is tied; the
-    smallest tied g is taken; g = 0 is measured but never chosen."""
+    """3.4: largest mean difference wins; a g whose mean is at least the best mean minus its standard error over the
+    seeds is tied; the smallest tied g is taken; g = 0 is measured but never chosen."""
     gapsOfGain = {
         0.0: [9, 9, 9],
         0.1: [1, 2, 3],
@@ -34,12 +34,11 @@ def testChooseGainRule():
         30.0: [6.9, 7.0, 7.1]
     }
     chosen, best = calibrate.chooseGain(gapsOfGain)
-    assert best == 30.0 and chosen == 30.0                          # 30's range is 6.9..7.1: only itself
+    assert best == 30.0 and chosen == 30.0                          # 30: mean 7.0, standard error 0.06: only itself
     gapsOfGain[30.0] = [2, 2, 2]
-    assert calibrate.chooseGain(gapsOfGain) == (1.0, 3.0)           # 3 best (mean 6, range 5..7); 1 has mean 5: tied
-    gapsOfGain[0.3] = [5, 5, 5.3]
-    assert calibrate.chooseGain(gapsOfGain) == (0.3, 3.0)
-
+    assert calibrate.chooseGain(gapsOfGain) == (3.0, 3.0)           # 3 best: mean 6, standard error 0.58; 1 not tied
+    gapsOfGain[0.3] = [5.5, 5.5, 5.8]
+    assert calibrate.chooseGain(gapsOfGain) == (0.3, 3.0)           # mean 5.6 >= 6 - 0.58: tied, and smaller
 
 def testGainGrid(monkeypatch):
     """3.4: the coarse grid, then g* x 1.4^k, k = -3..3 around the best (FULL); the rule on the whole table."""

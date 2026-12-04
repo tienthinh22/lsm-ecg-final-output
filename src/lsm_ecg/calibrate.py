@@ -213,17 +213,17 @@ def rankMeasure(liquids, gains, inputSize, sets, settings, device, maximumRows =
             }
     return measureOfPair
 
-
 def chooseGain(gapsOfGain):
-    """gapsOfGain: {g: [gap of each seed]}. Among g > 0: the largest mean gap wins; a g whose mean lies within the
-    best g's range over the seeds is tied with it, and the smallest tied g is taken (3.4). Returns (chosen, best)."""
+    """gapsOfGain: {g: [gap of each seed]}. Among g > 0: the largest mean gap wins; a g whose mean is at least the
+    best mean minus its standard error over the seeds is tied with it (the one-standard-error rule), and the smallest
+    tied g is taken (3.4). Returns (chosen, best)."""
     candidates = sorted(gain for gain in gapsOfGain if gain > 0)
     meanOfGain = {gain: float(numpy.mean(gapsOfGain[gain])) for gain in candidates}
     best = max(candidates, key = lambda gain: (meanOfGain[gain], -gain))
-    low, high = min(gapsOfGain[best]), max(gapsOfGain[best])
-    tolerance = 1e-12 * max(1.0, abs(low), abs(high))
-    return min(gain for gain in candidates if low - tolerance <= meanOfGain[gain] <= high + tolerance), best
-
+    bestGaps = numpy.asarray(gapsOfGain[best], numpy.float64)
+    standardError = float(bestGaps.std(ddof = 1) / numpy.sqrt(len(bestGaps))) if len(bestGaps) > 1 else 0.0
+    threshold = meanOfGain[best] - standardError - 1e-12 * max(1.0, abs(meanOfGain[best]))
+    return min(gain for gain in candidates if meanOfGain[gain] >= threshold), best
 
 def gainSweep(liquids, inputSize, sets, settings, device, log = print):
     """The grid 0, 0.1, 0.3, 1, 3, ..., 1000 (SMOKE: fewer), then g* x 1.4^k (k = -3..3) around the best g*."""

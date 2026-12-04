@@ -1,0 +1,14 @@
+{
+ "kind": "lsm_ecg_rebuild",
+ "smoke": false,
+ "results_version": "rebuild-v1",
+ "sessions": [
+  {
+   "session": "20261204_062906",
+   "mode": "BENCHMARK",
+   "share": "ALL",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
+  }
+ ]
+}

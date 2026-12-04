@@ -3,3 +3,12 @@ lsm_ecg_final.ipynb
 mitdb-1.0.0/
 pytest.log
 venv/
+output*/scratch/
+output*/claims/
+output*/states/
+output*/fits/*.npz
+output*/liquids/**/*.pkl
+output*/liquids/**/*.npz
+__pycache__/
+.pytest_cache/
+*_executed.ipynb

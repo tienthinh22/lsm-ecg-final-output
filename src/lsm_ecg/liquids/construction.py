@@ -1,0 +1,211 @@
+"""The two liquids (3.4, Table 3.5) and their controls without internal connections (3.7)."""
+import contextlib
+import dataclasses
+
+import numpy
+import torch
+
+from lsm_ecg.config import config
+from lsm_ecg import utilities
+from lsm_ecg.liquids.gamma_shape_scale import GammaShapeScale
+from lsm_ecg.liquids.liquid import Liquid
+
+
+def synapseTypesOf(isExcitatory):
+    presynapticExcitatory, postsynapticExcitatory = isExcitatory[:, None], isExcitatory[None, :]
+    return numpy.where(
+        presynapticExcitatory & postsynapticExcitatory,
+        0,
+        numpy.where(
+            presynapticExcitatory & ~postsynapticExcitatory,
+            1,
+            numpy.where(~presynapticExcitatory & postsynapticExcitatory, 2, 3)
+        )
+    )
+
+
+def sortedSynapses(weightsOrConnections, types):
+    """Indices of the nonzero entries, sorted by type, then presynaptic, then postsynaptic neuron."""
+    presynapticNeurons, postsynapticNeurons = numpy.nonzero(weightsOrConnections)
+    order = numpy.lexsort((postsynapticNeurons, presynapticNeurons, types[presynapticNeurons, postsynapticNeurons]))
+    return presynapticNeurons[order], postsynapticNeurons[order]
+
+
+def withoutConnections(liquid):
+    """The same liquid with its internal connections removed: same neurons, input wiring and weights (3.7)."""
+    noIndices = numpy.zeros(0, numpy.int64)
+    noValues = numpy.zeros(0)
+    dynamic = liquid.utilisations is not None
+    return dataclasses.replace(
+        liquid,
+        presynapticNeurons = noIndices,
+        postsynapticNeurons = noIndices.copy(),
+        synapseTypes = noIndices.copy(),
+        weights = noValues,
+        utilisations = noValues.copy() if dynamic else None,
+        depressionMilliseconds = noValues.copy() if dynamic else None,
+        facilitationMilliseconds = noValues.copy() if dynamic else None,
+        metadata = {**liquid.metadata, "connections": False}
+    )
+
+
+# ---------------------------------------------------------------- the liquid of [1]
+@contextlib.contextmanager
+def gammaAsDescribed():
+    """Correction 1 (3.4) while the authors' class builds a liquid: their Gamma read with a scale, mean mu."""
+    original = torch.distributions.Gamma
+    torch.distributions.Gamma = GammaShapeScale
+    try:
+        yield
+    finally:
+        torch.distributions.Gamma = original
+
+
+def paperLiquid(authorsCode, inputChannels, inputActivity, seed):
+    """The liquid of [1], built by the authors' class (LiquidStateMachine3D, commit 02e45c4) on the CPU with
+    corrections 1 and 2 (3.4, 3.9): recurrent weights Gamma with mean mu (type means 0.020, 0.025, 0.050, 0.040),
+    and the input size mu_in = I_target / (A_in P_in) with A_in measured on the split's training beats."""
+    parameters = config.PAPER_LIQUID
+    inputWeightMean = config.TARGET_INPUT / (inputActivity * parameters["inputProbability"])
+    authorsCode.seedEverything(seed, deterministic = False)
+    with gammaAsDescribed():
+        authorsLiquid = authorsCode.crossValidationScript.LiquidStateMachine3D(
+            inputChannels,
+            parameters["inputProbability"],
+            inputWeightMean,
+            parameters["betaExcitatory"],
+            parameters["betaInhibitory"],
+            list(parameters["dimensions"]),
+            parameters["excitatoryFraction"],
+            1.0,
+            config.PER_BEAT_STEPS,
+            {
+                "exc_exc": parameters["connectionScale"]["EE"],
+                "exc_inh": parameters["connectionScale"]["EI"],
+                "inh_exc": parameters["connectionScale"]["IE"],
+                "inh_inh": parameters["connectionScale"]["II"]
+            },
+            parameters["lambda"],
+            1,
+            numpy.array([parameters["meanWeight"][synapseType] for synapseType in config.SYNAPSE_TYPES]),
+            1,
+            0.01,
+            torch.device("cpu")
+        )
+    recurrentWeights = authorsLiquid.rsv_weights.double().numpy()
+    isExcitatory = authorsLiquid.is_excit.numpy().astype(bool)
+    types = synapseTypesOf(isExcitatory)
+    presynapticNeurons, postsynapticNeurons = sortedSynapses(recurrentWeights, types)
+    return Liquid(
+        kind = "paper",
+        isExcitatory = isExcitatory,
+        positions = authorsLiquid.coords.numpy().astype(numpy.float64),
+        inputWeights = authorsLiquid.input_rsv_weights.double().numpy(),
+        presynapticNeurons = presynapticNeurons,
+        postsynapticNeurons = postsynapticNeurons,
+        synapseTypes = types[presynapticNeurons, postsynapticNeurons],
+        weights = recurrentWeights[presynapticNeurons, postsynapticNeurons],
+        metadata = {"seed": int(seed), "inputActivity": float(inputActivity), "inputWeightMean": float(inputWeightMean)}
+    )
+
+
+def paperBeta(liquid):
+    return numpy.where(
+        liquid.isExcitatory,
+        config.PAPER_LIQUID["betaExcitatory"],
+        config.PAPER_LIQUID["betaInhibitory"]
+    )
+
+
+def paperDenseWeights(liquid):
+    """The recurrent weights as a dense (pre, post) matrix."""
+    recurrentWeights = numpy.zeros((liquid.neuronCount, liquid.neuronCount))
+    recurrentWeights[liquid.presynapticNeurons, liquid.postsynapticNeurons] = liquid.weights
+    return recurrentWeights
+
+
+# ---------------------------------------------------------------- Maass's liquid
+def dynamicParameter(normalGenerator, uniformGenerator, types, meanOfType, capAtOne):
+    """U, D or F for every pair: Normal(mean, 0.5 mean); a draw at or below 0 is redrawn uniformly on (0, 2 mean);
+    U at most 1."""
+    means = numpy.array([meanOfType[synapseType] for synapseType in config.SYNAPSE_TYPES])[types]
+    values = means + config.MAASS_LIQUID["dynamicSpread"] * means * normalGenerator.standard_normal(types.shape)
+    values = numpy.where(values <= 0, uniformGenerator.random(types.shape) * 2 * means, values)
+    return numpy.minimum(values, 1.0) if capAtOne else values
+
+
+def maassLiquid(seed, inputChannels = config.MULTITHRESHOLD_LEVELS):
+    """Maass's liquid (Table 3.5, [5]), on the CPU from the seed (independent random streams, so the 1-channel and
+    the 200-channel version of a seed share every recurrent synapse). 135 neurons on 15 x 3 x 3, 80% excitatory;
+    connections C exp(-(d / 2)^2), no self-connections; weights Gamma(shape 1) around Maass's type values, with
+    E->E at 0.020 at g = 1 (config.MAASS_BASE_WEIGHT); U, D, F with a 50% spread; 30% of the neurons receive every
+    input channel (base weights Gamma(shape 1), mean 1 onto E and 0.5 onto I neurons, Maass's 18 / 9 nA)."""
+    parameters = config.MAASS_LIQUID
+    neuronCount = int(numpy.prod(parameters["dimensions"]))
+    generatorOfStream = {stream: numpy.random.default_rng([seed, stream]) for stream in (1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12)}
+    isExcitatory = numpy.zeros(neuronCount, bool)
+    isExcitatory[generatorOfStream[1].permutation(neuronCount)[:int(neuronCount * parameters["excitatoryFraction"])]] = True
+    positions = numpy.stack(
+        numpy.meshgrid(*[numpy.arange(size) for size in parameters["dimensions"]], indexing = "ij"),
+        -1
+    ).reshape(-1, 3).astype(numpy.float64)
+    types = synapseTypesOf(isExcitatory)
+    distances = numpy.sqrt(((positions[:, None, :] - positions[None, :, :]) ** 2).sum(-1))
+    probabilities = numpy.clip(
+        numpy.array([parameters["connectionScale"][synapseType] for synapseType in config.SYNAPSE_TYPES])[types]
+        * numpy.exp(-(distances / parameters["lambda"]) ** 2),
+        0,
+        1
+    )
+    connections = generatorOfStream[2].random((neuronCount, neuronCount)) < probabilities
+    numpy.fill_diagonal(connections, False)
+    weightMagnitudes = (
+        generatorOfStream[3].standard_exponential((neuronCount, neuronCount))
+        * numpy.array([config.MAASS_BASE_WEIGHT[synapseType] for synapseType in config.SYNAPSE_TYPES])[types]
+    )
+    signedWeights = numpy.where(isExcitatory[:, None], weightMagnitudes, -weightMagnitudes)
+    presynapticNeurons, postsynapticNeurons = sortedSynapses(connections, types)
+    utilisations = dynamicParameter(generatorOfStream[4], generatorOfStream[5], types, parameters["utilisation"], True)
+    depressionMilliseconds = dynamicParameter(
+        generatorOfStream[6],
+        generatorOfStream[7],
+        types,
+        {synapseType: value * 1000 for synapseType, value in parameters["depressionSeconds"].items()},
+        False
+    )
+    facilitationMilliseconds = dynamicParameter(
+        generatorOfStream[8],
+        generatorOfStream[9],
+        types,
+        {synapseType: value * 1000 for synapseType, value in parameters["facilitationSeconds"].items()},
+        False
+    )
+    inputNeuronCount = utilities.roundHalfUp(parameters["inputFraction"] * neuronCount)
+    isInputNeuron = numpy.zeros(neuronCount, bool)
+    isInputNeuron[generatorOfStream[12].permutation(neuronCount)[:inputNeuronCount]] = True
+    inputWeightMeans = numpy.where(isExcitatory, 1.0, config.MAASS_INHIBITORY_INPUT_RATIO)
+    inputWeights = (
+        generatorOfStream[11].standard_exponential((inputChannels, neuronCount))
+        * inputWeightMeans[None, :] * isInputNeuron[None, :]
+    )
+    weights = signedWeights[presynapticNeurons, postsynapticNeurons]
+    isExcitatoryToExcitatory = types[presynapticNeurons, postsynapticNeurons] == 0
+    return Liquid(
+        kind = "maass",
+        isExcitatory = isExcitatory,
+        positions = positions,
+        inputWeights = inputWeights,
+        presynapticNeurons = presynapticNeurons,
+        postsynapticNeurons = postsynapticNeurons,
+        synapseTypes = types[presynapticNeurons, postsynapticNeurons],
+        weights = weights,
+        utilisations = utilisations[presynapticNeurons, postsynapticNeurons],
+        depressionMilliseconds = depressionMilliseconds[presynapticNeurons, postsynapticNeurons],
+        facilitationMilliseconds = facilitationMilliseconds[presynapticNeurons, postsynapticNeurons],
+        metadata = {
+            "seed": int(seed),
+            "maassGain": float(
+                config.MAASS_FIRST_SPIKE_PUSH["EE"] / numpy.abs(weights[isExcitatoryToExcitatory]).mean()
+            )
+        }
+    )

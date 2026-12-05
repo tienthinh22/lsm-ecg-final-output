@@ -540,3 +540,19 @@
 [08:10:06]     Q1 median-robust-multi cv-r2f3 seed 69: 3.25 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 562 s
 [08:10:06]     Q1 median-robust-multi cv-r2f3 seed 420: 3.41 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 562 s
 [08:10:07] == job Q1/median-robust-multi/cv-r3f2
+[08:10:36]     fit Q1__c23__s69__cv-r2f3: macro F1 0.5284, SVEB F1 0.363, VEB F1 0.264
+[08:10:37]     fit Q1__c23__s2026__cv-r2f3: macro F1 0.5460, SVEB F1 0.396, VEB F1 0.285
+[08:10:37]     fit Q1__c23__s420__cv-r2f3: macro F1 0.5678, SVEB F1 0.400, VEB F1 0.345
+[08:11:03]     fit Q1__c24__s420__cv-r2f3: macro F1 0.5448, SVEB F1 0.338, VEB F1 0.341
+[08:11:03]     fit Q1__c24__s2026__cv-r2f3: macro F1 0.5540, SVEB F1 0.408, VEB F1 0.294
+[08:11:03]     fit Q1__c24__s69__cv-r2f3: macro F1 0.5229, SVEB F1 0.357, VEB F1 0.252
+[08:19:30]     Q1 median-robust-multi cv-r3f2 seed 2026: 3.41 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 563 s
+[08:19:30]     Q1 median-robust-multi cv-r3f2 seed 69: 3.28 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 563 s
+[08:19:30]     Q1 median-robust-multi cv-r3f2 seed 420: 3.43 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 563 s
+[08:19:30] == job Q1/median-robust-rate/cv-r1f1
+[08:20:02]     fit Q1__c23__s2026__cv-r3f2: macro F1 0.5161, SVEB F1 0.107, VEB F1 0.464
+[08:20:02]     fit Q1__c23__s420__cv-r3f2: macro F1 0.4856, SVEB F1 0.050, VEB F1 0.430
+[08:20:03]     fit Q1__c23__s69__cv-r3f2: macro F1 0.5166, SVEB F1 0.108, VEB F1 0.462
+[08:20:31]     fit Q1__c24__s420__cv-r3f2: macro F1 0.4867, SVEB F1 0.049, VEB F1 0.433
+[08:20:31]     fit Q1__c24__s69__cv-r3f2: macro F1 0.5164, SVEB F1 0.108, VEB F1 0.462
+[08:20:31]     fit Q1__c24__s2026__cv-r3f2: macro F1 0.5160, SVEB F1 0.107, VEB F1 0.464

@@ -535,3 +535,69 @@
 [06:40:18]     fit M1__c23__s420__cv-r3f4: macro F1 0.5791, SVEB F1 0.014, VEB F1 0.774
 [06:40:19]     fit M1__c23__s69__cv-r3f4: macro F1 0.5707, SVEB F1 0.010, VEB F1 0.758
 [06:40:19]     fit M1__c23__s2026__cv-r3f4: macro F1 0.5760, SVEB F1 0.009, VEB F1 0.773
+[06:40:44]     fit M1__c24__s420__cv-r3f4: macro F1 0.5776, SVEB F1 0.014, VEB F1 0.771
+[06:40:44]     fit M1__c24__s2026__cv-r3f4: macro F1 0.5744, SVEB F1 0.011, VEB F1 0.766
+[06:40:44]     fit M1__c24__s69__cv-r3f4: macro F1 0.5710, SVEB F1 0.010, VEB F1 0.757
+[06:52:17]     M1 morph-robust-multi cv-r1f3 seed 2026: 2.91 Hz on DS1, silent 0.35, 747 s
+[06:52:17]     M1 morph-robust-multi cv-r1f3 seed 69: 2.83 Hz on DS1, silent 0.38, 747 s
+[06:52:17]     M1 morph-robust-multi cv-r1f3 seed 420: 2.78 Hz on DS1, silent 0.37, 747 s
+[06:52:18] == job M1/morph-robust-multi/cv-r2f2
+[06:52:18]     M1 morph-robust-multi cv-r2f2: seeds [2026, 69, 420], stacked True, pieces 5
+[06:52:46]     fit M1__c11__s69__cv-r1f3: macro F1 0.5210, SVEB F1 0.039, VEB F1 0.593
+[06:52:46]     fit M1__c11__s2026__cv-r1f3: macro F1 0.5364, SVEB F1 0.050, VEB F1 0.616
+[06:52:46]     fit M1__c11__s420__cv-r1f3: macro F1 0.5356, SVEB F1 0.041, VEB F1 0.626
+[06:53:11]     fit M1__c12__s2026__cv-r1f3: macro F1 0.5346, SVEB F1 0.045, VEB F1 0.615
+[06:53:11]     fit M1__c12__s69__cv-r1f3: macro F1 0.5202, SVEB F1 0.039, VEB F1 0.589
+[06:53:11]     fit M1__c12__s420__cv-r1f3: macro F1 0.5366, SVEB F1 0.044, VEB F1 0.624
+[07:04:46]     M1 morph-robust-multi cv-r2f2 seed 2026: 2.56 Hz on DS1, silent 0.35, 748 s
+[07:04:46]     M1 morph-robust-multi cv-r2f2 seed 69: 2.51 Hz on DS1, silent 0.35, 748 s
+[07:04:46]     M1 morph-robust-multi cv-r2f2 seed 420: 2.47 Hz on DS1, silent 0.37, 748 s
+[07:04:47] == job M1/morph-robust-multi/cv-r3f1
+[07:04:47]     M1 morph-robust-multi cv-r3f1: seeds [2026, 69, 420], stacked True, pieces 5
+[07:05:18]     fit M1__c11__s2026__cv-r2f2: macro F1 0.7394, SVEB F1 0.333, VEB F1 0.892
+[07:05:18]     fit M1__c11__s420__cv-r2f2: macro F1 0.7411, SVEB F1 0.319, VEB F1 0.912
+[07:05:18]     fit M1__c11__s69__cv-r2f2: macro F1 0.7352, SVEB F1 0.328, VEB F1 0.886
+[07:05:45]     fit M1__c12__s420__cv-r2f2: macro F1 0.7355, SVEB F1 0.304, VEB F1 0.911
+[07:05:46]     fit M1__c12__s2026__cv-r2f2: macro F1 0.7346, SVEB F1 0.319, VEB F1 0.892
+[07:05:46]     fit M1__c12__s69__cv-r2f2: macro F1 0.7276, SVEB F1 0.305, VEB F1 0.887
+[07:17:15]     M1 morph-robust-multi cv-r3f1 seed 2026: 3.00 Hz on DS1, silent 0.35, 748 s
+[07:17:15]     M1 morph-robust-multi cv-r3f1 seed 69: 2.99 Hz on DS1, silent 0.36, 748 s
+[07:17:15]     M1 morph-robust-multi cv-r3f1 seed 420: 2.88 Hz on DS1, silent 0.37, 748 s
+[07:17:15] == job M1/morph-robust-multi/cv-r3f4
+[07:17:15]     M1 morph-robust-multi cv-r3f4: seeds [2026, 69, 420], stacked True, pieces 5
+[07:17:46]     fit M1__c11__s420__cv-r3f1: macro F1 0.5877, SVEB F1 0.015, VEB F1 0.769
+[07:17:47]     fit M1__c11__s69__cv-r3f1: macro F1 0.5604, SVEB F1 0.023, VEB F1 0.694
+[07:17:47]     fit M1__c11__s2026__cv-r3f1: macro F1 0.6070, SVEB F1 0.015, VEB F1 0.823
+[07:18:14]     fit M1__c12__s420__cv-r3f1: macro F1 0.5891, SVEB F1 0.014, VEB F1 0.774
+[07:18:15]     fit M1__c12__s2026__cv-r3f1: macro F1 0.6025, SVEB F1 0.014, VEB F1 0.812
+[07:18:15]     fit M1__c12__s69__cv-r3f1: macro F1 0.5643, SVEB F1 0.039, VEB F1 0.689
+[07:29:43]     M1 morph-robust-multi cv-r3f4 seed 2026: 2.53 Hz on DS1, silent 0.35, 747 s
+[07:29:43]     M1 morph-robust-multi cv-r3f4 seed 69: 2.48 Hz on DS1, silent 0.35, 747 s
+[07:29:43]     M1 morph-robust-multi cv-r3f4 seed 420: 2.43 Hz on DS1, silent 0.37, 747 s
+[07:29:44] == job P1/median-robust-multi/cv-r1f3
+[07:29:45]     P1 median-robust-multi cv-r1f3: seeds [2026, 69, 420], stacked True, pieces 1
+[07:30:13]     fit M1__c11__s2026__cv-r3f4: macro F1 0.5754, SVEB F1 0.017, VEB F1 0.757
+[07:30:14]     fit M1__c11__s420__cv-r3f4: macro F1 0.5768, SVEB F1 0.008, VEB F1 0.774
+[07:30:14]     fit M1__c11__s69__cv-r3f4: macro F1 0.5775, SVEB F1 0.006, VEB F1 0.765
+[07:30:40]     fit M1__c12__s2026__cv-r3f4: macro F1 0.5764, SVEB F1 0.017, VEB F1 0.759
+[07:30:41]     fit M1__c12__s69__cv-r3f4: macro F1 0.5776, SVEB F1 0.006, VEB F1 0.767
+[07:30:41]     fit M1__c12__s420__cv-r3f4: macro F1 0.5747, SVEB F1 0.004, VEB F1 0.771
+[07:30:57]     P1 median-robust-multi cv-r1f3 seed 2026: 11.98 Hz on DS1, silent 0.00, 71 s
+[07:30:57]     P1 median-robust-multi cv-r1f3 seed 69: 12.14 Hz on DS1, silent 0.00, 71 s
+[07:30:57]     P1 median-robust-multi cv-r1f3 seed 420: 11.49 Hz on DS1, silent 0.00, 71 s
+[07:30:58] == job P1/median-robust-multi/cv-r2f2
+[07:31:00]     P1 median-robust-multi cv-r2f2: seeds [2026, 69, 420], stacked True, pieces 1
+[07:32:43]     fit P1__c23__s420__cv-r1f3: macro F1 0.5804, SVEB F1 0.027, VEB F1 0.776
+[07:32:44]     fit P1__c23__s2026__cv-r1f3: macro F1 0.5537, SVEB F1 0.033, VEB F1 0.695
+[07:32:44]     fit P1__c23__s69__cv-r1f3: macro F1 0.5753, SVEB F1 0.034, VEB F1 0.755
+[07:33:15]     P1 median-robust-multi cv-r2f2 seed 2026: 11.71 Hz on DS1, silent 0.00, 135 s
+[07:33:15]     P1 median-robust-multi cv-r2f2 seed 69: 11.06 Hz on DS1, silent 0.00, 135 s
+[07:33:15]     P1 median-robust-multi cv-r2f2 seed 420: 10.34 Hz on DS1, silent 0.00, 135 s
+[07:33:16] == job P1/median-robust-multi/cv-r3f1
+[07:33:20]     P1 median-robust-multi cv-r3f1: seeds [2026, 69, 420], stacked True, pieces 1
+[07:34:30]     fit P1__c24__s420__cv-r1f3: macro F1 0.5864, SVEB F1 0.035, VEB F1 0.780
+[07:34:32]     fit P1__c24__s69__cv-r1f3: macro F1 0.5765, SVEB F1 0.031, VEB F1 0.758
+[07:34:33]     fit P1__c24__s2026__cv-r1f3: macro F1 0.5553, SVEB F1 0.030, VEB F1 0.704
+[07:35:28]     fit P1__c23__s69__cv-r2f2: macro F1 0.8401, SVEB F1 0.556, VEB F1 0.972
+[07:35:28]     fit P1__c23__s2026__cv-r2f2: macro F1 0.8201, SVEB F1 0.503, VEB F1 0.965
+[07:35:32]     fit P1__c23__s420__cv-r2f2: macro F1 0.8396, SVEB F1 0.558, VEB F1 0.970

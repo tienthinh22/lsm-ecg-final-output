@@ -1,0 +1,9 @@
+{
+ "job": "refit/M1/morph-robust-multi/from30s",
+ "results_version": "rebuild-v1",
+ "session": "20261205_161826",
+ "share": "1/3",
+ "machine": "aidev",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "utc": "2026-12-05T16:40:10+00:00"
+}

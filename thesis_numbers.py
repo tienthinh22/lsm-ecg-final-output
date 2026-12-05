@@ -17,7 +17,9 @@ It prints the list and writes it to thesis_numbers.md and thesis_numbers.csv in 
 questionnaire's identifier, the key in so_lieu.tex, the thesis's current value, the new value in the same format, the
 value at full precision, and a note. Lines whose value differs from the thesis are marked. Where the code fixes no
 rule (the RR groups, the bootstrap, the 'high' recall level, ...), the rule this file uses is written in the note.
-III-0002 and III-1023 cannot be calculated (Why_No.md) and are left out.
+III-0002 and III-1023 cannot be calculated (Why_No.md) and are left out. Lines III-0495.1 to .7 (M1's first readout
+on DS2's beats from 30 s, and the refit's gain over it) and III-1001.1 to .36 (the memory test's positions 1 to 3 at
+M1's settings) are new keys: the thesis has no value for them yet.
 
 Needs numpy, pandas, scipy and scikit-learn, as the run does. Reads the output and writes only the two files above.
 """
@@ -72,6 +74,7 @@ NOT_CALCULABLE = ("III-0002", "III-1023")
 
 # Part III of the questionnaire: identifier | value key | flag | the thesis's current value | key as printed.
 # 'rounded': the difference of two values rounded as the thesis prints them. '#k': rank or list position k.
+# 'new': a key the thesis doesn't print yet; its value column is only the format to print the number in.
 TABLE = """
 ## Data, splits and feature sizes · Chapter 3
 III-0001|dataset.records||48|dataset.records
@@ -574,6 +577,13 @@ III-0492|warm.refit.extraTP||119|warm.refit.extraTP
 III-0493|warm.refit.extraTP232||113|warm.refit.extraTP232
 III-0494|warm.drop232.oldF1||0,228|warm.drop232.oldF1
 III-0495|warm.drop232.refitF1||0,236|warm.drop232.refitF1
+III-0495.1|warm.M1.oldF1|new|0,000|warm.M1.oldF1
+III-0495.2|warm.refit-old.delta|new|+0,000|warm.refit-old.delta
+III-0495.3|warm.refit-old.ci.lower|new|+0,000|warm.refit-old.ci · lower
+III-0495.4|warm.refit-old.ci.upper|new|+0,000|warm.refit-old.ci · upper
+III-0495.5|warm.refit-old.positive|new|0,0%|warm.refit-old.positive
+III-0495.6|warm.refit-old.leaveOneOut.value|new|+0,000|warm.refit-old.leaveOneOut · value
+III-0495.7|warm.refit-old.leaveOneOut.record|new|0|warm.refit-old.leaveOneOut · record
 III-0496|warm.232.first.count||268|warm.232.first.count
 III-0497|warm.232.first.oldPercent||19%|warm.232.first.oldPercent
 III-0498|warm.232.first.refitPercent||61%|warm.232.first.refitPercent
@@ -1090,6 +1100,42 @@ III-0998|recall.full.accuracy.lower||0,79|recall.full.accuracy · lower
 III-0999|recall.full.accuracy.upper||0,88|recall.full.accuracy · upper
 III-1000|recall.ablated.accuracy.lower||0,49|recall.ablated.accuracy · lower
 III-1001|recall.ablated.accuracy.upper||0,62|recall.ablated.accuracy · upper
+III-1001.1|recall.ecg.full.seed2026.position1|new|0,000|recall.ecg.full.seed2026.position1
+III-1001.2|recall.ecg.full.seed2026.position2|new|0,000|recall.ecg.full.seed2026.position2
+III-1001.3|recall.ecg.full.seed2026.position3|new|0,000|recall.ecg.full.seed2026.position3
+III-1001.4|recall.ecg.full.seed69.position1|new|0,000|recall.ecg.full.seed69.position1
+III-1001.5|recall.ecg.full.seed69.position2|new|0,000|recall.ecg.full.seed69.position2
+III-1001.6|recall.ecg.full.seed69.position3|new|0,000|recall.ecg.full.seed69.position3
+III-1001.7|recall.ecg.full.seed420.position1|new|0,000|recall.ecg.full.seed420.position1
+III-1001.8|recall.ecg.full.seed420.position2|new|0,000|recall.ecg.full.seed420.position2
+III-1001.9|recall.ecg.full.seed420.position3|new|0,000|recall.ecg.full.seed420.position3
+III-1001.10|recall.ecg.ablated.seed2026.position1|new|0,000|recall.ecg.ablated.seed2026.position1
+III-1001.11|recall.ecg.ablated.seed2026.position2|new|0,000|recall.ecg.ablated.seed2026.position2
+III-1001.12|recall.ecg.ablated.seed2026.position3|new|0,000|recall.ecg.ablated.seed2026.position3
+III-1001.13|recall.ecg.ablated.seed69.position1|new|0,000|recall.ecg.ablated.seed69.position1
+III-1001.14|recall.ecg.ablated.seed69.position2|new|0,000|recall.ecg.ablated.seed69.position2
+III-1001.15|recall.ecg.ablated.seed69.position3|new|0,000|recall.ecg.ablated.seed69.position3
+III-1001.16|recall.ecg.ablated.seed420.position1|new|0,000|recall.ecg.ablated.seed420.position1
+III-1001.17|recall.ecg.ablated.seed420.position2|new|0,000|recall.ecg.ablated.seed420.position2
+III-1001.18|recall.ecg.ablated.seed420.position3|new|0,000|recall.ecg.ablated.seed420.position3
+III-1001.19|recall.ecg.difference.seed2026.position1|new|+0,000|recall.ecg.difference.seed2026.position1
+III-1001.20|recall.ecg.difference.seed2026.position2|new|+0,000|recall.ecg.difference.seed2026.position2
+III-1001.21|recall.ecg.difference.seed2026.position3|new|+0,000|recall.ecg.difference.seed2026.position3
+III-1001.22|recall.ecg.difference.seed69.position1|new|+0,000|recall.ecg.difference.seed69.position1
+III-1001.23|recall.ecg.difference.seed69.position2|new|+0,000|recall.ecg.difference.seed69.position2
+III-1001.24|recall.ecg.difference.seed69.position3|new|+0,000|recall.ecg.difference.seed69.position3
+III-1001.25|recall.ecg.difference.seed420.position1|new|+0,000|recall.ecg.difference.seed420.position1
+III-1001.26|recall.ecg.difference.seed420.position2|new|+0,000|recall.ecg.difference.seed420.position2
+III-1001.27|recall.ecg.difference.seed420.position3|new|+0,000|recall.ecg.difference.seed420.position3
+III-1001.28|recall.ecg.full.earlySegments|new|0|recall.ecg.full.earlySegments
+III-1001.29|recall.ecg.full.accuracy.lower|new|0,00|recall.ecg.full.accuracy · lower
+III-1001.30|recall.ecg.full.accuracy.upper|new|0,00|recall.ecg.full.accuracy · upper
+III-1001.31|recall.ecg.ablated.exceptionSegments|new|0|recall.ecg.ablated.exceptionSegments
+III-1001.32|recall.ecg.ablated.exceptionSeeds|new|0|recall.ecg.ablated.exceptionSeeds
+III-1001.33|recall.ecg.ablated.accuracy.lower|new|0,00|recall.ecg.ablated.accuracy · lower
+III-1001.34|recall.ecg.ablated.accuracy.upper|new|0,00|recall.ecg.ablated.accuracy · upper
+III-1001.35|recall.ecg.ablated.all.lower|new|0,00|recall.ecg.ablated.all · lower
+III-1001.36|recall.ecg.ablated.all.upper|new|0,00|recall.ecg.ablated.all · upper
 III-1002|sim.batch.ecg.diff||0|sim.batch.ecg.diff
 III-1003|sim.batch.ecg.n||42.945|sim.batch.ecg.n
 III-1004|sim.batch.maass.diff||0|sim.batch.maass.diff
@@ -2122,6 +2168,22 @@ class Analysis:
         put("warm.232.oldAUC", self.componentAUC(old, positives, negatives), note)
         put("warm.232.refitAUC", self.componentAUC(refit, positives, negatives), note)
 
+    def sectionRefitGain(self):
+        """M1's first readout (trained on all of DS1) on DS2's beats from 30 s, all records with 232, and the refit's
+        gain over it on those same beats: the refit's SVEB F1 minus the first readout's, with the record bootstrap."""
+        warmTest, warmSet = f"DS2-from{WARM_SECONDS}s", self.scoredSet("DS2-warm")
+        old, refit = self.model("M1"), self.warmModel("M1")
+        if old.training == refit.training:
+            raise LookupError("M1 has no drop-30 s refit")
+        lines = old.linesOn(warmTest)
+        self.put(
+            "warm.M1.oldF1",
+            old.measure(warmTest, "f1_SVEB"),
+            f"{old.training}, scored on beats from {WARM_SECONDS} s of all {len(warmSet.records)} records; per seed "
+            + ", ".join(f"{seed} {value:.3f}" for seed, value in zip(lines["seed"], lines["f1_SVEB"]))
+        )
+        self.compare("warm.refit-old", refit, old, warmSet)
+
     def sectionStartDS1(self):
         put = self.put
         beatsDS1 = self.output.beats["DS1"]
@@ -2545,6 +2607,61 @@ class Analysis:
         put("recall.ablated.accuracy.lower", float(rest.min()) if rest.size else None, note)
         put("recall.ablated.accuracy.upper", float(rest.max()) if rest.size else None, note)
 
+    def sectionRecallECG(self):
+        """The memory test's earlier segments (positions 1 to 3) at M1's settings (200 channels): each seed and
+        position with and without the internal connections, their difference, and the row Table 4.20 has at Maass's
+        scale, made the same way. Each accuracy is the share of the test inputs that position's readout gets right,
+        every readout reading the state at the end of the last segment."""
+        put = self.put
+        frontEnd = self.frontEndOf("M1")
+        memory = self.output.memory.get(frontEnd)
+        if not memory:
+            raise LookupError(f"memory_test.json has no {frontEnd}")
+        seedResults = memory["seeds"]
+        self.requireSeeds(seedResults.keys(), "M1", f"memory_test.json, {frontEnd}, seeds")
+        seeds, testCount = sorted(seedResults), int(memory["test"])
+        accuracy = {
+            version: numpy.array(
+                [seedResults[seed][version]["accuracy_per_segment_oldest_first"][:-1] for seed in seeds],
+                float
+            )                                               # seeds x earlier segments, oldest first
+            for version in ("on", "off")
+        }
+        full, ablated = accuracy["on"], accuracy["off"]
+        for i, seed in enumerate(seeds):
+            for j in range(full.shape[1]):
+                position = j + 1
+                for name, values in (("full", full), ("ablated", ablated)):
+                    put(
+                        f"recall.ecg.{name}.seed{seed}.position{position}",
+                        float(values[i, j]),
+                        f"M1's settings: {round(values[i, j] * testCount)} of {testCount} test inputs right"
+                    )
+                put(
+                    f"recall.ecg.difference.seed{seed}.position{position}",
+                    float(full[i, j] - ablated[i, j]),
+                    "with minus without the internal connections, same seed and position"
+                )
+        highNote = f"at M1's settings; high = accuracy >= {HIGH_ACCURACY}"
+        put(
+            "recall.ecg.full.earlySegments",
+            int((full >= HIGH_ACCURACY).all(0).sum()),
+            highNote + f", in every seed; of the {full.shape[1]} earlier segments"
+        )
+        note = "earlier segments, every seed, at M1's settings"
+        put("recall.ecg.full.accuracy.lower", float(full.min()), note)
+        put("recall.ecg.full.accuracy.upper", float(full.max()), note)
+        exceptions = ablated >= HIGH_ACCURACY
+        put("recall.ecg.ablated.exceptionSegments", int(exceptions.sum()), highNote + "; (seed, earlier segment) cases without connections")
+        put("recall.ecg.ablated.exceptionSeeds", int(exceptions.any(1).sum()), highNote)
+        rest = ablated[~exceptions]
+        note = "earlier segments without connections, the high cases left out (the rule at Maass's scale)"
+        put("recall.ecg.ablated.accuracy.lower", float(rest.min()) if rest.size else None, note)
+        put("recall.ecg.ablated.accuracy.upper", float(rest.max()) if rest.size else None, note)
+        note = "earlier segments without connections, every case"
+        put("recall.ecg.ablated.all.lower", float(ablated.min()), note)
+        put("recall.ecg.ablated.all.upper", float(ablated.max()), note)
+
     def sectionSimulator(self):
         put, check = self.put, self.output.checkNamed
         benchmark = self.output.benchmarkChecks()
@@ -2604,6 +2721,7 @@ class Analysis:
             ("4.5 from 30 s: scores", self.sectionWarmScores),
             ("4.5 from 30 s: comparisons", self.sectionWarmComparisons),
             ("4.5 from 30 s: M1's refit", self.sectionRefit),
+            ("4.5 from 30 s: M1's refit against its first readout", self.sectionRefitGain),
             ("4.5 DS1's first 30 s", self.sectionStartDS1),
             ("4.5 other cut-offs", self.sectionPerBeatCutoffs),
             ("4.5 percentiles of the early beats", self.sectionStartPercentiles),
@@ -2620,6 +2738,7 @@ class Analysis:
             ("4.9 record 232", self.sectionRecord232),
             ("4.9 runs", self.sectionSequence),
             ("4.10 calibration and recall", self.sectionCalibration),
+            ("4.10 recall at M1's settings: earlier segments", self.sectionRecallECG),
             ("4.10 simulator", self.sectionSimulator)
         )
         for name, function in sections:
@@ -2718,6 +2837,9 @@ def buildList(analysis):
     for section, identifier, valueKey, flag, thesisValue, printedKey in tableRows():
         if identifier in NOT_CALCULABLE:
             continue
+        template = thesisValue
+        if flag == "new":              # a key the thesis doesn't print yet: the value column is only the format
+            thesisValue = ""
         note, operands = "", None
         if valueKey.startswith("difference:"):
             _, firstKey, secondKey = valueKey.split(":")
@@ -2748,10 +2870,12 @@ def buildList(analysis):
             if str(configuration) != thesisConfiguration:
                 note += f" (the thesis has configuration {thesisConfiguration} at this rank, key {printedKey})"
                 printedKey = f"cv.{row}.{configuration}.{statistic}"
-        new = formatLike(value.raw, thesisValue, flag, value.operands)
+        new = formatLike(value.raw, template, flag, value.operands)
         if flag == "rounded" and value.operands is not None:
             note = (note + "; " if note else "") + "difference of the two values rounded as printed"
-        changed = "" if new == thesisValue else "changed"
+        changed = "" if new == thesisValue or flag == "new" else "changed"
+        if flag == "new":
+            note = "new: not in the thesis yet" + ("; " + note if note else "")
         if thesisValue.startswith("khóa "):
             changed = ""
             note = (note + "; " if note else "") + f"the thesis prints the key {thesisValue[5:]} here"

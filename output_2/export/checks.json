@@ -1,4 +1,90 @@
 {
+ "check_2of3": {
+  "frontends_vs_authors": {
+   "ok": true,
+   "session": "20261205_043855",
+   "beats": 16,
+   "morph-standard-latency/final": "same",
+   "morph-standard-latency/cv-r1f1": "same",
+   "morph-standard-multi/final": "same",
+   "morph-standard-multi/cv-r1f1": "same",
+   "morph-robust-latency/final": "same",
+   "morph-robust-latency/cv-r1f1": "same",
+   "morph-robust-multi/final": "same",
+   "morph-robust-multi/cv-r1f1": "same",
+   "median-standard-latency/final": "same",
+   "median-standard-latency/cv-r1f1": "same",
+   "median-standard-multi/final": "same",
+   "median-standard-multi/cv-r1f1": "same",
+   "median-robust-latency/final": "same",
+   "median-robust-latency/cv-r1f1": "same",
+   "median-robust-multi/final": "same",
+   "median-robust-multi/cv-r1f1": "same"
+  },
+  "encoding_alignment_morph": {
+   "ok": true,
+   "session": "20261205_043855",
+   "final/DS1": "0 of 200 beats differ",
+   "final/DS2": "0 of 200 beats differ",
+   "cv-r1f1/DS1": "0 of 200 beats differ"
+  },
+  "controls_without_connections": {
+   "ok": true,
+   "session": "20261205_043855",
+   "paper": "parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True",
+   "maass": "parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True"
+  },
+  "picks_hand_example": {
+   "ok": true,
+   "session": "20261205_043855",
+   "pick_a": 11,
+   "pick_b": 3
+  },
+  "brian2_paper_liquid": {
+   "ok": true,
+   "session": "20261205_043855",
+   "beats": 3,
+   "spikes": 18622,
+   "worst_open_loop_diff": 8.881784197001252e-16,
+   "closed_loop_identical": true
+  },
+  "fast_path": {
+   "ok": true,
+   "session": "20261205_043855",
+   "paper": true,
+   "maass": true
+  },
+  "folds_and_order_match_authors": {
+   "ok": true,
+   "session": "20261205_043855"
+  },
+  "class_counts_table_3_2": {
+   "ok": true,
+   "session": "20261205_043855",
+   "DS1": [
+    45827,
+    943,
+    3787
+   ],
+   "DS2": [
+    44216,
+    1837,
+    3219
+   ]
+  },
+  "end_of_record": {
+   "ok": true,
+   "session": "20261205_043855",
+   "steps_after_end": 700
+  },
+  "encoding_alignment_median": {
+   "ok": true,
+   "session": "20261205_043855",
+   "final/DS1": "0 of 3000 beats differ",
+   "final/DS2": "0 of 3000 beats differ",
+   "cv-r1f1/DS1": "0 of 3000 beats differ"
+  }
+ },
  "check_ALL": {
   "frontends_vs_authors": {
    "ok": true,
@@ -128,6 +214,105 @@
    "maass_q": 7.328800723283013e-05,
    "paper_spike_flips": 0,
    "maass_spike_flips": 1
+  }
+ },
+ "env_2of3": {
+  "python": "3.13.13",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.1.3",
+  "host": "aidev",
+  "device": "cuda",
+  "cpus": 38,
+  "sklearn": "1.7.2",
+  "scipy": "1.14.1",
+  "pandas": "2.2.3",
+  "wfdb": "4.3.1",
+  "snntorch": "0.9.4",
+  "brian2": "2.10.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "gpu_mem_gb": 25.3,
+  "cuda": "12.6",
+  "mode": "FULL",
+  "share": "2/3",
+  "session": "20261205_043855",
+  "settings": {
+   "INPUT_DIRECTORY": "~/lsm_ecg/mitdb-1.0.0/mit-bih-arrhythmia-database-1.0.0",
+   "WORK_DIRECTORY": "~/lsm_ecg/output_2",
+   "SCRATCH_DIRECTORY": null,
+   "MODE": "FULL",
+   "SELF_TEST": true,
+   "SHARE": "2/3",
+   "GPU": [
+    0
+   ],
+   "MERGE_DIRECTORIES": [],
+   "DOWNLOAD_DIRECTORY": null,
+   "SESSION_BUDGET_HOUR": 240,
+   "DISK_LIMIT_GB": 700,
+   "LIQUID_RANDOM_SEEDS": [
+    2026,
+    69,
+    420
+   ],
+   "STREAM_CONFIGURATIONS": [
+    11,
+    12,
+    23,
+    24
+   ],
+   "DROP_SECONDS": 30,
+   "OTHER_CUTOFFS": [
+    10,
+    20,
+    60
+   ],
+   "STACK_SEEDS": true,
+   "CHUNK_RECORDS": true,
+   "CHUNK_PIECE_COUNT": 5,
+   "CHUNK_WARMUP_SECONDS": 60,
+   "STREAM_BLOCK_STEPS": 8192,
+   "FIT_THREAD_COUNT": 17,
+   "MAX_PENDING_FIT_COUNT": 32,
+   "SIMULATION_BATCH_COUNT": 2048,
+   "SMOKE_SECONDS": 120,
+   "SMOKE_PER_BEAT_CONFIGURATIONS": [
+    1,
+    10,
+    11,
+    12,
+    17,
+    23,
+    24
+   ],
+   "BENCHMARK_SECONDS": 300
+  },
+  "data_checks": {
+   "class_counts": {
+    "DS1": [
+     45827,
+     943,
+     3787
+    ],
+    "DS2": [
+     44216,
+     1837,
+     3219
+    ]
+   },
+   "expected_counts": {
+    "DS1": [
+     45827,
+     943,
+     3787
+    ],
+    "DS2": [
+     44216,
+     1837,
+     3219
+    ]
+   },
+   "folds_match_authors": true,
+   "ds1_order_matches_authors": true
   }
  },
  "env_ALL": {

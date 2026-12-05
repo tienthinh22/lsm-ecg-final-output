@@ -1,17 +1,42 @@
 [
  {
-  "share": "ALL",
-  "jobs": 492,
-  "done": 12,
-  "ready": 480,
+  "share": "1/3",
+  "jobs": 164,
+  "done": 4,
+  "ready": 160,
   "waiting": 0,
   "ready_examples": [
    "A1/morph-standard-rate/cv-r1f1",
-   "A1/morph-standard-rate/cv-r1f2",
-   "A1/morph-standard-rate/cv-r1f3",
    "A1/morph-standard-rate/cv-r1f4",
-   "A1/morph-standard-rate/cv-r2f1",
-   "A1/morph-standard-rate/cv-r2f2"
+   "A1/morph-standard-rate/cv-r2f3",
+   "A1/morph-standard-rate/cv-r3f2",
+   "A1/morph-standard-latency/cv-r1f1",
+   "A1/morph-standard-latency/cv-r1f4"
+  ],
+  "waiting_examples": []
+ },
+ {
+  "share": "2/3",
+  "jobs": 164,
+  "done": 164,
+  "ready": 0,
+  "waiting": 0,
+  "ready_examples": [],
+  "waiting_examples": []
+ },
+ {
+  "share": "3/3",
+  "jobs": 164,
+  "done": 4,
+  "ready": 160,
+  "waiting": 0,
+  "ready_examples": [
+   "A1/morph-standard-rate/cv-r1f3",
+   "A1/morph-standard-rate/cv-r2f2",
+   "A1/morph-standard-rate/cv-r3f1",
+   "A1/morph-standard-rate/cv-r3f4",
+   "A1/morph-standard-latency/cv-r1f3",
+   "A1/morph-standard-latency/cv-r2f2"
   ],
   "waiting_examples": []
  },

@@ -91,3 +91,44 @@
 [16:33:18]     P2 morph-robust-multi cv-r1f2 seed 420: 10.69 Hz on DS1, silent 0.00, 190 s
 [16:33:21] == job P2/morph-robust-multi/cv-r1f4
 [16:33:21]     P2 morph-robust-multi cv-r1f4: seeds [2026, 69, 420], stacked True, pieces 1
+[16:35:16]     fit P2__c11__s420__cv-r1f2: macro F1 0.7841, SVEB F1 0.460, VEB F1 0.899
+[16:35:16]     fit P2__c11__s69__cv-r1f2: macro F1 0.7812, SVEB F1 0.444, VEB F1 0.906
+[16:35:16]     fit P2__c11__s2026__cv-r1f2: macro F1 0.7972, SVEB F1 0.495, VEB F1 0.903
+[16:35:25]     P2 morph-robust-multi cv-r1f4 seed 2026: 11.36 Hz on DS1, silent 0.00, 123 s
+[16:35:25]     P2 morph-robust-multi cv-r1f4 seed 69: 11.46 Hz on DS1, silent 0.00, 123 s
+[16:35:25]     P2 morph-robust-multi cv-r1f4 seed 420: 10.34 Hz on DS1, silent 0.00, 123 s
+[16:35:30] == job P2/morph-robust-multi/cv-r2f2
+[16:35:30]     P2 morph-robust-multi cv-r2f2: seeds [2026, 69, 420], stacked True, pieces 1
+[16:37:22]     fit P2__c11__s2026__cv-r1f4: macro F1 0.6777, SVEB F1 0.227, VEB F1 0.847
+[16:37:23]     fit P2__c11__s420__cv-r1f4: macro F1 0.7255, SVEB F1 0.358, VEB F1 0.854
+[16:37:25]     fit P2__c11__s69__cv-r1f4: macro F1 0.7160, SVEB F1 0.313, VEB F1 0.868
+[16:37:34]     P2 morph-robust-multi cv-r2f2 seed 2026: 11.36 Hz on DS1, silent 0.00, 123 s
+[16:37:34]     P2 morph-robust-multi cv-r2f2 seed 69: 11.46 Hz on DS1, silent 0.00, 123 s
+[16:37:34]     P2 morph-robust-multi cv-r2f2 seed 420: 10.32 Hz on DS1, silent 0.00, 123 s
+[16:37:37] == job P2/morph-robust-multi/cv-r3f1
+[16:37:37]     P2 morph-robust-multi cv-r3f1: seeds [2026, 69, 420], stacked True, pieces 1
+[16:39:33]     fit P2__c11__s69__cv-r2f2: macro F1 0.8260, SVEB F1 0.518, VEB F1 0.970
+[16:39:35]     fit P2__c11__s420__cv-r2f2: macro F1 0.8141, SVEB F1 0.498, VEB F1 0.955
+[16:39:35]     fit P2__c11__s2026__cv-r2f2: macro F1 0.8061, SVEB F1 0.470, VEB F1 0.960
+[16:39:42]     P2 morph-robust-multi cv-r3f1 seed 2026: 11.36 Hz on DS1, silent 0.00, 124 s
+[16:39:42]     P2 morph-robust-multi cv-r3f1 seed 69: 11.29 Hz on DS1, silent 0.00, 124 s
+[16:39:42]     P2 morph-robust-multi cv-r3f1 seed 420: 11.30 Hz on DS1, silent 0.00, 124 s
+[16:39:43] == job P2/morph-robust-multi/cv-r3f4
+[16:39:43]     P2 morph-robust-multi cv-r3f4: seeds [2026, 69, 420], stacked True, pieces 1
+[16:41:39]     fit P2__c11__s420__cv-r3f1: macro F1 0.6242, SVEB F1 0.237, VEB F1 0.672
+[16:41:40]     fit P2__c11__s69__cv-r3f1: macro F1 0.6018, SVEB F1 0.198, VEB F1 0.645
+[16:41:40]     fit P2__c11__s2026__cv-r3f1: macro F1 0.6070, SVEB F1 0.169, VEB F1 0.686
+[16:41:48]     P2 morph-robust-multi cv-r3f4 seed 2026: 12.05 Hz on DS1, silent 0.00, 124 s
+[16:41:48]     P2 morph-robust-multi cv-r3f4 seed 69: 12.29 Hz on DS1, silent 0.00, 124 s
+[16:41:48]     P2 morph-robust-multi cv-r3f4 seed 420: 11.08 Hz on DS1, silent 0.00, 124 s
+[16:43:24]     fit P2__c11__s2026__cv-r3f4: macro F1 0.5821, SVEB F1 0.036, VEB F1 0.752
+[16:43:25]     fit P2__c11__s420__cv-r3f4: macro F1 0.5980, SVEB F1 0.050, VEB F1 0.781
+[16:43:27]     fit P2__c11__s69__cv-r3f4: macro F1 0.5905, SVEB F1 0.046, VEB F1 0.765
+[16:43:27] jobs run this session: 19
+[16:44:04] export: 2346 result lines from 2346 fits (37 s)
+[16:44:04]   share 1/3: 164 of 207 jobs done, 16 ready, 27 waiting
+[16:44:04]   share 2/3: 164 of 207 jobs done, 16 ready, 27 waiting
+[16:44:04]   share 3/3: 178 of 208 jobs done, 0 ready, 30 waiting
+[16:44:04]   share ANY: 5 of 5 jobs done, 0 ready, 0 waiting
+[16:44:04] download copy: not made, 116 job(s) of the plan not done yet (e.g. A1/morph-standard-multi/final)
+[16:44:04] results: /root/lsm_ecg/output_3/export

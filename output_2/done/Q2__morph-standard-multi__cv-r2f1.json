@@ -1,0 +1,9 @@
+{
+ "job": "Q2/morph-standard-multi/cv-r2f1",
+ "results_version": "rebuild-v1",
+ "session": "20261205_182745",
+ "share": "2/3",
+ "machine": "aidev",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "utc": "2026-12-05T18:47:26+00:00"
+}

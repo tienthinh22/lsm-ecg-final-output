@@ -1,0 +1,96 @@
+[18:29:24] MODE FULL, SHARE 2/3, seeds [2026, 69, 420], 24 per-beat configurations, 12 CV runs, cuda (NVIDIA GeForce RTX 3090), work dir /root/lsm_ecg/output_2
+[18:29:24] == self-test
+[18:29:28]   check frontends_vs_authors: PASS, beats 16, morph-standard-latency/final same, morph-standard-latency/cv-r1f1 same, morph-standard-multi/final same, morph-standard-multi/cv-r1f1 same, morph-robust-latency/final same, morph-robust-latency/cv-r1f1 same, morph-robust-multi/final same, morph-robust-multi/cv-r1f1 same, median-standard-latency/final same, median-standard-latency/cv-r1f1 same, median-standard-multi/final same, median-standard-multi/cv-r1f1 same, median-robust-latency/final same, median-robust-latency/cv-r1f1 same, median-robust-multi/final same, median-robust-multi/cv-r1f1 same
+[18:29:30]   check encoding_alignment_morph: PASS, final/DS1 0 of 200 beats differ, final/DS2 0 of 200 beats differ, cv-r1f1/DS1 0 of 200 beats differ
+[18:29:32]   check controls_without_connections: PASS, paper parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True, maass parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True
+[18:29:32]   check picks_hand_example: PASS, pick_a 11, pick_b 3
+[18:29:38]   check brian2_paper_liquid: PASS, beats 3, spikes 18622, worst_open_loop_diff 8.881784197001252e-16, closed_loop_identical True
+[18:29:50]   check fast_path: PASS, paper True, maass True
+[18:29:50] == checks
+[18:29:50]   check folds_and_order_match_authors: PASS
+[18:29:50]   check class_counts_table_3_2: PASS
+[18:29:50] == the jobs
+[18:29:50] == job M2/morph-robust-multi/cv-r1f2
+[18:29:50]     M2 morph-robust-multi cv-r1f2: seeds [2026, 69, 420], stacked True, pieces 5
+[18:33:04]     M2 morph-robust-multi cv-r1f2 seed 2026: 2.33 Hz on DS1, silent 0.70, 194 s
+[18:33:04]     M2 morph-robust-multi cv-r1f2 seed 69: 2.20 Hz on DS1, silent 0.70, 194 s
+[18:33:04]     M2 morph-robust-multi cv-r1f2 seed 420: 2.21 Hz on DS1, silent 0.70, 194 s
+[18:33:04] == job M2/morph-robust-multi/cv-r2f1
+[18:33:04]     M2 morph-robust-multi cv-r2f1: seeds [2026, 69, 420], stacked True, pieces 5
+[18:33:36]     fit M2__c11__s2026__cv-r1f2: macro F1 0.7489, SVEB F1 0.446, VEB F1 0.808
+[18:33:36]     fit M2__c11__s69__cv-r1f2: macro F1 0.7305, SVEB F1 0.415, VEB F1 0.784
+[18:33:36]     fit M2__c11__s420__cv-r1f2: macro F1 0.7307, SVEB F1 0.403, VEB F1 0.797
+[18:36:21]     M2 morph-robust-multi cv-r2f1 seed 2026: 2.63 Hz on DS1, silent 0.70, 196 s
+[18:36:21]     M2 morph-robust-multi cv-r2f1 seed 69: 2.50 Hz on DS1, silent 0.70, 196 s
+[18:36:21]     M2 morph-robust-multi cv-r2f1 seed 420: 2.51 Hz on DS1, silent 0.70, 196 s
+[18:36:21] == job M2/morph-robust-multi/cv-r2f4
+[18:36:21]     M2 morph-robust-multi cv-r2f4: seeds [2026, 69, 420], stacked True, pieces 5
+[18:36:53]     fit M2__c11__s420__cv-r2f1: macro F1 0.4980, SVEB F1 0.060, VEB F1 0.459
+[18:36:53]     fit M2__c11__s69__cv-r2f1: macro F1 0.4770, SVEB F1 0.043, VEB F1 0.417
+[18:36:53]     fit M2__c11__s2026__cv-r2f1: macro F1 0.5045, SVEB F1 0.078, VEB F1 0.457
+[18:39:38]     M2 morph-robust-multi cv-r2f4 seed 2026: 2.34 Hz on DS1, silent 0.70, 196 s
+[18:39:38]     M2 morph-robust-multi cv-r2f4 seed 69: 2.27 Hz on DS1, silent 0.70, 196 s
+[18:39:38]     M2 morph-robust-multi cv-r2f4 seed 420: 2.26 Hz on DS1, silent 0.70, 196 s
+[18:39:38] == job M2/morph-robust-multi/cv-r3f3
+[18:39:38]     M2 morph-robust-multi cv-r3f3: seeds [2026, 69, 420], stacked True, pieces 5
+[18:40:08]     fit M2__c11__s69__cv-r2f4: macro F1 0.5567, SVEB F1 0.077, VEB F1 0.645
+[18:40:08]     fit M2__c11__s420__cv-r2f4: macro F1 0.5683, SVEB F1 0.073, VEB F1 0.681
+[18:40:08]     fit M2__c11__s2026__cv-r2f4: macro F1 0.5653, SVEB F1 0.068, VEB F1 0.678
+[18:42:54]     M2 morph-robust-multi cv-r3f3 seed 2026: 2.31 Hz on DS1, silent 0.70, 195 s
+[18:42:54]     M2 morph-robust-multi cv-r3f3 seed 69: 2.19 Hz on DS1, silent 0.70, 195 s
+[18:42:54]     M2 morph-robust-multi cv-r3f3 seed 420: 2.20 Hz on DS1, silent 0.70, 195 s
+[18:42:54] == job Q2/morph-standard-multi/cv-r1f2
+[18:43:24]     fit M2__c11__s420__cv-r3f3: macro F1 0.5384, SVEB F1 0.087, VEB F1 0.580
+[18:43:25]     fit M2__c11__s69__cv-r3f3: macro F1 0.5452, SVEB F1 0.099, VEB F1 0.584
+[18:43:25]     fit M2__c11__s2026__cv-r3f3: macro F1 0.5575, SVEB F1 0.112, VEB F1 0.609
+[18:44:53]     Q2 morph-standard-multi cv-r1f2 seed 2026: 2.24 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:44:53]     Q2 morph-standard-multi cv-r1f2 seed 69: 2.15 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:44:53]     Q2 morph-standard-multi cv-r1f2 seed 420: 2.16 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:44:53] == job Q2/morph-standard-multi/cv-r2f1
+[18:45:27]     fit Q2__c06__s420__cv-r1f2: macro F1 0.7653, SVEB F1 0.545, VEB F1 0.758
+[18:45:27]     fit Q2__c06__s69__cv-r1f2: macro F1 0.7738, SVEB F1 0.554, VEB F1 0.775
+[18:45:27]     fit Q2__c06__s2026__cv-r1f2: macro F1 0.7570, SVEB F1 0.537, VEB F1 0.742
+[18:46:52]     Q2 morph-standard-multi cv-r2f1 seed 2026: 2.24 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:46:52]     Q2 morph-standard-multi cv-r2f1 seed 69: 2.15 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:46:52]     Q2 morph-standard-multi cv-r2f1 seed 420: 2.16 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:46:52] == job Q2/morph-standard-multi/cv-r2f4
+[18:47:26]     fit Q2__c06__s2026__cv-r2f1: macro F1 0.6733, SVEB F1 0.222, VEB F1 0.811
+[18:47:26]     fit Q2__c06__s69__cv-r2f1: macro F1 0.6674, SVEB F1 0.202, VEB F1 0.814
+[18:47:26]     fit Q2__c06__s420__cv-r2f1: macro F1 0.6617, SVEB F1 0.180, VEB F1 0.818
+[18:48:51]     Q2 morph-standard-multi cv-r2f4 seed 2026: 2.24 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:48:51]     Q2 morph-standard-multi cv-r2f4 seed 69: 2.15 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:48:51]     Q2 morph-standard-multi cv-r2f4 seed 420: 2.16 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:48:51] == job Q2/morph-standard-multi/cv-r3f3
+[18:49:23]     fit Q2__c06__s69__cv-r2f4: macro F1 0.5769, SVEB F1 0.084, VEB F1 0.701
+[18:49:23]     fit Q2__c06__s420__cv-r2f4: macro F1 0.5787, SVEB F1 0.070, VEB F1 0.719
+[18:49:23]     fit Q2__c06__s2026__cv-r2f4: macro F1 0.5756, SVEB F1 0.066, VEB F1 0.714
+[18:50:50]     Q2 morph-standard-multi cv-r3f3 seed 2026: 2.24 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:50:50]     Q2 morph-standard-multi cv-r3f3 seed 69: 2.15 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:50:50]     Q2 morph-standard-multi cv-r3f3 seed 420: 2.16 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 118 s
+[18:50:51] == job P2/morph-robust-multi/final
+[18:50:51]     P2 morph-robust-multi final: seeds [2026, 69, 420], stacked True, pieces 1
+[18:51:25]     fit Q2__c06__s420__cv-r3f3: macro F1 0.5179, SVEB F1 0.165, VEB F1 0.471
+[18:51:27]     fit Q2__c06__s2026__cv-r3f3: macro F1 0.5387, SVEB F1 0.178, VEB F1 0.510
+[18:51:27]     fit Q2__c06__s69__cv-r3f3: macro F1 0.5128, SVEB F1 0.176, VEB F1 0.450
+[18:52:13]     P2 morph-robust-multi final seed 2026: 11.70 Hz on DS1, silent 0.00, 82 s
+[18:52:13]     P2 morph-robust-multi final seed 69: 11.90 Hz on DS1, silent 0.00, 82 s
+[18:52:13]     P2 morph-robust-multi final seed 420: 10.78 Hz on DS1, silent 0.00, 82 s
+[18:54:31]     fit P2__c11__s2026__DS1: macro F1 0.6381, SVEB F1 0.082, VEB F1 0.873
+[18:54:39]     fit P2__c11__s420__DS1: macro F1 0.6172, SVEB F1 0.080, VEB F1 0.818
+[18:54:43]     fit P2__c11__s69__DS1: macro F1 0.6314, SVEB F1 0.082, VEB F1 0.855
+[18:54:44] == job refit/P2/morph-robust-multi/from30s
+[18:54:44] == job refit/P2/morph-robust-multi/no201
+[18:57:27]     fit P2__c11__s69__DS1-from30s: macro F1 0.6365, SVEB F1 0.087, VEB F1 0.866
+[18:57:29]     fit P2__c11__s2026__DS1-no201: macro F1 0.6425, SVEB F1 0.058, VEB F1 0.908
+[18:57:32]     fit P2__c11__s420__DS1-no201: macro F1 0.6398, SVEB F1 0.059, VEB F1 0.899
+[18:57:33]     fit P2__c11__s69__DS1-no201: macro F1 0.6392, SVEB F1 0.056, VEB F1 0.902
+[18:57:38]     fit P2__c11__s2026__DS1-from30s: macro F1 0.6463, SVEB F1 0.083, VEB F1 0.895
+[18:57:41]     fit P2__c11__s420__DS1-from30s: macro F1 0.6307, SVEB F1 0.089, VEB F1 0.847
+[18:57:41] jobs run this session: 11
+[18:58:37] export: 2774 result lines from 2566 fits (56 s)
+[18:58:37]   share 1/3: 199 of 207 jobs done, 8 ready, 0 waiting
+[18:58:37]   share 2/3: 207 of 207 jobs done, 0 ready, 0 waiting
+[18:58:37]   share 3/3: 178 of 208 jobs done, 22 ready, 8 waiting
+[18:58:37]   share ANY: 5 of 5 jobs done, 0 ready, 0 waiting
+[18:58:37] download copy: not made, 38 job(s) of the plan not done yet (e.g. B2/morph-robust-multi/final)
+[18:58:37] results: /root/lsm_ecg/output_2/export

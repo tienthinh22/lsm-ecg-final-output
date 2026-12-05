@@ -13,15 +13,19 @@ or give the folder: python thesis_numbers.py PATH. Options:
                      (b) mean SVEB F1. The controls and Q2 follow their parent.
     --samples N      bootstrap samples (default 20,000).
 
-It prints the list and writes it to thesis_numbers.md and thesis_numbers.csv in the output folder. Each line has the
-questionnaire's identifier, the key in so_lieu.tex, the thesis's current value, the new value in the same format, the
-value at full precision, and a note. Lines whose value differs from the thesis are marked. Where the code fixes no
+It prints the list and writes it to thesis_numbers.md, thesis_numbers.csv and thesis_numbers_rankings.csv in the
+output folder. Each line has the questionnaire's identifier, the key in so_lieu.tex, the thesis's current value, the
+new value in the same format, the value at full precision, and a note. Lines whose value differs from the thesis are marked. Where the code fixes no
 rule (the RR groups, the bootstrap, the 'high' recall level, ...), the rule this file uses is written in the note.
+Rank lines follow the run's real ranking: each gives the configuration now at that rank, under its own key, and says
+when it ties with others on mean rank. The rankings themselves (each self-picking model's top 5 at least, every
+configuration not significantly worse than the first, and all ties at the cut) open thesis_numbers.md and are written
+to thesis_numbers_rankings.csv, so the writer knows which configuration each number belongs to.
 III-0002 and III-1023 cannot be calculated (Why_No.md) and are left out. Lines III-0495.1 to .7 (M1's first readout
 on DS2's beats from 30 s, and the refit's gain over it) and III-1001.1 to .36 (the memory test's positions 1 to 3 at
 M1's settings) are new keys: the thesis has no value for them yet.
 
-Needs numpy, pandas, scipy and scikit-learn, as the run does. Reads the output and writes only the two files above.
+Needs numpy, pandas, scipy and scikit-learn, as the run does. Reads the output and writes only the three files above.
 """
 import argparse
 import decimal
@@ -621,7 +625,7 @@ III-0529|cv.M1-B1.macro.delta||+0,033|cv.M1-B1.macro.delta
 III-0530|cv.M1-B1.macro.ci.lower||-0,017|cv.M1-B1.macro.ci · lower
 III-0531|cv.M1-B1.macro.ci.upper||+0,083|cv.M1-B1.macro.ci · upper
 III-0532|cv.M1-B1.macro.p||0,17|cv.M1-B1.macro.p
-## Controls without internal connections · 4.6
+## Controls without loops · 4.6
 III-0533|ab.B1-B2.sveb|rounded|+0,002|ab.B1-B2.sveb
 III-0534|ab.B1-B2.sveb.ci.lower||-0,005|ab.B1-B2.sveb.ci · lower
 III-0535|ab.B1-B2.sveb.ci.upper||+0,011|ab.B1-B2.sveb.ci · upper
@@ -1467,7 +1471,7 @@ class Analysis:
     def __init__(self, output, constants, inputFolder, pick, samples):
         self.output, self.constants, self.inputFolder, self.samples = output, constants, inputFolder, samples
         self.pickKey = "pick_a_friedman" if pick == "a" else "pick_b_sveb"
-        self.values, self.problems = {}, []
+        self.values, self.problems, self.rankings = {}, [], {}
         self.modelCache, self.countsCache, self.percentileCache, self.setCache = {}, {}, {}, {}
         beatsDS2 = output.beats["DS2"]
         self.recordDS2 = beatsDS2["record"].to_numpy()
@@ -1967,6 +1971,7 @@ class Analysis:
                 f"({saved.get('pick_a_friedman')}, {saved.get('pick_b_sveb')})"
             )
         pickNote.append(f"{row} (a) {pickA}, (b) {pickB}")
+        self.rankings[row] = self.rankingTable(row, entries, pickA, pickB)
         runCount, configurationCount = macro.shape
         if configurationCount < 2 or runCount < 2:
             self.problems.append(f"{row}: {configurationCount} configuration(s) x {runCount} run(s), no Friedman test")
@@ -1984,6 +1989,8 @@ class Analysis:
         best = configurations.index(pickA)
         if friedmanP >= ALPHA:
             put(f"cv.{row}.holm.equivalent", configurationCount, f"Friedman p >= {ALPHA}: no post-hoc test, none differs")
+            for entry in self.rankings[row][1:]:
+                entry["against"] = f"not different (Friedman p >= {ALPHA})"
         else:
             pValues = sorted(
                 (wilcoxonPValue(macro[:, best], macro[:, i]), configurations[i])
@@ -2002,6 +2009,33 @@ class Analysis:
                 f"Wilcoxon signed-rank (paired by run) of {pickA} against each, Holm at {ALPHA}; not different: "
                 + ", ".join(str(configuration) for configuration in sorted(kept))
             )
+            worse = {configuration for _, configuration in pValues[:rejected]}
+            pValueOf = {configuration: pValue for pValue, configuration in pValues}
+            for entry in self.rankings[row][1:]:
+                verdict = "significantly worse" if entry["config"] in worse else "not significantly worse"
+                entry["against"] = f"{verdict} (p = {pValueOf[entry['config']]:.3g})"
+
+    def rankingTable(self, row, entries, pickA, pickB):
+        """The row's configurations in the run's order (mean rank, then the higher mean macro F1, then the lower
+        number), each with its shared rank: configurations with the same mean rank tie and share the best rank."""
+        lines = self.output.results
+        lines = lines[(lines["row"] == row) & lines["train"].str.startswith("cv-")]
+        settingOf = {int(config): f"{frontEnd}, {readout}" for config, frontEnd, readout in zip(lines["config"], lines["front_end"], lines["readout"])}
+        meanRank = lambda entry: round(entry["meanrank"], 10)
+        table = []
+        for order, entry in enumerate(entries, 1):
+            tied = [other for other in entries if meanRank(other) == meanRank(entry)]
+            picks = [name for name, pick in (("(a)", pickA), ("(b)", pickB)) if pick == entry["config"]]
+            table.append(dict(
+                entry,
+                order = order,
+                rank = entries.index(tied[0]) + 1,
+                tiedWith = [other["config"] for other in tied if other is not entry],
+                setting = settingOf.get(entry["config"], ""),
+                picks = " ".join(picks),
+                against = "the first" if order == 1 else "no test"
+            ))
+        return table
 
     def sectionEncodings(self):
         """A1's mean CV macro F1 with latency and rate coding, at its pick's filter, normalisation and readout."""
@@ -2227,7 +2261,7 @@ class Analysis:
         self.compareCV("M1", "B1", "sveb", "cv.M1-B1.sveb.delta", "cv.M1-B1.sveb.ci", "cv.M1-B1.sveb.p")
         self.compareCV("M1", "B1", "macro", "cv.M1-B1.macro.delta", "cv.M1-B1.macro.ci", "cv.M1-B1.macro.p")
 
-    # ============================================================ 4.6: controls without internal connections
+    # ============================================================ 4.6: controls without loops
     CONTROL_PAIRS = (("B1", "B2"), ("Q1", "Q2"), ("P1", "P2"), ("M1", "M2"))
 
     def sectionControls(self):
@@ -2596,11 +2630,11 @@ class Analysis:
         put("recall.full.accuracy.lower", float(full.min()), note)
         put("recall.full.accuracy.upper", float(full.max()), note)
         exceptions, exceptionsECG = ablated >= HIGH_ACCURACY, ablatedECG >= HIGH_ACCURACY
-        put("recall.ablated.exceptionSegments", int(exceptions.sum()), highNote + "; (seed, earlier segment) cases without connections")
+        put("recall.ablated.exceptionSegments", int(exceptions.sum()), highNote + "; (seed, earlier segment) cases without loops")
         put("recall.ablated.exceptionSeeds", int(exceptions.any(1).sum()), highNote)
         rest, restECG = ablated[~exceptions], ablatedECG[~exceptionsECG]
         note = (
-            "earlier segments without connections, the high cases left out; at M1's settings "
+            "earlier segments without loops, the high cases left out; at M1's settings "
             + (f"{restECG.min():.3f}-{restECG.max():.3f}" if restECG.size else "none")
             + f", {int(exceptionsECG.sum())} high case(s)"
         )
@@ -2609,7 +2643,7 @@ class Analysis:
 
     def sectionRecallECG(self):
         """The memory test's earlier segments (positions 1 to 3) at M1's settings (200 channels): each seed and
-        position with and without the internal connections, their difference, and the row Table 4.20 has at Maass's
+        position with and without the liquid's loops, their difference, and the row Table 4.20 has at Maass's
         scale, made the same way. Each accuracy is the share of the test inputs that position's readout gets right,
         every readout reading the state at the end of the last segment."""
         put = self.put
@@ -2640,7 +2674,7 @@ class Analysis:
                 put(
                     f"recall.ecg.difference.seed{seed}.position{position}",
                     float(full[i, j] - ablated[i, j]),
-                    "with minus without the internal connections, same seed and position"
+                    "with minus without the loops, same seed and position"
                 )
         highNote = f"at M1's settings; high = accuracy >= {HIGH_ACCURACY}"
         put(
@@ -2652,13 +2686,13 @@ class Analysis:
         put("recall.ecg.full.accuracy.lower", float(full.min()), note)
         put("recall.ecg.full.accuracy.upper", float(full.max()), note)
         exceptions = ablated >= HIGH_ACCURACY
-        put("recall.ecg.ablated.exceptionSegments", int(exceptions.sum()), highNote + "; (seed, earlier segment) cases without connections")
+        put("recall.ecg.ablated.exceptionSegments", int(exceptions.sum()), highNote + "; (seed, earlier segment) cases without loops")
         put("recall.ecg.ablated.exceptionSeeds", int(exceptions.any(1).sum()), highNote)
         rest = ablated[~exceptions]
-        note = "earlier segments without connections, the high cases left out (the rule at Maass's scale)"
+        note = "earlier segments without loops, the high cases left out (the rule at Maass's scale)"
         put("recall.ecg.ablated.accuracy.lower", float(rest.min()) if rest.size else None, note)
         put("recall.ecg.ablated.accuracy.upper", float(rest.max()) if rest.size else None, note)
-        note = "earlier segments without connections, every case"
+        note = "earlier segments without loops, every case"
         put("recall.ecg.ablated.all.lower", float(ablated.min()), note)
         put("recall.ecg.ablated.all.upper", float(ablated.max()), note)
 
@@ -2866,9 +2900,12 @@ def buildList(analysis):
                 continue
             configuration = values[f"rank.{row}.{position}"].raw
             thesisConfiguration = printedKey.split(".")[2]
-            note = f"rank {position}: configuration {configuration}"
+            ranked = analysis.rankings[row][int(position) - 1]
+            note = f"rank {ranked['rank']}{'=' if ranked['tiedWith'] else ''}: configuration {configuration}"
+            if ranked["tiedWith"]:
+                note += f", tied on mean rank with {', '.join(map(str, ranked['tiedWith']))} (order {position} by the run's rule)"
             if str(configuration) != thesisConfiguration:
-                note += f" (the thesis has configuration {thesisConfiguration} at this rank, key {printedKey})"
+                note += f"; the thesis has configuration {thesisConfiguration} here"
                 printedKey = f"cv.{row}.{configuration}.{statistic}"
         new = formatLike(value.raw, template, flag, value.operands)
         if flag == "rounded" and value.operands is not None:
@@ -2880,21 +2917,65 @@ def buildList(analysis):
             changed = ""
             note = (note + "; " if note else "") + f"the thesis prints the key {thesisValue[5:]} here"
         lines.append((section, identifier, printedKey, thesisValue, new, fullPrecision(value.raw), changed, note))
-    written = {line[2] for line in lines if line[4] != "—"}
-    for _, identifier, valueKey, _, _, printedKey in tableRows():
-        match = re.fullmatch(r"cv\.(A1|B1|Q1)\.#(\d+)\.\w+", valueKey)
-        if match and f"rank.{match.group(1)}.{match.group(2)}" in values and printedKey not in written:
-            analysis.problems.append(
-                f"{identifier}: the thesis's key {printedKey} names a configuration that is no longer at any of these "
-                f"ranks of {match.group(1)}; no value is written under it"
-            )
     return lines
+
+
+RANKING_COLUMNS = ["model", "rank", "order", "configuration", "setting", "mean_rank", "macro_f1", "sveb_f1", "veb_f1", "n_f1", "against_the_first", "pick"]
+
+
+def rankingLines(analysis):
+    """Each self-picking model's top configurations by the real cross-validation ranking: at least the top 5, every
+    one not significantly worse than the first, and every one tied on mean rank with the last of those."""
+    lines = []
+    for row in SELF_PICKING_ROWS:
+        table = analysis.rankings.get(row, [])
+        keep = max([5] + [entry["order"] for entry in table if not entry["against"].startswith("significantly worse")])
+        while keep < len(table) and round(table[keep]["meanrank"], 10) == round(table[keep - 1]["meanrank"], 10):
+            keep += 1
+        for entry in table[:keep]:
+            lines.append([
+                row,
+                f"{entry['rank']}{'=' if entry['tiedWith'] else ''}",
+                entry["order"],
+                entry["config"],
+                entry["setting"],
+                entry["meanrank"],
+                entry["macro"],
+                entry["sveb"],
+                entry["veb"],
+                entry["n"],
+                entry["against"],
+                entry["picks"]
+            ])
+    return lines
+
+
+def rankingText(lines):
+    """The rankings as markdown, for thesis_numbers.md and the screen."""
+    text = [
+        "Cross-validation on DS1, means over the 12 runs. 'Rank' is shared by configurations with the same mean rank",
+        "(marked '='); 'Order' is the run's own order (mean rank, then the higher macro F1, then the lower number), and",
+        "pick (a) is order 1. 'Against the first': Wilcoxon signed-rank test with Holm's correction (4.1.3).",
+        "",
+        "| Model | Rank | Order | Configuration | Setting | Mean rank | Macro F1 | SVEB F1 | VEB F1 | N F1 | Against the first | Pick |",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|"
+    ]
+    for line in lines:
+        model, rank, order, configuration, setting, meanRank, macro, sveb, veb, n, against, pick = line
+        text.append(
+            f"| {model} | {rank} | {order} | {configuration} | {setting} | {meanRank:.2f} | {macro:.4f} | {sveb:.4f} | "
+            f"{veb:.4f} | {n:.4f} | {against} | {pick} |"
+        )
+    return text
 
 
 def writeList(lines, analysis, header, folder):
     columns = ["section", "identifier", "key", "thesis_now", "new", "value", "changed", "note"]
     pandas.DataFrame(lines, columns = columns).to_csv(os.path.join(folder, "thesis_numbers.csv"), index = False)
+    rankings = rankingLines(analysis)
+    pandas.DataFrame(rankings, columns = RANKING_COLUMNS).to_csv(os.path.join(folder, "thesis_numbers_rankings.csv"), index = False)
     markdown = ["# Part III numbers from the output", ""] + [f"- {line}" for line in header] + [""]
+    markdown += ["", "## Rankings of the configurations · 4.2", ""] + rankingText(rankings) + [""]
     section = None
     for line in lines:
         if line[0] != section:
@@ -2948,6 +3029,8 @@ def main():
     ]
     writeList(lines, analysis, header, output.folder)
     print("\n".join(header))
+    print("\n== Rankings of the configurations · 4.2")
+    print("\n".join(rankingText(rankingLines(analysis))))
     section = None
     for line in lines:
         if line[0] != section:
@@ -2957,7 +3040,7 @@ def main():
     print("\nProblems:" if analysis.problems else "\nProblems: none")
     for problem in analysis.problems:
         print(f"  {problem}")
-    print(f"\nWritten: {os.path.join(output.folder, 'thesis_numbers.md')} and thesis_numbers.csv ('*' = differs from the thesis)")
+    print(f"\nWritten: {os.path.join(output.folder, 'thesis_numbers.md')}, thesis_numbers.csv and thesis_numbers_rankings.csv ('*' = differs from the thesis)")
 
 
 if __name__ == "__main__":

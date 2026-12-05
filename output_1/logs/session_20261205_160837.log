@@ -1,0 +1,20 @@
+[16:10:15] MODE FULL, SHARE 1/3, seeds [2026, 69, 420], 24 per-beat configurations, 12 CV runs, cuda (NVIDIA GeForce RTX 3090), work dir /root/lsm_ecg/output_1
+[16:10:15] == self-test
+[16:10:20]   check frontends_vs_authors: PASS, beats 16, morph-standard-latency/final same, morph-standard-latency/cv-r1f1 same, morph-standard-multi/final same, morph-standard-multi/cv-r1f1 same, morph-robust-latency/final same, morph-robust-latency/cv-r1f1 same, morph-robust-multi/final same, morph-robust-multi/cv-r1f1 same, median-standard-latency/final same, median-standard-latency/cv-r1f1 same, median-standard-multi/final same, median-standard-multi/cv-r1f1 same, median-robust-latency/final same, median-robust-latency/cv-r1f1 same, median-robust-multi/final same, median-robust-multi/cv-r1f1 same
+[16:10:22]   check encoding_alignment_morph: PASS, final/DS1 0 of 200 beats differ, final/DS2 0 of 200 beats differ, cv-r1f1/DS1 0 of 200 beats differ
+[16:10:23]   check controls_without_connections: PASS, paper parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True, maass parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True
+[16:10:23]   check picks_hand_example: PASS, pick_a 11, pick_b 3
+[16:10:30]   check brian2_paper_liquid: PASS, beats 3, spikes 18622, worst_open_loop_diff 8.881784197001252e-16, closed_loop_identical True
+[16:10:42]   check fast_path: PASS, paper True, maass True
+[16:10:42] == checks
+[16:10:42]   check folds_and_order_match_authors: PASS
+[16:10:42]   check class_counts_table_3_2: PASS
+[16:10:42] == the jobs
+[16:10:42] jobs run this session: 0
+[16:10:55] export: 768 result lines from 768 fits (13 s)
+[16:10:55]   share 1/3: 164 of 164 jobs done, 0 ready, 0 waiting
+[16:10:55]   share 2/3: 4 of 164 jobs done, 160 ready, 0 waiting
+[16:10:55]   share 3/3: 4 of 164 jobs done, 160 ready, 0 waiting
+[16:10:55]   share ANY: 0 of 32 jobs done, 0 ready, 32 waiting
+[16:10:55] download copy: not made, 352 job(s) of the plan not done yet (e.g. A1/morph-standard-rate/cv-r1f2)
+[16:10:55] results: /root/lsm_ecg/output_1/export

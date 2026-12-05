@@ -44,6 +44,20 @@
    "share": "1/3",
    "merge_dirs": [],
    "device": "NVIDIA GeForce RTX 3090"
+  },
+  {
+   "session": "20261205_160837",
+   "mode": "FULL",
+   "share": "1/3",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
+  },
+  {
+   "session": "20261205_161826",
+   "mode": "FULL",
+   "share": "1/3",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
   }
  ]
 }

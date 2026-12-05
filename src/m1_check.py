@@ -11,7 +11,7 @@ import sys
 
 CODE_DIRECTORY = os.path.dirname(os.path.abspath(__file__))
 NOTEBOOK_PATH = os.path.join(CODE_DIRECTORY, "build.ipynb")
-MACHINE = "P40"                                     # its entry in the notebook: data folder, CPU, RAM, GPU
+MACHINE = "RTX3090_1"                                     # its entry in the notebook: data folder, CPU, RAM, GPU
 BENCHMARK_DIRECTORY = "~/lsm_ecg/output"            # the BENCHMARK folder: the calibration the run uses
 WORK_DIRECTORY = "~/lsm_ecg/m1_check"               # this check's own folder: never merge it into the run
 FRONT_END = "morph-robust-multi"                    # configuration 11's front end

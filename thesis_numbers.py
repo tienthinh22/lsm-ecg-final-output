@@ -29,7 +29,6 @@ import json
 import math
 import os
 import re
-import sys
 
 import numpy
 import pandas
@@ -1348,7 +1347,8 @@ class Value:
 class Model:
     """One row at one configuration and training set: its seeds' fits and, on demand, their predictions on DS2."""
 
-    def __init__(self, output, row, configuration, training):
+    def __init__(self, output, row, configuration, training, expectedSeeds):
+        """expectedSeeds: the seeds the run fits this row with ([None] for A1); a model missing one is refused."""
         self.output, self.row, self.configuration, self.training = output, row, int(configuration), training
         results = output.results
         chosen = results[
@@ -1359,6 +1359,11 @@ class Model:
         fitOfSeed = {}
         for seed, fitName in zip(chosen["seed"], chosen["fit"]):
             fitOfSeed[seed] = fitName
+        if set(fitOfSeed) != set(expectedSeeds):
+            raise ValueError(
+                f"{row} c{self.configuration} {training}: fits for seeds {sorted(fitOfSeed, key = str)}, "
+                f"the run has {sorted(expectedSeeds, key = str)}"
+            )
         seedOrder = list(output.settings().get("LIQUID_RANDOM_SEEDS") or [])
         self.seeds = sorted(fitOfSeed, key = lambda seed: seedSortKey(seed, seedOrder))
         self.fitNames = [fitOfSeed[seed] for seed in self.seeds]
@@ -1380,13 +1385,20 @@ class Model:
             svebScores.append(score)
         return numpy.array(predictedClasses), numpy.array(svebScores)
 
+    def linesOn(self, test):
+        """The results.csv lines on a test set, one per seed of the model, in its seed order."""
+        lines = self.output.lines(self.row, self.configuration, self.training, test)
+        if sorted(lines["seed"], key = str) != sorted(self.seeds, key = str):
+            raise ValueError(f"{self.label} on {test}: lines for seeds {list(lines['seed'])}, the model has {self.seeds}")
+        order = [self.seeds.index(seed) for seed in lines["seed"]]
+        return lines.iloc[numpy.argsort(order, kind = "stable")]
+
     def measure(self, test, column):
         """A results.csv measure on a test set, averaged over the seeds."""
-        lines = self.output.lines(self.row, self.configuration, self.training, test)
-        return float(lines[column].mean())
+        return float(self.linesOn(test)[column].mean())
 
     def confusionMatrices(self, test):
-        lines = self.output.lines(self.row, self.configuration, self.training, test)
+        lines = self.linesOn(test)
         return numpy.array([json.loads(text) for text in lines["confusion_matrix"]], numpy.float64)
 
 
@@ -1454,8 +1466,38 @@ class Analysis:
     def model(self, row, training = "DS1"):
         key = (row, training)
         if key not in self.modelCache:
-            self.modelCache[key] = Model(self.output, row, self.pickOf(row), training)
+            self.modelCache[key] = Model(self.output, row, self.pickOf(row), training, self.expectedSeeds(row))
         return self.modelCache[key]
+
+    # ------------------------------------------------------------ what the run's plan runs (3.7, 3.8)
+    def expectedSeeds(self, row):
+        """The seeds every fit of the row has: none for A1, the run's liquid seeds otherwise."""
+        if row == "A1":
+            return [None]
+        seeds = self.output.settings().get("LIQUID_RANDOM_SEEDS") or self.constant("LIQUID_SEEDS")
+        return [int(seed) for seed in seeds]
+
+    def requireSeeds(self, seeds, row, what):
+        """A per-seed result must cover the run's seeds, each once: a mean or a range over fewer would quietly leave
+        one out."""
+        found = [None if seed is None else int(float(seed)) for seed in seeds]
+        expected = self.expectedSeeds(row)
+        if sorted(found, key = str) != sorted(expected, key = str):
+            raise ValueError(f"{what}: seeds {found}, the run has {expected}")
+
+    def expectedSplits(self):
+        """The cross-validation runs of the plan: cv-r<repeat>f<fold>, 3 repeats of CROSS_VALIDATION_FOLDS folds."""
+        repeats, folds = len(self.constant("CROSS_VALIDATION_SEEDS")), int(self.constant("CROSS_VALIDATION_FOLDS"))
+        return [f"cv-r{repeat}f{fold}" for repeat in range(1, repeats + 1) for fold in range(1, folds + 1)]
+
+    def expectedConfigurations(self, row):
+        """The configurations a self-picking row runs on the cross-validation runs: P1 and M1 the streaming ones, the
+        others all 24."""
+        if row in ("P1", "M1"):
+            configurations = self.output.settings().get("STREAM_CONFIGURATIONS") or self.constant("STREAM_CONFIGURATIONS")
+        else:
+            configurations = self.constant("CONFIGURATIONS")
+        return sorted(int(configuration) for configuration in configurations)
 
     def warmModel(self, row):
         return self.model(row, f"DS1-from{WARM_SECONDS}s" if row in STREAMING_ROWS else "DS1")
@@ -1569,17 +1611,32 @@ class Analysis:
 
     # ------------------------------------------------------------ cross-validation on DS1
     def cvScores(self, row):
-        """Per CV run (rows, in order) and configuration (columns): the seed means of macro F1 and the class F1s."""
+        """Per CV run (rows, in order) and configuration (columns): the seed means of macro F1 and the class F1s.
+        Every (run, configuration, seed) of the plan must be there exactly once: a missing run, configuration or seed
+        would change the ranking and the picks without notice (the run's own pick waits for all of them)."""
         results = self.output.results
         lines = results[(results["row"] == row) & (results["test"] == "val") & results["train"].str.startswith("cv-")]
         if not len(lines):
             raise LookupError(f"results.csv has no cross-validation lines of {row}")
-        seedCounts = lines.groupby(["train", "config"]).size()
-        if seedCounts.nunique() != 1:
-            raise ValueError(f"{row}: not every (run, configuration) has the same number of seeds")
+        splits, configurations, seeds = self.expectedSplits(), self.expectedConfigurations(row), self.expectedSeeds(row)
+        present = {}
+        for split, configuration, seed in zip(lines["train"], lines["config"], lines["seed"]):
+            key = (split, int(configuration), seed)
+            present[key] = present.get(key, 0) + 1
+        expected = {(split, configuration, seed) for split in splits for configuration in configurations for seed in seeds}
+        missing = sorted(expected - set(present), key = str)
+        unplanned = sorted(set(present) - expected, key = str)
+        repeated = sorted((key for key, count in present.items() if count > 1), key = str)
+        if missing or unplanned or repeated:
+            describe = lambda keys: ", ".join(f"{split} c{configuration} s{seed}" for split, configuration, seed in keys[:3])
+            raise ValueError(
+                f"{row}: cross-validation incomplete or inconsistent ({len(splits)} runs x {len(configurations)} "
+                f"configurations x {len(seeds)} seed(s) planned): {len(missing)} missing"
+                + (f" (e.g. {describe(missing)})" if missing else "")
+                + f", {len(unplanned)} not in the plan" + (f" (e.g. {describe(unplanned)})" if unplanned else "")
+                + f", {len(repeated)} repeated" + (f" (e.g. {describe(repeated)})" if repeated else "")
+            )
         means = lines.groupby(["train", "config"])[["macro_f1", "f1_N", "f1_SVEB", "f1_VEB"]].mean()
-        splits = sorted(lines["train"].unique(), key = splitSortKey)
-        configurations = sorted(lines["config"].unique().tolist())
         tables = {
             column: means[column].unstack("config").reindex(index = splits, columns = configurations)
             for column in means.columns
@@ -1619,7 +1676,11 @@ class Analysis:
         results = self.output.results
         lines = results[(results["test"] == "val") & results["train"].str.startswith("cv-")]
         ratios, counts = [], {}
-        for split in sorted(lines["train"].unique(), key = splitSortKey):
+        splits = self.expectedSplits()
+        absent = [split for split in splits if not (lines["train"] == split).any()]
+        if absent:
+            raise ValueError(f"no fit of the cross-validation run(s) {', '.join(absent)} in results.csv")
+        for split in splits:
             fitName = lines[lines["train"] == split]["fit"].iloc[0]
             fit = self.output.readJSON(self.output.fitPath(fitName, "json"))
             if not fit:
@@ -1673,6 +1734,7 @@ class Analysis:
             lines = lines[lines["split"] == "final"]
         if not len(lines):
             raise LookupError(f"liquids.csv has no {row} at {self.frontEndOf(row)}")
+        self.requireSeeds(lines["seed"], row, f"liquids.csv, {row} at {self.frontEndOf(row)}")
         return lines.sort_values("seed")
 
     # ============================================================ Chapter 3: data, splits, sizes
@@ -1749,7 +1811,10 @@ class Analysis:
     def sectionFolds(self):
         results = self.output.results
         lines = results[(results["test"] == "val") & results["train"].str.startswith("cv-")]
-        splits = sorted(lines["train"].unique(), key = splitSortKey)
+        splits = self.expectedSplits()
+        absent = [split for split in splits if not (lines["train"] == split).any()]
+        if absent:
+            raise ValueError(f"no fit of the cross-validation run(s) {', '.join(absent)} in results.csv")
         put = self.put
         put("cv.folds.total", len(splits), ", ".join(splits))
         put("cv.corrected.t.critical", float(scipy.stats.t.ppf(0.975, len(splits) - 1)), f"t quantile 0.975, {len(splits) - 1} df")
@@ -1821,66 +1886,76 @@ class Analysis:
 
     # ============================================================ 4.2: choosing configurations
     def sectionSelection(self):
-        put = self.put
+        """Each self-picking row on its own (one row still running must not hide the others), then the common pick."""
         pickNote = []
         for row in SELF_PICKING_ROWS:
-            entries, macro, ranks, configurations, splits = self.ranking(row)
-            for position, entry in enumerate(entries, 1):
-                put(f"rank.{row}.{position}", entry["config"])
-                for statistic in ("meanrank", "macro", "sveb", "veb", "n"):
-                    put(f"cv.{row}.#{position}.{statistic}", entry[statistic], f"configuration {entry['config']}")
-                    put(f"cv.{row}.{entry['config']}.{statistic}", entry[statistic])
-                put(f"cv.{row}.{entry['config']}.order", position)
-            pickA = entries[0]["config"]
-            pickB = sorted(entries, key = lambda entry: (-round(entry["sveb"], 10), entry["config"]))[0]["config"]
-            saved = self.output.picks.get(row, {})
-            if saved and (saved.get("pick_a_friedman"), saved.get("pick_b_sveb")) != (pickA, pickB):
-                self.problems.append(
-                    f"{row}: picks recomputed from results.csv ({pickA}, {pickB}) differ from picks.json "
-                    f"({saved.get('pick_a_friedman')}, {saved.get('pick_b_sveb')})"
-                )
-            pickNote.append(f"{row} (a) {pickA}, (b) {pickB}")
-            runCount, configurationCount = macro.shape
-            if configurationCount < 2 or runCount < 2:
-                self.problems.append(f"{row}: {configurationCount} configuration(s) x {runCount} run(s), no Friedman test")
-                continue
-            chiSquare = 12.0 * runCount / (configurationCount * (configurationCount + 1)) * float(
-                ((ranks.mean(0) - (configurationCount + 1) / 2.0) ** 2).sum()
-            )
-            friedmanP = float(scipy.stats.chi2.sf(chiSquare, configurationCount - 1))
-            denominator = runCount * (configurationCount - 1) - chiSquare
-            imanF = (runCount - 1) * chiSquare / denominator if denominator > 0 else float("inf")
-            note = f"{configurationCount} configurations x {runCount} runs, ranks within runs (ties: mean rank), no tie correction"
-            put(f"cv.{row}.friedman.chi2", chiSquare, note)
-            put(f"cv.{row}.friedman.p", friedmanP, note + f"; chi2 with {configurationCount - 1} df")
-            put(f"cv.{row}.imanF", imanF, note + f"; F({configurationCount - 1}, {(configurationCount - 1) * (runCount - 1)})")
-            best = configurations.index(pickA)
-            if friedmanP >= ALPHA:
-                put(f"cv.{row}.holm.equivalent", configurationCount, f"Friedman p >= {ALPHA}: no post-hoc test, none differs")
-            else:
-                pValues = sorted(
-                    (wilcoxonPValue(macro[:, best], macro[:, i]), configurations[i])
-                    for i in range(configurationCount) if i != best
-                )
-                rejected = 0
-                for i, (pValue, _) in enumerate(pValues):
-                    if pValue <= ALPHA / (len(pValues) - i):
-                        rejected += 1
-                    else:
-                        break
-                kept = [pickA] + [configuration for _, configuration in pValues[rejected:]]
-                put(
-                    f"cv.{row}.holm.equivalent",
-                    configurationCount - rejected,
-                    f"Wilcoxon signed-rank (paired by run) of {pickA} against each, Holm at {ALPHA}; not different: "
-                    + ", ".join(str(configuration) for configuration in sorted(kept))
-                )
-        allPicks = {(self.output.picks.get(row) or {}).get(key) for row in SELF_PICKING_ROWS for key in ("pick_a_friedman", "pick_b_sveb")}
-        put(
+            try:
+                self.selectionOfRow(row, pickNote)
+            except Exception as error:     # noqa: BLE001
+                self.problems.append(f"4.2 configurations, {row}: {type(error).__name__}: {error}")
+        picksOfRows = [(self.output.picks.get(row) or {}) for row in SELF_PICKING_ROWS]
+        allPicks = {picks.get(key) for picks in picksOfRows for key in ("pick_a_friedman", "pick_b_sveb")}
+        if None in allPicks:
+            raise LookupError("picks.json does not have both picks of every row of " + ", ".join(SELF_PICKING_ROWS))
+        self.put(
             "selection.common",
             str(allPicks.pop()) if len(allPicks) == 1 else "none",
             "both picks of A1, B1, P1, M1, Q1: " + "; ".join(pickNote)
         )
+
+    def selectionOfRow(self, row, pickNote):
+        put = self.put
+        entries, macro, ranks, configurations, splits = self.ranking(row)
+        for position, entry in enumerate(entries, 1):
+            put(f"rank.{row}.{position}", entry["config"])
+            for statistic in ("meanrank", "macro", "sveb", "veb", "n"):
+                put(f"cv.{row}.#{position}.{statistic}", entry[statistic], f"configuration {entry['config']}")
+                put(f"cv.{row}.{entry['config']}.{statistic}", entry[statistic])
+            put(f"cv.{row}.{entry['config']}.order", position)
+        pickA = entries[0]["config"]
+        pickB = sorted(entries, key = lambda entry: (-round(entry["sveb"], 10), entry["config"]))[0]["config"]
+        saved = self.output.picks.get(row, {})
+        if saved and (saved.get("pick_a_friedman"), saved.get("pick_b_sveb")) != (pickA, pickB):
+            self.problems.append(
+                f"{row}: picks recomputed from results.csv ({pickA}, {pickB}) differ from picks.json "
+                f"({saved.get('pick_a_friedman')}, {saved.get('pick_b_sveb')})"
+            )
+        pickNote.append(f"{row} (a) {pickA}, (b) {pickB}")
+        runCount, configurationCount = macro.shape
+        if configurationCount < 2 or runCount < 2:
+            self.problems.append(f"{row}: {configurationCount} configuration(s) x {runCount} run(s), no Friedman test")
+            return
+        chiSquare = 12.0 * runCount / (configurationCount * (configurationCount + 1)) * float(
+            ((ranks.mean(0) - (configurationCount + 1) / 2.0) ** 2).sum()
+        )
+        friedmanP = float(scipy.stats.chi2.sf(chiSquare, configurationCount - 1))
+        denominator = runCount * (configurationCount - 1) - chiSquare
+        imanF = (runCount - 1) * chiSquare / denominator if denominator > 0 else float("inf")
+        note = f"{configurationCount} configurations x {runCount} runs, ranks within runs (ties: mean rank), no tie correction"
+        put(f"cv.{row}.friedman.chi2", chiSquare, note)
+        put(f"cv.{row}.friedman.p", friedmanP, note + f"; chi2 with {configurationCount - 1} df")
+        put(f"cv.{row}.imanF", imanF, note + f"; F({configurationCount - 1}, {(configurationCount - 1) * (runCount - 1)})")
+        best = configurations.index(pickA)
+        if friedmanP >= ALPHA:
+            put(f"cv.{row}.holm.equivalent", configurationCount, f"Friedman p >= {ALPHA}: no post-hoc test, none differs")
+        else:
+            pValues = sorted(
+                (wilcoxonPValue(macro[:, best], macro[:, i]), configurations[i])
+                for i in range(configurationCount) if i != best
+            )
+            rejected = 0
+            for i, (pValue, _) in enumerate(pValues):
+                if pValue <= ALPHA / (len(pValues) - i):
+                    rejected += 1
+                else:
+                    break
+            kept = [pickA] + [configuration for _, configuration in pValues[rejected:]]
+            put(
+                f"cv.{row}.holm.equivalent",
+                configurationCount - rejected,
+                f"Wilcoxon signed-rank (paired by run) of {pickA} against each, Holm at {ALPHA}; not different: "
+                + ", ".join(str(configuration) for configuration in sorted(kept))
+            )
 
     def sectionEncodings(self):
         """A1's mean CV macro F1 with latency and rate coding, at its pick's filter, normalisation and readout."""
@@ -1972,8 +2047,8 @@ class Analysis:
         first, second = model("M1"), model("B1")
         if first.seeds != second.seeds:
             raise ValueError("M1 and B1 have different seeds")
-        perSeedFirst = first.output.lines("M1", first.configuration, "DS1", "DS2").set_index("seed")["f1_SVEB"]
-        perSeedSecond = second.output.lines("B1", second.configuration, "DS1", "DS2").set_index("seed")["f1_SVEB"]
+        perSeedFirst = first.linesOn("DS2").set_index("seed")["f1_SVEB"]
+        perSeedSecond = second.linesOn("DS2").set_index("seed")["f1_SVEB"]
         perSeed = numpy.array([perSeedFirst[seed] - perSeedSecond[seed] for seed in first.seeds])
         note = "per seed: " + ", ".join(f"{seed} {value:+.4f}" for seed, value in zip(first.seeds, perSeed))
         self.put("full.M1-B1.delta.seeds.lower", float(perSeed.min()), note)
@@ -2208,6 +2283,7 @@ class Analysis:
         result = self.output.forgetting.get(frontEnd)
         if not result:
             raise LookupError(f"forgetting_time.json has no {frontEnd} (M1's pick)")
+        self.requireSeeds(result["seeds"].keys(), "M1", f"forgetting_time.json, {frontEnd}")
         allTimes, perSeed = [], {}
         for seed, seedResult in result["seeds"].items():
             times = numpy.array([numpy.inf if value is None else value for value in seedResult["times_s"]], float)
@@ -2422,6 +2498,8 @@ class Analysis:
         gains = sorted({float(value) for value in calibration["g"].values()})
         put("calibration.chosen.g", gains[0] if len(gains) == 1 else ", ".join(map(str, gains)), "smallest tied g (one-standard-error rule)")
         put("calibration.chosen.input", float(calibration["input_scale"]))
+        self.requireSeeds(calibration["g"].keys(), "M1", f"maass_calibration.json, {frontEnd}, g")
+        self.requireSeeds(calibration["g_maass"].keys(), "M1", f"maass_calibration.json, {frontEnd}, g_maass")
         ratios = {seed: float(calibration["g"][seed]) / float(value) for seed, value in calibration["g_maass"].items()}
         put(
             "calibration.chosen.relative",
@@ -2431,6 +2509,8 @@ class Analysis:
         memory = self.output.memory.get(frontEnd)
         if not memory:
             raise LookupError(f"memory_test.json has no {frontEnd}")
+        for scale in ("maass_scale", "seeds"):
+            self.requireSeeds(memory[scale].keys(), "M1", f"memory_test.json, {frontEnd}, {scale}")
         accuracy = lambda scale, version: numpy.array(
             [memory[scale][seed][version]["accuracy_per_segment_oldest_first"] for seed in sorted(memory[scale])],
             float
@@ -2657,12 +2737,17 @@ def buildList(analysis):
             continue
         note = value.note
         match = re.fullmatch(r"cv\.(A1|B1|Q1)\.#(\d+)\.(\w+)", valueKey)
-        if match and f"rank.{match.group(1)}.{match.group(2)}" in values:
-            configuration = values[f"rank.{match.group(1)}.{match.group(2)}"].raw
+        if match:                      # a rank position: the key names the configuration now at that rank
+            row, position, statistic = match.groups()
+            if f"rank.{row}.{position}" not in values:
+                lines.append((section, identifier, printedKey, thesisValue, "—", "", "", f"rank {position} of {row} unknown"))
+                continue
+            configuration = values[f"rank.{row}.{position}"].raw
             thesisConfiguration = printedKey.split(".")[2]
-            note = f"rank {match.group(2)}: configuration {configuration}"
+            note = f"rank {position}: configuration {configuration}"
             if str(configuration) != thesisConfiguration:
-                note += f" (the thesis has {thesisConfiguration}; key cv.{match.group(1)}.{configuration}.{match.group(3)})"
+                note += f" (the thesis has configuration {thesisConfiguration} at this rank, key {printedKey})"
+                printedKey = f"cv.{row}.{configuration}.{statistic}"
         new = formatLike(value.raw, thesisValue, flag, value.operands)
         if flag == "rounded" and value.operands is not None:
             note = (note + "; " if note else "") + "difference of the two values rounded as printed"
@@ -2671,6 +2756,14 @@ def buildList(analysis):
             changed = ""
             note = (note + "; " if note else "") + f"the thesis prints the key {thesisValue[5:]} here"
         lines.append((section, identifier, printedKey, thesisValue, new, fullPrecision(value.raw), changed, note))
+    written = {line[2] for line in lines if line[4] != "—"}
+    for _, identifier, valueKey, _, _, printedKey in tableRows():
+        match = re.fullmatch(r"cv\.(A1|B1|Q1)\.#(\d+)\.\w+", valueKey)
+        if match and f"rank.{match.group(1)}.{match.group(2)}" in values and printedKey not in written:
+            analysis.problems.append(
+                f"{identifier}: the thesis's key {printedKey} names a configuration that is no longer at any of these "
+                f"ranks of {match.group(1)}; no value is written under it"
+            )
     return lines
 
 

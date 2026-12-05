@@ -506,3 +506,33 @@
 [07:33:28]     fit Q1__c22__s2026__cv-r2f3: macro F1 0.3831, SVEB F1 0.115, VEB F1 0.119
 [07:33:28]     fit Q1__c22__s420__cv-r2f3: macro F1 0.4021, SVEB F1 0.163, VEB F1 0.131
 [07:33:29]     fit Q1__c22__s69__cv-r2f3: macro F1 0.4048, SVEB F1 0.179, VEB F1 0.122
+[07:41:55]     Q1 median-robust-latency cv-r3f2 seed 2026: 3.01 Hz, {'g': 0.1, 'input_size': 0.009130736213629045}, 564 s
+[07:41:56]     Q1 median-robust-latency cv-r3f2 seed 69: 2.03 Hz, {'g': 0.1, 'input_size': 0.009130736213629045}, 564 s
+[07:41:56]     Q1 median-robust-latency cv-r3f2 seed 420: 2.41 Hz, {'g': 0.1, 'input_size': 0.009130736213629045}, 564 s
+[07:41:56] == job Q1/median-robust-multi/cv-r1f1
+[07:42:27]     fit Q1__c21__s2026__cv-r3f2: macro F1 0.5226, SVEB F1 0.000, VEB F1 0.602
+[07:42:28]     fit Q1__c21__s69__cv-r3f2: macro F1 0.5285, SVEB F1 0.000, VEB F1 0.619
+[07:42:28]     fit Q1__c21__s420__cv-r3f2: macro F1 0.4971, SVEB F1 0.000, VEB F1 0.529
+[07:42:56]     fit Q1__c22__s2026__cv-r3f2: macro F1 0.5217, SVEB F1 0.000, VEB F1 0.599
+[07:42:56]     fit Q1__c22__s69__cv-r3f2: macro F1 0.5306, SVEB F1 0.000, VEB F1 0.625
+[07:42:56]     fit Q1__c22__s420__cv-r3f2: macro F1 0.4904, SVEB F1 0.000, VEB F1 0.509
+[07:51:19]     Q1 median-robust-multi cv-r1f1 seed 2026: 3.46 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 562 s
+[07:51:19]     Q1 median-robust-multi cv-r1f1 seed 69: 3.30 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 562 s
+[07:51:19]     Q1 median-robust-multi cv-r1f1 seed 420: 3.46 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 562 s
+[07:51:20] == job Q1/median-robust-multi/cv-r1f4
+[07:51:51]     fit Q1__c23__s2026__cv-r1f1: macro F1 0.6426, SVEB F1 0.189, VEB F1 0.761
+[07:51:51]     fit Q1__c23__s69__cv-r1f1: macro F1 0.6482, SVEB F1 0.211, VEB F1 0.755
+[07:51:51]     fit Q1__c23__s420__cv-r1f1: macro F1 0.6333, SVEB F1 0.127, VEB F1 0.795
+[07:52:19]     fit Q1__c24__s2026__cv-r1f1: macro F1 0.6424, SVEB F1 0.190, VEB F1 0.759
+[07:52:19]     fit Q1__c24__s420__cv-r1f1: macro F1 0.6335, SVEB F1 0.127, VEB F1 0.795
+[07:52:20]     fit Q1__c24__s69__cv-r1f1: macro F1 0.6400, SVEB F1 0.200, VEB F1 0.741
+[08:00:43]     Q1 median-robust-multi cv-r1f4 seed 2026: 3.39 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 562 s
+[08:00:43]     Q1 median-robust-multi cv-r1f4 seed 69: 3.24 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 562 s
+[08:00:43]     Q1 median-robust-multi cv-r1f4 seed 420: 3.39 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 562 s
+[08:00:43] == job Q1/median-robust-multi/cv-r2f3
+[08:01:14]     fit Q1__c23__s420__cv-r1f4: macro F1 0.6939, SVEB F1 0.365, VEB F1 0.765
+[08:01:14]     fit Q1__c23__s69__cv-r1f4: macro F1 0.7223, SVEB F1 0.402, VEB F1 0.805
+[08:01:14]     fit Q1__c23__s2026__cv-r1f4: macro F1 0.6931, SVEB F1 0.426, VEB F1 0.711
+[08:01:41]     fit Q1__c24__s420__cv-r1f4: macro F1 0.6896, SVEB F1 0.360, VEB F1 0.758
+[08:01:41]     fit Q1__c24__s69__cv-r1f4: macro F1 0.7290, SVEB F1 0.413, VEB F1 0.812
+[08:01:41]     fit Q1__c24__s2026__cv-r1f4: macro F1 0.7039, SVEB F1 0.427, VEB F1 0.737

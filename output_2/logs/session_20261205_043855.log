@@ -149,3 +149,6 @@
 [04:55:35]     fit B1__c20__s69__cv-r1f2: macro F1 0.5967, SVEB F1 0.148, VEB F1 0.655
 [04:55:36] == job B1/median-standard-multi/cv-r3f3
 [04:55:44]     fit B1__c20__s2026__cv-r1f2: macro F1 0.5781, SVEB F1 0.164, VEB F1 0.585
+[04:55:54]     B1 median-standard-multi cv-r3f3 seed 2026: 9.20 Hz, {'A_in': 2.4746486764066056, 'mu_in': 0.18184399437799695}, 13 s
+[04:55:55]     B1 median-standard-multi cv-r3f3 seed 69: 9.08 Hz, {'A_in': 2.4746486764066056, 'mu_in': 0.18184399437799695}, 13 s
+[04:55:56]     B1 median-standard-multi cv-r3f3 seed 420: 9.23 Hz, {'A_in': 2.4746486764066056, 'mu_in': 0.18184399437799695}, 13 s

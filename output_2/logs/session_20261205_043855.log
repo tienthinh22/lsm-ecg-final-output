@@ -127,3 +127,25 @@
 [04:53:04]     fit B1__c19__s420__cv-r1f2: macro F1 0.5890, SVEB F1 0.132, VEB F1 0.648
 [04:53:15]     fit B1__c19__s69__cv-r2f1: macro F1 0.4222, SVEB F1 0.014, VEB F1 0.308
 [04:53:35]     fit B1__c19__s2026__cv-r2f4: macro F1 0.5157, SVEB F1 0.083, VEB F1 0.533
+[04:53:53]     fit B1__c19__s420__cv-r2f1: macro F1 0.4416, SVEB F1 0.041, VEB F1 0.335
+[04:53:57]     fit B1__c19__s69__cv-r2f4: macro F1 0.5505, SVEB F1 0.111, VEB F1 0.597
+[04:54:00]     fit B1__c19__s420__cv-r2f4: macro F1 0.5156, SVEB F1 0.085, VEB F1 0.531
+[04:54:08]     fit B1__c19__s2026__cv-r3f3: macro F1 0.4975, SVEB F1 0.051, VEB F1 0.503
+[04:54:40]     fit B1__c24__s69__cv-r2f4: macro F1 0.6394, SVEB F1 0.239, VEB F1 0.722
+[04:54:41]     fit B1__c24__s420__cv-r2f1: macro F1 0.6234, SVEB F1 0.278, VEB F1 0.631
+[04:54:42] == job B1/median-standard-multi/cv-r2f1
+[04:54:42]     fit B1__c24__s2026__cv-r2f4: macro F1 0.6423, SVEB F1 0.271, VEB F1 0.701
+[04:55:01]     B1 median-standard-multi cv-r2f1 seed 2026: 9.52 Hz, {'A_in': 2.4154634850175265, 'mu_in': 0.1862996492355318}, 13 s
+[04:55:01]     fit B1__c24__s420__cv-r2f4: macro F1 0.6469, SVEB F1 0.254, VEB F1 0.729
+[04:55:02]     B1 median-standard-multi cv-r2f1 seed 69: 9.40 Hz, {'A_in': 2.4154634850175265, 'mu_in': 0.1862996492355318}, 13 s
+[04:55:02]     B1 median-standard-multi cv-r2f1 seed 420: 9.56 Hz, {'A_in': 2.4154634850175265, 'mu_in': 0.1862996492355318}, 13 s
+[04:55:10]     fit B1__c24__s2026__cv-r3f3: macro F1 0.5192, SVEB F1 0.108, VEB F1 0.515
+[04:55:12] == job B1/median-standard-multi/cv-r2f4
+[04:55:23]     fit B1__c24__s420__cv-r3f3: macro F1 0.5120, SVEB F1 0.106, VEB F1 0.496
+[04:55:23]     fit B1__c24__s69__cv-r3f3: macro F1 0.4910, SVEB F1 0.112, VEB F1 0.441
+[04:55:31]     B1 median-standard-multi cv-r2f4 seed 2026: 9.85 Hz, {'A_in': 2.3585501173200383, 'mu_in': 0.1907951824705443}, 13 s
+[04:55:31]     B1 median-standard-multi cv-r2f4 seed 69: 9.72 Hz, {'A_in': 2.3585501173200383, 'mu_in': 0.1907951824705443}, 13 s
+[04:55:32]     B1 median-standard-multi cv-r2f4 seed 420: 9.88 Hz, {'A_in': 2.3585501173200383, 'mu_in': 0.1907951824705443}, 13 s
+[04:55:35]     fit B1__c20__s69__cv-r1f2: macro F1 0.5967, SVEB F1 0.148, VEB F1 0.655
+[04:55:36] == job B1/median-standard-multi/cv-r3f3
+[04:55:44]     fit B1__c20__s2026__cv-r1f2: macro F1 0.5781, SVEB F1 0.164, VEB F1 0.585

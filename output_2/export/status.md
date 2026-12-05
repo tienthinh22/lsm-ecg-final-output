@@ -1,16 +1,28 @@
-# Status (2026-12-05T15:09:18+00:00 UTC, session 20261205_043855)
+# Status (2026-12-05T17:34:42+00:00 UTC, session 20261205_162142)
 
 ready = can run now on that share's machine; waiting = needs other work first.
 
 | share | jobs | done | ready | waiting |
 |---|---|---|---|---|
-| 1/3 | 164 | 4 | 160 | 0 |
-| 2/3 | 164 | 164 | 0 | 0 |
-| 3/3 | 164 | 4 | 160 | 0 |
-| ANY | 32 | 0 | 0 | 32 |
-- share ANY waiting: pick/A1 <- A1/morph-standard-rate/cv-r1f1
-- share ANY waiting: pick/B1 <- B1/morph-standard-rate/cv-r1f1
-- share ANY waiting: pick/P1 <- P1/morph-robust-multi/cv-r1f1
-- share ANY waiting: pick/M1 <- M1/morph-robust-multi/cv-r1f1
-- share ANY waiting: pick/Q1 <- Q1/morph-standard-rate/cv-r1f1
-- share ANY waiting: A1/final (at A1's picks) <- pick/A1
+| 1/3 | 207 | 164 | 24 | 19 |
+| 2/3 | 207 | 196 | 0 | 11 |
+| 3/3 | 208 | 164 | 25 | 19 |
+| ANY | 5 | 5 | 0 | 0 |
+- share 1/3 waiting: M2/morph-robust-multi/cv-r1f1 <- M1/morph-robust-multi/final
+- share 1/3 waiting: M2/morph-robust-multi/cv-r1f4 <- M1/morph-robust-multi/final
+- share 1/3 waiting: M2/morph-robust-multi/cv-r2f3 <- M1/morph-robust-multi/final
+- share 1/3 waiting: M2/morph-robust-multi/cv-r3f2 <- M1/morph-robust-multi/final
+- share 1/3 waiting: Q2/morph-standard-multi/cv-r1f1 <- Q1/morph-standard-multi/final
+- share 1/3 waiting: Q2/morph-standard-multi/cv-r1f4 <- Q1/morph-standard-multi/final
+- share 2/3 waiting: P2/morph-robust-multi/final <- P1/morph-robust-multi/final
+- share 2/3 waiting: M2/morph-robust-multi/cv-r1f2 <- M1/morph-robust-multi/final
+- share 2/3 waiting: M2/morph-robust-multi/cv-r2f1 <- M1/morph-robust-multi/final
+- share 2/3 waiting: M2/morph-robust-multi/cv-r2f4 <- M1/morph-robust-multi/final
+- share 2/3 waiting: M2/morph-robust-multi/cv-r3f3 <- M1/morph-robust-multi/final
+- share 2/3 waiting: Q2/morph-standard-multi/cv-r1f2 <- Q1/morph-standard-multi/final
+- share 3/3 waiting: B2/morph-robust-multi/final <- B1/morph-robust-multi/final
+- share 3/3 waiting: M2/morph-robust-multi/final <- M1/morph-robust-multi/final
+- share 3/3 waiting: M2/morph-robust-multi/cv-r1f3 <- M1/morph-robust-multi/final
+- share 3/3 waiting: M2/morph-robust-multi/cv-r2f2 <- M1/morph-robust-multi/final
+- share 3/3 waiting: M2/morph-robust-multi/cv-r3f1 <- M1/morph-robust-multi/final
+- share 3/3 waiting: M2/morph-robust-multi/cv-r3f4 <- M1/morph-robust-multi/final

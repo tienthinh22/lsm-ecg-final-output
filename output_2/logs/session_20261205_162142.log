@@ -29,3 +29,202 @@
 [16:26:40]     fit B1__c24__s420__DS1: macro F1 0.6229, SVEB F1 0.107, VEB F1 0.807
 [16:26:43]     fit B1__c24__s69__DS1: macro F1 0.6261, SVEB F1 0.108, VEB F1 0.815
 [16:26:43]     fit B1__c24__s2026__DS1: macro F1 0.6346, SVEB F1 0.106, VEB F1 0.840
+[16:39:17]     M1 median-robust-multi final seed 2026: 3.17 Hz on DS1, silent 0.16, 907 s
+[16:39:17]     M1 median-robust-multi final seed 69: 3.07 Hz on DS1, silent 0.21, 907 s
+[16:39:17]     M1 median-robust-multi final seed 420: 3.11 Hz on DS1, silent 0.22, 907 s
+[16:39:19] == job refit/B1/median-robust-multi/no201
+[16:39:19] == job Q1/median-robust-multi/final
+[16:40:22]     fit M1__c24__s2026__DS1: macro F1 0.6547, SVEB F1 0.114, VEB F1 0.882
+[16:40:22]     fit M1__c24__s420__DS1: macro F1 0.6678, SVEB F1 0.133, VEB F1 0.899
+[16:40:24]     fit M1__c24__s69__DS1: macro F1 0.6496, SVEB F1 0.102, VEB F1 0.877
+[16:41:49]     fit B1__c24__s2026__DS1-no201: macro F1 0.6302, SVEB F1 0.065, VEB F1 0.865
+[16:41:49]     fit B1__c24__s420__DS1-no201: macro F1 0.6257, SVEB F1 0.066, VEB F1 0.851
+[16:41:53]     fit B1__c24__s69__DS1-no201: macro F1 0.6280, SVEB F1 0.062, VEB F1 0.861
+[16:57:54]     Q1 median-robust-multi final seed 2026: 3.49 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 1115 s
+[16:57:55]     Q1 median-robust-multi final seed 69: 3.34 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 1115 s
+[16:57:55]     Q1 median-robust-multi final seed 420: 3.49 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 1115 s
+[16:57:55] == job refit/M1/median-robust-multi/from10s
+[16:57:56] == job refit/M1/median-robust-multi/from20s
+[16:57:56] == job refit/M1/median-robust-multi/from30s
+[16:57:56] == job refit/M1/median-robust-multi/from60s
+[16:57:56] == job refit/M1/median-robust-multi/no201
+[16:57:57] == job B2/median-robust-multi/cv-r1f2
+[16:58:08]     B2 median-robust-multi cv-r1f2 seed 2026: 11.12 Hz, {'A_in': 1.239607392544039, 'mu_in': 0.3630181642241323}, 10 s
+[16:58:08]     B2 median-robust-multi cv-r1f2 seed 69: 10.30 Hz, {'A_in': 1.239607392544039, 'mu_in': 0.3630181642241323}, 10 s
+[16:58:09]     B2 median-robust-multi cv-r1f2 seed 420: 10.12 Hz, {'A_in': 1.239607392544039, 'mu_in': 0.3630181642241323}, 10 s
+[16:58:10] == job B2/median-robust-multi/cv-r2f1
+[16:58:20]     B2 median-robust-multi cv-r2f1 seed 2026: 10.66 Hz, {'A_in': 1.3747102517769685, 'mu_in': 0.327341706674788}, 9 s
+[16:58:21]     B2 median-robust-multi cv-r2f1 seed 69: 10.46 Hz, {'A_in': 1.3747102517769685, 'mu_in': 0.327341706674788}, 9 s
+[16:58:21]     B2 median-robust-multi cv-r2f1 seed 420: 10.36 Hz, {'A_in': 1.3747102517769685, 'mu_in': 0.327341706674788}, 9 s
+[16:58:22] == job B2/median-robust-multi/cv-r2f4
+[16:58:31]     B2 median-robust-multi cv-r2f4 seed 2026: 11.04 Hz, {'A_in': 1.2525703805807114, 'mu_in': 0.35926124948872995}, 9 s
+[16:58:32]     B2 median-robust-multi cv-r2f4 seed 69: 10.65 Hz, {'A_in': 1.2525703805807114, 'mu_in': 0.35926124948872995}, 9 s
+[16:58:32]     B2 median-robust-multi cv-r2f4 seed 420: 10.11 Hz, {'A_in': 1.2525703805807114, 'mu_in': 0.35926124948872995}, 9 s
+[16:58:33] == job B2/median-robust-multi/cv-r3f3
+[16:58:42]     B2 median-robust-multi cv-r3f3 seed 2026: 10.88 Hz, {'A_in': 1.258805948750803, 'mu_in': 0.3574816280829983}, 9 s
+[16:58:42]     B2 median-robust-multi cv-r3f3 seed 69: 10.31 Hz, {'A_in': 1.258805948750803, 'mu_in': 0.3574816280829983}, 9 s
+[16:58:43]     B2 median-robust-multi cv-r3f3 seed 420: 10.09 Hz, {'A_in': 1.258805948750803, 'mu_in': 0.3574816280829983}, 9 s
+[16:58:44] == job B2/morph-robust-multi/cv-r1f2
+[16:58:55]     B2 morph-robust-multi cv-r1f2 seed 2026: 11.14 Hz, {'A_in': 1.2342236643444993, 'mu_in': 0.36460166256737353}, 11 s
+[16:58:55]     fit Q1__c23__s2026__DS1: macro F1 0.6514, SVEB F1 0.078, VEB F1 0.913
+[16:58:55]     fit Q1__c23__s420__DS1: macro F1 0.6574, SVEB F1 0.112, VEB F1 0.893
+[16:58:55]     B2 morph-robust-multi cv-r1f2 seed 69: 10.54 Hz, {'A_in': 1.2342236643444993, 'mu_in': 0.36460166256737353}, 11 s
+[16:58:56]     fit M1__c24__s2026__DS1-no201: macro F1 0.6346, SVEB F1 0.078, VEB F1 0.857
+[16:58:56]     fit M1__c24__s69__DS1-no201: macro F1 0.6282, SVEB F1 0.064, VEB F1 0.853
+[16:58:56]     B2 morph-robust-multi cv-r1f2 seed 420: 9.98 Hz, {'A_in': 1.2342236643444993, 'mu_in': 0.36460166256737353}, 11 s
+[16:58:57]     fit Q1__c23__s69__DS1: macro F1 0.6429, SVEB F1 0.081, VEB F1 0.895
+[16:58:57] == job refit/Q1/median-robust-multi/no201
+[16:58:58] == job B2/morph-robust-multi/cv-r2f1
+[16:58:58]     fit M1__c24__s2026__DS1-from60s: macro F1 0.6633, SVEB F1 0.136, VEB F1 0.885
+[16:58:59]     fit M1__c24__s69__DS1-from60s: macro F1 0.6810, SVEB F1 0.182, VEB F1 0.891
+[16:59:00]     fit M1__c24__s420__DS1-from60s: macro F1 0.6774, SVEB F1 0.160, VEB F1 0.902
+[16:59:01]     fit M1__c24__s2026__DS1-from30s: macro F1 0.6677, SVEB F1 0.154, VEB F1 0.881
+[16:59:01]     fit M1__c24__s420__DS1-from30s: macro F1 0.6914, SVEB F1 0.203, VEB F1 0.900
+[16:59:01]     fit M1__c24__s420__DS1-from20s: macro F1 0.6811, SVEB F1 0.173, VEB F1 0.899
+[16:59:01]     fit M1__c24__s2026__DS1-from20s: macro F1 0.6551, SVEB F1 0.116, VEB F1 0.881
+[16:59:02]     fit M1__c24__s69__DS1-from20s: macro F1 0.6785, SVEB F1 0.181, VEB F1 0.884
+[16:59:02]     fit M1__c24__s69__DS1-from30s: macro F1 0.6897, SVEB F1 0.210, VEB F1 0.888
+[16:59:02]     fit M1__c24__s2026__DS1-from10s: macro F1 0.6610, SVEB F1 0.134, VEB F1 0.880
+[16:59:03]     fit M1__c24__s69__DS1-from10s: macro F1 0.6778, SVEB F1 0.182, VEB F1 0.880
+[16:59:03]     fit M1__c24__s420__DS1-from10s: macro F1 0.6860, SVEB F1 0.184, VEB F1 0.903
+[16:59:10]     B2 morph-robust-multi cv-r2f1 seed 2026: 10.59 Hz, {'A_in': 1.349245390304214, 'mu_in': 0.33351976092246566}, 11 s
+[16:59:11]     B2 morph-robust-multi cv-r2f1 seed 69: 10.46 Hz, {'A_in': 1.349245390304214, 'mu_in': 0.33351976092246566}, 11 s
+[16:59:11]     B2 morph-robust-multi cv-r2f1 seed 420: 10.69 Hz, {'A_in': 1.349245390304214, 'mu_in': 0.33351976092246566}, 11 s
+[16:59:12] == job B2/morph-robust-multi/cv-r2f4
+[16:59:24]     B2 morph-robust-multi cv-r2f4 seed 2026: 11.09 Hz, {'A_in': 1.2518018504222912, 'mu_in': 0.3594818140332628}, 10 s
+[16:59:24]     B2 morph-robust-multi cv-r2f4 seed 69: 10.71 Hz, {'A_in': 1.2518018504222912, 'mu_in': 0.3594818140332628}, 10 s
+[16:59:25]     B2 morph-robust-multi cv-r2f4 seed 420: 10.19 Hz, {'A_in': 1.2518018504222912, 'mu_in': 0.3594818140332628}, 10 s
+[16:59:26] == job B2/morph-robust-multi/cv-r3f3
+[16:59:40]     B2 morph-robust-multi cv-r3f3 seed 2026: 11.02 Hz, {'A_in': 1.245512028926885, 'mu_in': 0.3612971930810767}, 12 s
+[16:59:40]     B2 morph-robust-multi cv-r3f3 seed 69: 10.37 Hz, {'A_in': 1.245512028926885, 'mu_in': 0.3612971930810767}, 12 s
+[16:59:41]     B2 morph-robust-multi cv-r3f3 seed 420: 9.88 Hz, {'A_in': 1.245512028926885, 'mu_in': 0.3612971930810767}, 12 s
+[16:59:43] == job M2/median-robust-multi/cv-r1f2
+[16:59:43]     M2 median-robust-multi cv-r1f2: seeds [2026, 69, 420], stacked True, pieces 5
+[17:00:50]     fit M1__c24__s420__DS1-no201: macro F1 0.6383, SVEB F1 0.070, VEB F1 0.876
+[17:00:51]     fit Q1__c23__s2026__DS1-no201: macro F1 0.6437, SVEB F1 0.069, VEB F1 0.898
+[17:02:19]     fit B2__c24__s2026__cv-r2f4: macro F1 0.6418, SVEB F1 0.257, VEB F1 0.713
+[17:02:22]     fit B2__c24__s69__cv-r2f4: macro F1 0.6381, SVEB F1 0.252, VEB F1 0.706
+[17:02:23]     fit B2__c24__s420__cv-r3f3: macro F1 0.4950, SVEB F1 0.097, VEB F1 0.461
+[17:02:24]     fit B2__c24__s2026__cv-r3f3: macro F1 0.5051, SVEB F1 0.105, VEB F1 0.480
+[17:02:28]     fit B2__c24__s420__cv-r2f4: macro F1 0.6443, SVEB F1 0.252, VEB F1 0.726
+[17:02:29]     fit B2__c24__s69__cv-r3f3: macro F1 0.4976, SVEB F1 0.111, VEB F1 0.457
+[17:02:30]     fit B2__c24__s2026__cv-r2f1: macro F1 0.5994, SVEB F1 0.235, VEB F1 0.607
+[17:02:32]     fit B2__c24__s2026__cv-r1f2: macro F1 0.8024, SVEB F1 0.528, VEB F1 0.885
+[17:02:32]     fit B2__c24__s420__cv-r2f1: macro F1 0.6181, SVEB F1 0.257, VEB F1 0.638
+[17:02:33]     fit B2__c24__s69__cv-r2f1: macro F1 0.6210, SVEB F1 0.288, VEB F1 0.615
+[17:02:33]     fit B2__c24__s69__cv-r1f2: macro F1 0.8076, SVEB F1 0.504, VEB F1 0.925
+[17:02:35]     fit B2__c24__s420__cv-r1f2: macro F1 0.7917, SVEB F1 0.475, VEB F1 0.906
+[17:02:37]     fit B2__c12__s2026__cv-r1f2: macro F1 0.7961, SVEB F1 0.516, VEB F1 0.878
+[17:02:38]     fit B2__c12__s420__cv-r1f2: macro F1 0.7884, SVEB F1 0.487, VEB F1 0.884
+[17:02:39]     fit B2__c12__s69__cv-r1f2: macro F1 0.7929, SVEB F1 0.482, VEB F1 0.903
+[17:02:44]     fit Q1__c23__s420__DS1-no201: macro F1 0.6449, SVEB F1 0.075, VEB F1 0.893
+[17:02:45]     fit Q1__c23__s69__DS1-no201: macro F1 0.6256, SVEB F1 0.051, VEB F1 0.875
+[17:03:46]     M2 median-robust-multi cv-r1f2 seed 2026: 2.31 Hz on DS1, silent 0.70, 241 s
+[17:03:46]     M2 median-robust-multi cv-r1f2 seed 69: 2.21 Hz on DS1, silent 0.70, 241 s
+[17:03:46]     M2 median-robust-multi cv-r1f2 seed 420: 2.21 Hz on DS1, silent 0.70, 241 s
+[17:03:47] == job M2/median-robust-multi/cv-r2f1
+[17:03:47]     M2 median-robust-multi cv-r2f1: seeds [2026, 69, 420], stacked True, pieces 5
+[17:05:09]     fit B2__c12__s69__cv-r2f4: macro F1 0.6423, SVEB F1 0.275, VEB F1 0.696
+[17:05:10]     fit B2__c12__s2026__cv-r2f4: macro F1 0.6370, SVEB F1 0.271, VEB F1 0.687
+[17:05:10]     fit M2__c24__s2026__cv-r1f2: macro F1 0.7460, SVEB F1 0.434, VEB F1 0.812
+[17:05:11]     fit M2__c24__s420__cv-r1f2: macro F1 0.7291, SVEB F1 0.400, VEB F1 0.795
+[17:05:15]     fit B2__c12__s69__cv-r2f1: macro F1 0.5933, SVEB F1 0.213, VEB F1 0.611
+[17:05:15]     fit M2__c24__s69__cv-r1f2: macro F1 0.7292, SVEB F1 0.434, VEB F1 0.762
+[17:05:15]     fit B2__c12__s420__cv-r2f1: macro F1 0.6011, SVEB F1 0.241, VEB F1 0.604
+[17:05:16]     fit B2__c12__s420__cv-r2f4: macro F1 0.6521, SVEB F1 0.292, VEB F1 0.708
+[17:05:18]     fit B2__c12__s420__cv-r3f3: macro F1 0.4958, SVEB F1 0.100, VEB F1 0.458
+[17:05:19]     fit B2__c12__s69__cv-r3f3: macro F1 0.4770, SVEB F1 0.095, VEB F1 0.417
+[17:05:20]     fit B2__c12__s2026__cv-r2f1: macro F1 0.6037, SVEB F1 0.218, VEB F1 0.634
+[17:05:21]     fit B2__c12__s2026__cv-r3f3: macro F1 0.4868, SVEB F1 0.092, VEB F1 0.444
+[17:07:17]     M2 median-robust-multi cv-r2f1 seed 2026: 2.69 Hz on DS1, silent 0.70, 209 s
+[17:07:17]     M2 median-robust-multi cv-r2f1 seed 69: 2.59 Hz on DS1, silent 0.70, 209 s
+[17:07:17]     M2 median-robust-multi cv-r2f1 seed 420: 2.58 Hz on DS1, silent 0.70, 209 s
+[17:07:18] == job M2/median-robust-multi/cv-r2f4
+[17:07:18]     M2 median-robust-multi cv-r2f4: seeds [2026, 69, 420], stacked True, pieces 5
+[17:07:51]     fit M2__c24__s2026__cv-r2f1: macro F1 0.4910, SVEB F1 0.071, VEB F1 0.424
+[17:07:51]     fit M2__c24__s69__cv-r2f1: macro F1 0.4681, SVEB F1 0.058, VEB F1 0.375
+[17:07:52]     fit M2__c24__s420__cv-r2f1: macro F1 0.4866, SVEB F1 0.064, VEB F1 0.423
+[17:10:34]     M2 median-robust-multi cv-r2f4 seed 2026: 2.35 Hz on DS1, silent 0.70, 196 s
+[17:10:34]     M2 median-robust-multi cv-r2f4 seed 69: 2.26 Hz on DS1, silent 0.70, 196 s
+[17:10:34]     M2 median-robust-multi cv-r2f4 seed 420: 2.27 Hz on DS1, silent 0.70, 196 s
+[17:10:34] == job M2/median-robust-multi/cv-r3f3
+[17:10:34]     M2 median-robust-multi cv-r3f3: seeds [2026, 69, 420], stacked True, pieces 5
+[17:11:06]     fit M2__c24__s2026__cv-r2f4: macro F1 0.5712, SVEB F1 0.082, VEB F1 0.682
+[17:11:06]     fit M2__c24__s420__cv-r2f4: macro F1 0.5619, SVEB F1 0.075, VEB F1 0.661
+[17:11:06]     fit M2__c24__s69__cv-r2f4: macro F1 0.5537, SVEB F1 0.081, VEB F1 0.632
+[17:13:51]     M2 median-robust-multi cv-r3f3 seed 2026: 2.30 Hz on DS1, silent 0.70, 196 s
+[17:13:51]     M2 median-robust-multi cv-r3f3 seed 69: 2.23 Hz on DS1, silent 0.70, 196 s
+[17:13:51]     M2 median-robust-multi cv-r3f3 seed 420: 2.21 Hz on DS1, silent 0.70, 196 s
+[17:13:51] == job P2/morph-robust-multi/cv-r1f3
+[17:13:51]     P2 morph-robust-multi cv-r1f3: seeds [2026, 69, 420], stacked True, pieces 1
+[17:14:25]     fit M2__c24__s2026__cv-r3f3: macro F1 0.5506, SVEB F1 0.095, VEB F1 0.606
+[17:14:26]     fit M2__c24__s69__cv-r3f3: macro F1 0.5466, SVEB F1 0.102, VEB F1 0.587
+[17:14:26]     fit M2__c24__s420__cv-r3f3: macro F1 0.5512, SVEB F1 0.096, VEB F1 0.606
+[17:15:04]     P2 morph-robust-multi cv-r1f3 seed 2026: 11.98 Hz on DS1, silent 0.00, 72 s
+[17:15:04]     P2 morph-robust-multi cv-r1f3 seed 69: 11.91 Hz on DS1, silent 0.00, 72 s
+[17:15:04]     P2 morph-robust-multi cv-r1f3 seed 420: 11.44 Hz on DS1, silent 0.00, 72 s
+[17:15:04] == job P2/morph-robust-multi/cv-r2f1
+[17:15:04]     P2 morph-robust-multi cv-r2f1: seeds [2026, 69, 420], stacked True, pieces 1
+[17:16:50]     fit P2__c11__s2026__cv-r1f3: macro F1 0.5843, SVEB F1 0.048, VEB F1 0.750
+[17:16:51]     fit P2__c11__s420__cv-r1f3: macro F1 0.5945, SVEB F1 0.049, VEB F1 0.781
+[17:16:51]     fit P2__c11__s69__cv-r1f3: macro F1 0.5736, SVEB F1 0.048, VEB F1 0.726
+[17:17:08]     P2 morph-robust-multi cv-r2f1 seed 2026: 11.37 Hz on DS1, silent 0.00, 123 s
+[17:17:08]     P2 morph-robust-multi cv-r2f1 seed 69: 11.26 Hz on DS1, silent 0.00, 123 s
+[17:17:08]     P2 morph-robust-multi cv-r2f1 seed 420: 11.51 Hz on DS1, silent 0.00, 123 s
+[17:17:09] == job P2/morph-robust-multi/cv-r2f4
+[17:17:09]     P2 morph-robust-multi cv-r2f4: seeds [2026, 69, 420], stacked True, pieces 1
+[17:19:07]     fit P2__c11__s69__cv-r2f1: macro F1 0.6056, SVEB F1 0.307, VEB F1 0.556
+[17:19:08]     fit P2__c11__s2026__cv-r2f1: macro F1 0.6081, SVEB F1 0.266, VEB F1 0.600
+[17:19:09]     fit P2__c11__s420__cv-r2f1: macro F1 0.5878, SVEB F1 0.253, VEB F1 0.556
+[17:19:19]     P2 morph-robust-multi cv-r2f4 seed 2026: 11.94 Hz on DS1, silent 0.00, 129 s
+[17:19:19]     P2 morph-robust-multi cv-r2f4 seed 69: 11.49 Hz on DS1, silent 0.00, 129 s
+[17:19:19]     P2 morph-robust-multi cv-r2f4 seed 420: 10.94 Hz on DS1, silent 0.00, 129 s
+[17:19:20] == job P2/morph-robust-multi/cv-r3f3
+[17:19:20]     P2 morph-robust-multi cv-r3f3: seeds [2026, 69, 420], stacked True, pieces 1
+[17:21:06]     fit P2__c11__s420__cv-r2f4: macro F1 0.6421, SVEB F1 0.271, VEB F1 0.701
+[17:21:09]     fit P2__c11__s69__cv-r2f4: macro F1 0.6379, SVEB F1 0.265, VEB F1 0.694
+[17:21:11]     fit P2__c11__s2026__cv-r2f4: macro F1 0.6338, SVEB F1 0.248, VEB F1 0.699
+[17:21:23]     P2 morph-robust-multi cv-r3f3 seed 2026: 11.87 Hz on DS1, silent 0.00, 123 s
+[17:21:23]     P2 morph-robust-multi cv-r3f3 seed 69: 11.16 Hz on DS1, silent 0.00, 123 s
+[17:21:23]     P2 morph-robust-multi cv-r3f3 seed 420: 10.59 Hz on DS1, silent 0.00, 123 s
+[17:21:26] == job Q2/median-robust-multi/cv-r1f2
+[17:22:58]     fit P2__c11__s420__cv-r3f3: macro F1 0.5004, SVEB F1 0.089, VEB F1 0.478
+[17:23:07]     fit P2__c11__s69__cv-r3f3: macro F1 0.4823, SVEB F1 0.089, VEB F1 0.435
+[17:23:10]     fit P2__c11__s2026__cv-r3f3: macro F1 0.5029, SVEB F1 0.087, VEB F1 0.486
+[17:23:25]     Q2 median-robust-multi cv-r1f2 seed 2026: 2.21 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:23:25]     Q2 median-robust-multi cv-r1f2 seed 69: 2.12 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:23:25]     Q2 median-robust-multi cv-r1f2 seed 420: 2.11 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:23:25] == job Q2/median-robust-multi/cv-r2f1
+[17:23:57]     fit Q2__c23__s2026__cv-r1f2: macro F1 0.7393, SVEB F1 0.408, VEB F1 0.818
+[17:23:57]     fit Q2__c23__s69__cv-r1f2: macro F1 0.7180, SVEB F1 0.385, VEB F1 0.777
+[17:23:57]     fit Q2__c23__s420__cv-r1f2: macro F1 0.7198, SVEB F1 0.359, VEB F1 0.808
+[17:25:24]     Q2 median-robust-multi cv-r2f1 seed 2026: 2.57 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:25:24]     Q2 median-robust-multi cv-r2f1 seed 69: 2.47 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:25:24]     Q2 median-robust-multi cv-r2f1 seed 420: 2.46 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:25:24] == job Q2/median-robust-multi/cv-r2f4
+[17:25:56]     fit Q2__c23__s420__cv-r2f1: macro F1 0.5339, SVEB F1 0.115, VEB F1 0.510
+[17:25:56]     fit Q2__c23__s69__cv-r2f1: macro F1 0.5046, SVEB F1 0.100, VEB F1 0.439
+[17:25:57]     fit Q2__c23__s2026__cv-r2f1: macro F1 0.5270, SVEB F1 0.115, VEB F1 0.485
+[17:27:23]     Q2 median-robust-multi cv-r2f4 seed 2026: 2.25 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:27:23]     Q2 median-robust-multi cv-r2f4 seed 69: 2.16 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:27:23]     Q2 median-robust-multi cv-r2f4 seed 420: 2.17 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:27:24] == job Q2/median-robust-multi/cv-r3f3
+[17:27:53]     fit Q2__c23__s420__cv-r2f4: macro F1 0.5564, SVEB F1 0.062, VEB F1 0.658
+[17:27:53]     fit Q2__c23__s2026__cv-r2f4: macro F1 0.5628, SVEB F1 0.065, VEB F1 0.674
+[17:27:53]     fit Q2__c23__s69__cv-r2f4: macro F1 0.5498, SVEB F1 0.072, VEB F1 0.629
+[17:29:22]     Q2 median-robust-multi cv-r3f3 seed 2026: 2.20 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:29:22]     Q2 median-robust-multi cv-r3f3 seed 69: 2.13 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:29:22]     Q2 median-robust-multi cv-r3f3 seed 420: 2.11 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 118 s
+[17:29:23] == job memtest/median-robust-multi
+[17:29:53]     fit Q2__c23__s69__cv-r3f3: macro F1 0.5446, SVEB F1 0.098, VEB F1 0.585
+[17:29:54]     fit Q2__c23__s2026__cv-r3f3: macro F1 0.5467, SVEB F1 0.089, VEB F1 0.601
+[17:29:54]     fit Q2__c23__s420__cv-r3f3: macro F1 0.5466, SVEB F1 0.099, VEB F1 0.590
+[17:30:23] == job forget/median-robust-multi
+[17:33:57] jobs run this session: 37
+[17:34:42] export: 2466 result lines from 2394 fits (45 s)
+[17:34:42]   share 1/3: 164 of 207 jobs done, 24 ready, 19 waiting
+[17:34:42]   share 2/3: 196 of 207 jobs done, 0 ready, 11 waiting
+[17:34:42]   share 3/3: 164 of 208 jobs done, 25 ready, 19 waiting
+[17:34:42]   share ANY: 5 of 5 jobs done, 0 ready, 0 waiting
+[17:34:42] download copy: not made, 98 job(s) of the plan not done yet (e.g. A1/morph-standard-multi/final)
+[17:34:42] results: /root/lsm_ecg/output_2/export

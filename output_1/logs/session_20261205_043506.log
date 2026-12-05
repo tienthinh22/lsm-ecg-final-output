@@ -556,3 +556,7 @@
 [08:20:31]     fit Q1__c24__s420__cv-r3f2: macro F1 0.4867, SVEB F1 0.049, VEB F1 0.433
 [08:20:31]     fit Q1__c24__s69__cv-r3f2: macro F1 0.5164, SVEB F1 0.108, VEB F1 0.462
 [08:20:31]     fit Q1__c24__s2026__cv-r3f2: macro F1 0.5160, SVEB F1 0.107, VEB F1 0.464
+[08:28:57]     Q1 median-robust-rate cv-r1f1 seed 2026: 6.04 Hz, {'g': 7.142857142857143, 'input_size': 0.0004545800229599913}, 566 s
+[08:28:57]     Q1 median-robust-rate cv-r1f1 seed 69: 4.57 Hz, {'g': 7.142857142857143, 'input_size': 0.0004545800229599913}, 566 s
+[08:28:57]     Q1 median-robust-rate cv-r1f1 seed 420: 5.98 Hz, {'g': 7.142857142857143, 'input_size': 0.0004545800229599913}, 566 s
+[08:28:57] == job Q1/median-robust-rate/cv-r1f4

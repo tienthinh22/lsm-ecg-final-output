@@ -1,1 +1,162 @@
-{}
+{
+ "morph-robust-multi": {
+  "segments": 4,
+  "segment_ms": 250.0,
+  "train": 1000,
+  "test": 500,
+  "seeds": {
+   "2026": {
+    "on": {
+     "accuracy_per_segment_oldest_first": [
+      0.826,
+      0.596,
+      0.594,
+      1.0
+     ],
+     "rate_hz": 2.640251851851852
+    },
+    "off": {
+     "accuracy_per_segment_oldest_first": [
+      0.498,
+      0.518,
+      0.508,
+      1.0
+     ],
+     "rate_hz": 1.9321580246913581
+    }
+   },
+   "69": {
+    "on": {
+     "accuracy_per_segment_oldest_first": [
+      0.612,
+      0.578,
+      0.67,
+      1.0
+     ],
+     "rate_hz": 2.6022814814814814
+    },
+    "off": {
+     "accuracy_per_segment_oldest_first": [
+      0.498,
+      0.476,
+      0.554,
+      1.0
+     ],
+     "rate_hz": 1.9294271604938271
+    }
+   },
+   "420": {
+    "on": {
+     "accuracy_per_segment_oldest_first": [
+      0.902,
+      0.816,
+      0.798,
+      1.0
+     ],
+     "rate_hz": 2.5109876543209877
+    },
+    "off": {
+     "accuracy_per_segment_oldest_first": [
+      0.52,
+      0.51,
+      0.806,
+      1.0
+     ],
+     "rate_hz": 1.5347259259259258
+    }
+   }
+  },
+  "maass_scale": {
+   "2026": {
+    "g": 4.83286393763682,
+    "input_size": 0.12,
+    "on": {
+     "accuracy_per_segment_oldest_first": [
+      0.708,
+      1.0,
+      0.844,
+      1.0
+     ],
+     "rate_hz": 4.90201975308642
+    },
+    "off": {
+     "accuracy_per_segment_oldest_first": [
+      0.526,
+      0.514,
+      0.49,
+      1.0
+     ],
+     "rate_hz": 2.4326172839506173
+    }
+   },
+   "69": {
+    "g": 4.852865690499893,
+    "input_size": 0.12,
+    "on": {
+     "accuracy_per_segment_oldest_first": [
+      0.818,
+      0.966,
+      0.638,
+      0.986
+     ],
+     "rate_hz": 4.617856790123457
+    },
+    "off": {
+     "accuracy_per_segment_oldest_first": [
+      0.522,
+      0.878,
+      0.492,
+      0.982
+     ],
+     "rate_hz": 2.178498765432099
+    }
+   },
+   "420": {
+    "g": 4.728350668578601,
+    "input_size": 0.12,
+    "on": {
+     "accuracy_per_segment_oldest_first": [
+      0.574,
+      0.782,
+      0.99,
+      0.996
+     ],
+     "rate_hz": 4.7334962962962965
+    },
+    "off": {
+     "accuracy_per_segment_oldest_first": [
+      0.53,
+      0.502,
+      0.7,
+      0.996
+     ],
+     "rate_hz": 2.2425185185185184
+    }
+   }
+  },
+  "m1_settings": {
+   "2026": {
+    "g": 2.142857142857143,
+    "input_size": 0.005488288001166561,
+    "target_rate_hz": 2.633358694638695,
+    "template_rate_hz": 2.6893496254713853,
+    "bisection_rate_hz": 2.6557037037037037
+   },
+   "69": {
+    "g": 2.142857142857143,
+    "input_size": 0.005488288001166561,
+    "target_rate_hz": 2.581963822843823,
+    "template_rate_hz": 2.6893496254713853,
+    "bisection_rate_hz": 2.6054074074074074
+   },
+   "420": {
+    "g": 2.142857142857143,
+    "input_size": 0.005488288001166561,
+    "target_rate_hz": 2.5386771095571095,
+    "template_rate_hz": 2.4700860350105116,
+    "bisection_rate_hz": 2.5193333333333334
+   }
+  },
+  "front_end": "morph-robust-multi"
+ }
+}

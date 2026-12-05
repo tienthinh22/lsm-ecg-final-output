@@ -1,0 +1,71 @@
+{
+ "session": "20261204_072530",
+ "share": "ALL",
+ "worker": 0,
+ "mode": "BENCHMARK",
+ "times": {
+  "jobs": [
+   {
+    "job": "cal/median-robust-latency",
+    "seconds": 133.57440161705017,
+    "worker": 0
+   },
+   {
+    "job": "cal/median-robust-multi",
+    "seconds": 129.52415800094604,
+    "worker": 0
+   },
+   {
+    "job": "cal/median-robust-rate",
+    "seconds": 135.36261248588562,
+    "worker": 0
+   },
+   {
+    "job": "cal/median-standard-latency",
+    "seconds": 133.64450573921204,
+    "worker": 0
+   },
+   {
+    "job": "cal/median-standard-multi",
+    "seconds": 129.71144604682922,
+    "worker": 0
+   },
+   {
+    "job": "cal/median-standard-rate",
+    "seconds": 138.1865382194519,
+    "worker": 0
+   },
+   {
+    "job": "cal/morph-robust-latency",
+    "seconds": 132.32896280288696,
+    "worker": 0
+   },
+   {
+    "job": "cal/morph-robust-multi",
+    "seconds": 129.65829992294312,
+    "worker": 0
+   },
+   {
+    "job": "cal/morph-robust-rate",
+    "seconds": 136.70180654525757,
+    "worker": 0
+   },
+   {
+    "job": "cal/morph-standard-latency",
+    "seconds": 133.69785833358765,
+    "worker": 0
+   },
+   {
+    "job": "cal/morph-standard-multi",
+    "seconds": 129.703928232193,
+    "worker": 0
+   },
+   {
+    "job": "cal/morph-standard-rate",
+    "seconds": 138.31851077079773,
+    "worker": 0
+   }
+  ]
+ },
+ "session_hours": 0.9836927043729359
+}

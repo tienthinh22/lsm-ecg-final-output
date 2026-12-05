@@ -1,0 +1,9 @@
+[18:16:34] MODE FULL, SHARE ALL, seeds [2026, 69, 420], 24 per-beat configurations, 12 CV runs, cuda (Tesla P40), work dir /root/lsm_ecg/output-round2-merge
+[18:16:35] merge: /root/lsm_ecg/output_1: 5904 files copied, 1 already here, 24 state files left there
+[18:16:39] merge: /root/lsm_ecg/output_2: 236 files copied, 5642 already here, 18 state files left there
+[18:16:43] merge: /root/lsm_ecg/output_3: 99 files copied, 5642 already here
+[18:17:36] export: 2717 result lines from 2533 fits (53 s)
+[18:17:36]   share ALL: 573 of 622 jobs done, 39 ready, 10 waiting
+[18:17:36]   share ANY: 5 of 5 jobs done, 0 ready, 0 waiting
+[18:17:36] download copy: not made, 49 job(s) of the plan not done yet (e.g. B2/morph-robust-multi/final)
+[18:17:36] results: /root/lsm_ecg/output-round2-merge/export

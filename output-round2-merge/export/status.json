@@ -1,0 +1,34 @@
+[
+ {
+  "share": "ALL",
+  "jobs": 622,
+  "done": 573,
+  "ready": 39,
+  "waiting": 10,
+  "ready_examples": [
+   "B2/morph-robust-multi/final",
+   "B2/median-robust-multi/final",
+   "P2/morph-robust-multi/final",
+   "M2/morph-robust-multi/final",
+   "M2/morph-robust-multi/cv-r1f2",
+   "M2/morph-robust-multi/cv-r1f3"
+  ],
+  "waiting_examples": [
+   "refit/B2/morph-robust-multi/no201 <- B2/morph-robust-multi/final",
+   "refit/B2/median-robust-multi/no201 <- B2/median-robust-multi/final",
+   "refit/P2/morph-robust-multi/from30s <- P2/morph-robust-multi/final",
+   "refit/P2/morph-robust-multi/no201 <- P2/morph-robust-multi/final",
+   "refit/M2/morph-robust-multi/from30s <- M2/morph-robust-multi/final",
+   "refit/M2/median-robust-multi/from30s <- M2/median-robust-multi/final"
+  ]
+ },
+ {
+  "share": "ANY",
+  "jobs": 5,
+  "done": 5,
+  "ready": 0,
+  "waiting": 0,
+  "ready_examples": [],
+  "waiting_examples": []
+ }
+]

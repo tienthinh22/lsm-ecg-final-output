@@ -1,0 +1,24 @@
+{
+ "dirs": [
+  {
+   "dir": "/root/lsm_ecg/output_1",
+   "files_copied": 5904,
+   "files_already_here": 1,
+   "states_left_there": 24
+  },
+  {
+   "dir": "/root/lsm_ecg/output_2",
+   "files_copied": 236,
+   "files_already_here": 5642,
+   "states_left_there": 18
+  },
+  {
+   "dir": "/root/lsm_ecg/output_3",
+   "files_copied": 99,
+   "files_already_here": 5642,
+   "states_left_there": 0
+  }
+ ],
+ "conflicts": [],
+ "session": "20261205_181457"
+}

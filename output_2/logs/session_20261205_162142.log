@@ -1,0 +1,31 @@
+[16:23:21] MODE FULL, SHARE 2/3, seeds [2026, 69, 420], 24 per-beat configurations, 12 CV runs, cuda (NVIDIA GeForce RTX 3090), work dir /root/lsm_ecg/output_2
+[16:23:21] == self-test
+[16:23:26]   check frontends_vs_authors: PASS, beats 16, morph-standard-latency/final same, morph-standard-latency/cv-r1f1 same, morph-standard-multi/final same, morph-standard-multi/cv-r1f1 same, morph-robust-latency/final same, morph-robust-latency/cv-r1f1 same, morph-robust-multi/final same, morph-robust-multi/cv-r1f1 same, median-standard-latency/final same, median-standard-latency/cv-r1f1 same, median-standard-multi/final same, median-standard-multi/cv-r1f1 same, median-robust-latency/final same, median-robust-latency/cv-r1f1 same, median-robust-multi/final same, median-robust-multi/cv-r1f1 same
+[16:23:28]   check encoding_alignment_morph: PASS, final/DS1 0 of 200 beats differ, final/DS2 0 of 200 beats differ, cv-r1f1/DS1 0 of 200 beats differ
+[16:23:29]   check controls_without_connections: PASS, paper parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True, maass parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True
+[16:23:29]   check picks_hand_example: PASS, pick_a 11, pick_b 3
+[16:23:36]   check brian2_paper_liquid: PASS, beats 3, spikes 18622, worst_open_loop_diff 8.881784197001252e-16, closed_loop_identical True
+[16:23:47]   check fast_path: PASS, paper True, maass True
+[16:23:47] == checks
+[16:23:47]   check folds_and_order_match_authors: PASS
+[16:23:47]   check class_counts_table_3_2: PASS
+[16:23:47] == the jobs
+[16:23:47] == job pick/A1
+[16:23:47] picks of A1: (a) Friedman rank -> configuration 6, (b) SVEB F1 -> configuration 5
+[16:23:48] == job pick/B1
+[16:23:48] picks of B1: (a) Friedman rank -> configuration 24, (b) SVEB F1 -> configuration 12
+[16:23:48] == job pick/M1
+[16:23:48] picks of M1: (a) Friedman rank -> configuration 11, (b) SVEB F1 -> configuration 24
+[16:23:48] == job pick/P1
+[16:23:48] picks of P1: (a) Friedman rank -> configuration 11, (b) SVEB F1 -> configuration 11
+[16:23:48] == job pick/Q1
+[16:23:48] picks of Q1: (a) Friedman rank -> configuration 6, (b) SVEB F1 -> configuration 23
+[16:23:49] == job B1/median-robust-multi/final
+[16:24:07]     B1 median-robust-multi final seed 2026: 11.15 Hz, {'A_in': 1.246562376580697, 'mu_in': 0.36099276574858935}, 17 s
+[16:24:08]     B1 median-robust-multi final seed 69: 10.72 Hz, {'A_in': 1.246562376580697, 'mu_in': 0.36099276574858935}, 17 s
+[16:24:08]     B1 median-robust-multi final seed 420: 10.00 Hz, {'A_in': 1.246562376580697, 'mu_in': 0.36099276574858935}, 17 s
+[16:24:09] == job M1/median-robust-multi/final
+[16:24:09]     M1 median-robust-multi final: seeds [2026, 69, 420], stacked True, pieces 5
+[16:26:40]     fit B1__c24__s420__DS1: macro F1 0.6229, SVEB F1 0.107, VEB F1 0.807
+[16:26:43]     fit B1__c24__s69__DS1: macro F1 0.6261, SVEB F1 0.108, VEB F1 0.815
+[16:26:43]     fit B1__c24__s2026__DS1: macro F1 0.6346, SVEB F1 0.106, VEB F1 0.840

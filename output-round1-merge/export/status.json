@@ -1,0 +1,33 @@
+[
+ {
+  "share": "ALL",
+  "jobs": 492,
+  "done": 492,
+  "ready": 0,
+  "waiting": 0,
+  "ready_examples": [],
+  "waiting_examples": []
+ },
+ {
+  "share": "ANY",
+  "jobs": 32,
+  "done": 0,
+  "ready": 5,
+  "waiting": 27,
+  "ready_examples": [
+   "pick/A1",
+   "pick/B1",
+   "pick/P1",
+   "pick/M1",
+   "pick/Q1"
+  ],
+  "waiting_examples": [
+   "A1/final (at A1's picks) <- pick/A1",
+   "B1/final (at B1's picks) <- pick/B1",
+   "P1/final (at P1's picks) <- pick/P1",
+   "M1/final (at M1's picks) <- pick/M1",
+   "Q1/final (at Q1's picks) <- pick/Q1",
+   "B2/(at B1's picks) <- pick/B1"
+  ]
+ }
+]

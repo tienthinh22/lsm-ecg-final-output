@@ -532,3 +532,6 @@
 [06:39:49]     M1 median-robust-multi cv-r3f4 seed 420: 3.01 Hz on DS1, silent 0.22, 748 s
 [06:39:50] == job M1/morph-robust-multi/cv-r1f3
 [06:39:50]     M1 morph-robust-multi cv-r1f3: seeds [2026, 69, 420], stacked True, pieces 5
+[06:40:18]     fit M1__c23__s420__cv-r3f4: macro F1 0.5791, SVEB F1 0.014, VEB F1 0.774
+[06:40:19]     fit M1__c23__s69__cv-r3f4: macro F1 0.5707, SVEB F1 0.010, VEB F1 0.758
+[06:40:19]     fit M1__c23__s2026__cv-r3f4: macro F1 0.5760, SVEB F1 0.009, VEB F1 0.773

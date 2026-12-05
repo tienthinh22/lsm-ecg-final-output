@@ -1,0 +1,9 @@
+{
+ "job": "B1/median-robust-multi/cv-r1f1",
+ "results_version": "rebuild-v1",
+ "session": "20261205_040819",
+ "share": "1/6",
+ "machine": "aidev",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "utc": "2026-12-05T04:17:35+00:00"
+}

@@ -1,0 +1,15 @@
+{
+ "rate_hz": 2.2407263913338737,
+ "rate_E_hz": 2.6626492333735516,
+ "rate_I_hz": 0.5530350231751621,
+ "silent_share": 0.6962962962962963,
+ "neurons": 135,
+ "synapses": 0,
+ "seconds_of_input": 89879.11111111111,
+ "split": "final",
+ "seed": 2026,
+ "front_end": "morph-standard-multi",
+ "percentiles": null,
+ "g": 14.0,
+ "input_size": 0.0028656376350145976
+}

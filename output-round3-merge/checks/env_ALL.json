@@ -1,0 +1,103 @@
+{
+ "python": "3.13.13",
+ "torch": "2.14.1+cu126",
+ "numpy": "2.1.3",
+ "host": "aidev",
+ "device": "cuda",
+ "cpus": 38,
+ "sklearn": "1.7.2",
+ "scipy": "1.14.1",
+ "pandas": "2.2.3",
+ "wfdb": "4.3.1",
+ "snntorch": "0.9.4",
+ "brian2": "2.10.1",
+ "gpu": "Tesla P40",
+ "gpu_mem_gb": 24.0,
+ "cuda": "12.6",
+ "mode": "FULL",
+ "share": "ALL",
+ "session": "20261205_202914",
+ "settings": {
+  "INPUT_DIRECTORY": "~/lsm_ecg/mitdb-1.0.0/mit-bih-arrhythmia-database-1.0.0",
+  "WORK_DIRECTORY": "~/lsm_ecg/output-round3-merge",
+  "SCRATCH_DIRECTORY": null,
+  "MODE": "FULL",
+  "SELF_TEST": true,
+  "SHARE": "ALL",
+  "GPU": [
+   0
+  ],
+  "MERGE_DIRECTORIES": [
+   "~/lsm_ecg/output_1",
+   "~/lsm_ecg/output_2",
+   "~/lsm_ecg/output_3"
+  ],
+  "DOWNLOAD_DIRECTORY": null,
+  "SESSION_BUDGET_HOUR": 0,
+  "DISK_LIMIT_GB": 700,
+  "LIQUID_RANDOM_SEEDS": [
+   2026,
+   69,
+   420
+  ],
+  "STREAM_CONFIGURATIONS": [
+   11,
+   12,
+   23,
+   24
+  ],
+  "DROP_SECONDS": 30,
+  "OTHER_CUTOFFS": [
+   10,
+   20,
+   60
+  ],
+  "STACK_SEEDS": true,
+  "CHUNK_RECORDS": true,
+  "CHUNK_PIECE_COUNT": 5,
+  "CHUNK_WARMUP_SECONDS": 60,
+  "STREAM_BLOCK_STEPS": 8192,
+  "FIT_THREAD_COUNT": 17,
+  "MAX_PENDING_FIT_COUNT": 32,
+  "SIMULATION_BATCH_COUNT": 2048,
+  "SMOKE_SECONDS": 120,
+  "SMOKE_PER_BEAT_CONFIGURATIONS": [
+   1,
+   10,
+   11,
+   12,
+   17,
+   23,
+   24
+  ],
+  "BENCHMARK_SECONDS": 300
+ },
+ "data_checks": {
+  "class_counts": {
+   "DS1": [
+    45827,
+    943,
+    3787
+   ],
+   "DS2": [
+    44216,
+    1837,
+    3219
+   ]
+  },
+  "expected_counts": {
+   "DS1": [
+    45827,
+    943,
+    3787
+   ],
+   "DS2": [
+    44216,
+    1837,
+    3219
+   ]
+  },
+  "folds_match_authors": true,
+  "ds1_order_matches_authors": true
+ }
+}

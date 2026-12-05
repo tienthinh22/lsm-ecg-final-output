@@ -1,0 +1,57 @@
+{
+ "fit": "B1__c20__s420__cv-r1f1",
+ "row": "B1",
+ "config": 20,
+ "seed": 420,
+ "train": "cv-r1f1",
+ "front_end": "median-robust-rate",
+ "readout": "lr",
+ "n_train": 39342,
+ "eval_set": "DS1",
+ "n_eval": 11215,
+ "metrics": {
+  "accuracy": 0.8864913062862239,
+  "macro_f1": 0.5273084729216417,
+  "macro_recall": 0.5006444382069257,
+  "macro_precision": 0.569057145968472,
+  "n": 11215,
+  "confusion_matrix": [
+   [
+    9313,
+    379,
+    178
+   ],
+   [
+    160,
+    4,
+    15
+   ],
+   [
+    502,
+    39,
+    625
+   ]
+  ],
+  "f1_N": 0.9385739480977576,
+  "recall_N": 0.9435663627152989,
+  "precision_N": 0.9336340852130326,
+  "specificity_N": 0.5078066914498142,
+  "support_N": 9870,
+  "f1_SVEB": 0.013311148086522463,
+  "recall_SVEB": 0.0223463687150838,
+  "precision_SVEB": 0.009478672985781991,
+  "specificity_SVEB": 0.9621239579557811,
+  "support_SVEB": 179,
+  "f1_VEB": 0.6300403225806451,
+  "recall_VEB": 0.5360205831903945,
+  "precision_VEB": 0.7640586797066015,
+  "specificity_VEB": 0.9807941088665539,
+  "support_VEB": 1166
+ },
+ "fit_seconds": 192.14874291419983,
+ "results_version": "rebuild-v1",
+ "session": "20261205_040819",
+ "share": "1/6",
+ "machine": "aidev",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

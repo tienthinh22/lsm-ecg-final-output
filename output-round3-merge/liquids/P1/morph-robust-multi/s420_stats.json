@@ -1,0 +1,17 @@
+{
+ "rate_hz": 10.801805394605397,
+ "rate_E_hz": 11.645952682354144,
+ "rate_I_hz": 7.449684280936454,
+ "silent_share": 0.0,
+ "neurons": 343,
+ "synapses": 134,
+ "seconds_of_input": 39722.22222222222,
+ "split": "final",
+ "seed": 420,
+ "front_end": "morph-robust-multi",
+ "A_in": 1.2381741232822339,
+ "mu_in": 0.3634383820000297,
+ "pieces": 1,
+ "warmup_s": 0.0,
+ "stacked_with": 3
+}

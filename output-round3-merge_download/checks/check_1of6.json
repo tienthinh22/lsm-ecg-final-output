@@ -1,0 +1,86 @@
+{
+ "frontends_vs_authors": {
+  "ok": true,
+  "session": "20261205_040819",
+  "beats": 16,
+  "morph-standard-latency/final": "same",
+  "morph-standard-latency/cv-r1f1": "same",
+  "morph-standard-multi/final": "same",
+  "morph-standard-multi/cv-r1f1": "same",
+  "morph-robust-latency/final": "same",
+  "morph-robust-latency/cv-r1f1": "same",
+  "morph-robust-multi/final": "same",
+  "morph-robust-multi/cv-r1f1": "same",
+  "median-standard-latency/final": "same",
+  "median-standard-latency/cv-r1f1": "same",
+  "median-standard-multi/final": "same",
+  "median-standard-multi/cv-r1f1": "same",
+  "median-robust-latency/final": "same",
+  "median-robust-latency/cv-r1f1": "same",
+  "median-robust-multi/final": "same",
+  "median-robust-multi/cv-r1f1": "same"
+ },
+ "encoding_alignment_morph": {
+  "ok": true,
+  "session": "20261205_040819",
+  "final/DS1": "0 of 200 beats differ",
+  "final/DS2": "0 of 200 beats differ",
+  "cv-r1f1/DS1": "0 of 200 beats differ"
+ },
+ "controls_without_connections": {
+  "ok": true,
+  "session": "20261205_040819",
+  "paper": "parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True",
+  "maass": "parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True"
+ },
+ "picks_hand_example": {
+  "ok": true,
+  "session": "20261205_040819",
+  "pick_a": 11,
+  "pick_b": 3
+ },
+ "brian2_paper_liquid": {
+  "ok": true,
+  "session": "20261205_040819",
+  "beats": 3,
+  "spikes": 18622,
+  "worst_open_loop_diff": 8.881784197001252e-16,
+  "closed_loop_identical": true
+ },
+ "fast_path": {
+  "ok": true,
+  "session": "20261205_040819",
+  "paper": true,
+  "maass": true
+ },
+ "folds_and_order_match_authors": {
+  "ok": true,
+  "session": "20261205_040819"
+ },
+ "class_counts_table_3_2": {
+  "ok": true,
+  "session": "20261205_040819",
+  "DS1": [
+   45827,
+   943,
+   3787
+  ],
+  "DS2": [
+   44216,
+   1837,
+   3219
+  ]
+ },
+ "end_of_record": {
+  "ok": true,
+  "session": "20261205_040819",
+  "steps_after_end": 700
+ },
+ "encoding_alignment_median": {
+  "ok": true,
+  "session": "20261205_040819",
+  "final/DS1": "0 of 3000 beats differ",
+  "final/DS2": "0 of 3000 beats differ",
+  "cv-r1f1/DS1": "0 of 3000 beats differ"
+ }
+}

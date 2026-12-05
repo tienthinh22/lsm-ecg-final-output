@@ -1,0 +1,73 @@
+{
+ "device": "NVIDIA GeForce RTX 3090",
+ "seconds_of_each_record": 300,
+ "checks": {
+  "paper": {
+   "beats": 49458,
+   "stacked_differ": 0,
+   "chunked_differ": 0
+  },
+  "maass": {
+   "beats": 49458,
+   "stacked_differ": 0,
+   "chunked_differ": 0,
+   "warmup_s": 60
+  }
+ },
+ "timings": {
+  "paper_stream": {
+   "plain_s": 30.271082878112793,
+   "stacked_s": 10.519103765487671,
+   "chunked_s": 6.860629320144653
+  },
+  "maass_stream": {
+   "plain_s": 697.9201126098633,
+   "stacked_s": 464.65268778800964,
+   "chunked_s": 258.1262946128845
+  },
+  "per_beat_multi": {
+   "beats": 2048,
+   "liquids": 3,
+   "seconds": 0.2934598922729492
+  },
+  "per_beat_rate": {
+   "beats": 2048,
+   "liquids": 3,
+   "seconds": 0.2720332145690918
+  },
+  "per_beat_latency": {
+   "beats": 2048,
+   "liquids": 3,
+   "seconds": 0.26949572563171387
+  },
+  "per_beat_maass": {
+   "beats": 2048,
+   "liquids": 3,
+   "seconds": 22.76172637939453
+  }
+ },
+ "choice": {
+  "stack": {
+   "paper": true,
+   "maass": true
+  },
+  "chunks": {
+   "paper": false,
+   "maass": true
+  }
+ },
+ "projection": {
+  "gpu_hours_total": 35.76956318814346,
+  "hours": {
+   "1": 35.769563188143465,
+   "2": 17.88478159407173,
+   "3": 11.923903180694905,
+   "4": 8.942438640503484,
+   "5": 7.154693665159203,
+   "6": 5.962088350140432,
+   "7": 5.110535302594637,
+   "8": 4.471760486863065
+  },
+  "note": "simulation and the calibrations still to make, rough; the readouts are fitted on the CPU alongside"
+ }
+}

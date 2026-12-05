@@ -601,3 +601,8 @@
 [07:35:28]     fit P1__c23__s69__cv-r2f2: macro F1 0.8401, SVEB F1 0.556, VEB F1 0.972
 [07:35:28]     fit P1__c23__s2026__cv-r2f2: macro F1 0.8201, SVEB F1 0.503, VEB F1 0.965
 [07:35:32]     fit P1__c23__s420__cv-r2f2: macro F1 0.8396, SVEB F1 0.558, VEB F1 0.970
+[07:36:00]     P1 median-robust-multi cv-r3f1 seed 2026: 11.41 Hz on DS1, silent 0.00, 160 s
+[07:36:00]     P1 median-robust-multi cv-r3f1 seed 69: 11.27 Hz on DS1, silent 0.00, 160 s
+[07:36:00]     P1 median-robust-multi cv-r3f1 seed 420: 11.08 Hz on DS1, silent 0.00, 160 s
+[07:36:02] == job P1/median-robust-multi/cv-r3f4
+[07:36:05]     P1 median-robust-multi cv-r3f4: seeds [2026, 69, 420], stacked True, pieces 1

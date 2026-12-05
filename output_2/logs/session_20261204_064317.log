@@ -1,0 +1,41 @@
+[06:44:56] MODE BENCHMARK, SHARE ALL, seeds [2026, 69, 420], 24 per-beat configurations, 12 CV runs, cuda (NVIDIA GeForce RTX 3090), work dir /root/lsm_ecg/output
+[06:44:56] == self-test
+[06:45:01]   check frontends_vs_authors: PASS, beats 16, morph-standard-latency/final same, morph-standard-latency/cv-r1f1 same, morph-standard-multi/final same, morph-standard-multi/cv-r1f1 same, morph-robust-latency/final same, morph-robust-latency/cv-r1f1 same, morph-robust-multi/final same, morph-robust-multi/cv-r1f1 same, median-standard-latency/final same, median-standard-latency/cv-r1f1 same, median-standard-multi/final same, median-standard-multi/cv-r1f1 same, median-robust-latency/final same, median-robust-latency/cv-r1f1 same, median-robust-multi/final same, median-robust-multi/cv-r1f1 same
+[06:45:03]   check encoding_alignment_morph: PASS, final/DS1 0 of 200 beats differ, final/DS2 0 of 200 beats differ, cv-r1f1/DS1 0 of 200 beats differ
+[06:45:04]   check controls_without_connections: PASS, paper parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True, maass parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True
+[06:45:04]   check picks_hand_example: PASS, pick_a 11, pick_b 3
+[06:45:11]   check brian2_paper_liquid: PASS, beats 3, spikes 18622, worst_open_loop_diff 8.881784197001252e-16, closed_loop_identical True
+[06:45:23]   check fast_path: PASS, paper True, maass True
+[06:45:23] == Maass's calibration, every front end of M1 and Q1
+[06:45:23] == job cal/median-standard-multi
+[06:47:35] Maass's calibration (median-standard-multi): input size 0.002866 (input neurons 8.23 Hz, Maass's 8.14 Hz), g 14 best, 7.143 chosen (132 s)
+[06:47:35] == job cal/median-standard-rate
+[06:49:54] Maass's calibration (median-standard-rate): input size 0.0004237 (input neurons 8.17 Hz, Maass's 8.14 Hz), g 7.143 best, 5.102 chosen (138 s)
+[06:49:54] == job cal/morph-robust-latency
+[06:52:06] Maass's calibration (morph-robust-latency): input size 0.009131 (input neurons 8.15 Hz, Maass's 8.14 Hz), g 42 best, 30 chosen (132 s)
+[06:52:07] == job cal/morph-robust-multi
+[06:54:16] Maass's calibration (morph-robust-multi): input size 0.005488 (input neurons 8.08 Hz, Maass's 8.14 Hz), g 3 best, 0.1 chosen (130 s)
+[06:54:17] == job cal/morph-robust-rate
+[06:56:34] Maass's calibration (morph-robust-rate): input size 0.0004497 (input neurons 8.19 Hz, Maass's 8.14 Hz), g 7.143 best, 5.102 chosen (137 s)
+[06:56:34] == job cal/morph-standard-latency
+[06:58:48] Maass's calibration (morph-standard-latency): input size 0.008984 (input neurons 8.16 Hz, Maass's 8.14 Hz), g 10 best, 5.102 chosen (134 s)
+[06:58:48] == job cal/morph-standard-multi
+[07:00:58] Maass's calibration (morph-standard-multi): input size 0.002866 (input neurons 8.20 Hz, Maass's 8.14 Hz), g 14 best, 10 chosen (130 s)
+[07:00:58] == job cal/morph-standard-rate
+[07:03:17] Maass's calibration (morph-standard-rate): input size 0.0004191 (input neurons 8.15 Hz, Maass's 8.14 Hz), g 7.143 best, 7.143 chosen (138 s)
+[07:03:17] == checks
+[07:03:17]   check folds_and_order_match_authors: PASS
+[07:03:17]   check class_counts_table_3_2: PASS
+[07:03:17]   check end_of_record: PASS, steps_after_end 700
+[07:03:18]   check encoding_alignment_morph: PASS, final/DS1 0 of 3000 beats differ, final/DS2 0 of 3000 beats differ, cv-r1f1/DS1 0 of 3000 beats differ
+[07:03:21]   check encoding_alignment_median: PASS, final/DS1 0 of 3000 beats differ, final/DS2 0 of 3000 beats differ, cv-r1f1/DS1 0 of 3000 beats differ
+[07:03:22]   check window_alignment_morph: PASS, beats 300, differ 0
+[07:03:23]   check window_alignment_median: PASS, beats 300, differ 0
+[07:04:55]   check segments_vs_one_run: PASS, beats 280, differ 0
+[07:05:06]   check frontends_vs_authors: PASS, beats 200, morph-standard-latency/final same, morph-standard-latency/cv-r1f1 same, morph-standard-multi/final same, morph-standard-multi/cv-r1f1 same, morph-robust-latency/final same, morph-robust-latency/cv-r1f1 same, morph-robust-multi/final same, morph-robust-multi/cv-r1f1 same, median-standard-latency/final same, median-standard-latency/cv-r1f1 same, median-standard-multi/final same, median-standard-multi/cv-r1f1 same, median-robust-latency/final same, median-robust-latency/cv-r1f1 same, median-robust-multi/final same, median-robust-multi/cv-r1f1 same
+[07:05:08]   check controls_without_connections: PASS, paper parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True, maass parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True
+[07:05:08]   check picks_hand_example: PASS, pick_a 11, pick_b 3
+[07:05:20]   check brian2_paper_liquid: PASS, beats 6, spikes 37340, worst_open_loop_diff 1.3322676295501878e-15, closed_loop_identical True
+[07:06:54]   check brian2_maass_liquid: PASS, beats 3, spikes 1654, g 0.1, input_size 0.005488288001166561, calibrated True, n_sub 28, worst_open_loop_diff 1.1546319456101628e-14, closed_loop_identical True
+[07:09:16]   check bits_32_vs_64: reported, paper_u 6.697340673156305e-07, paper_I1 3.129243850708008e-07, maass_u 1.0825080449139435e-05, maass_I1 5.275991281310081e-08, maass_I2 1.6712778709618542e-09, maass_I3 1.687498891924516e-09, maass_R 0.0001542428208215485, maass_q 7.237454439068536e-05, paper_spike_flips 0, maass_spike_flips 1
+[07:09:16] == benchmark

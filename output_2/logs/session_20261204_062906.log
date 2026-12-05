@@ -1,0 +1,18 @@
+[06:30:47] MODE BENCHMARK, SHARE ALL, seeds [2026, 69, 420], 24 per-beat configurations, 12 CV runs, cuda (NVIDIA GeForce RTX 3090), work dir /root/lsm_ecg/output
+[06:30:47] == self-test
+[06:30:51]   check frontends_vs_authors: PASS, beats 16, morph-standard-latency/final same, morph-standard-latency/cv-r1f1 same, morph-standard-multi/final same, morph-standard-multi/cv-r1f1 same, morph-robust-latency/final same, morph-robust-latency/cv-r1f1 same, morph-robust-multi/final same, morph-robust-multi/cv-r1f1 same, median-standard-latency/final same, median-standard-latency/cv-r1f1 same, median-standard-multi/final same, median-standard-multi/cv-r1f1 same, median-robust-latency/final same, median-robust-latency/cv-r1f1 same, median-robust-multi/final same, median-robust-multi/cv-r1f1 same
+[06:30:53]   check encoding_alignment_morph: PASS, final/DS1 0 of 200 beats differ, final/DS2 0 of 200 beats differ, cv-r1f1/DS1 0 of 200 beats differ
+[06:30:55]   check controls_without_connections: PASS, paper parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True, maass parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True
+[06:30:55]   check picks_hand_example: PASS, pick_a 11, pick_b 3
+[06:31:56]   check brian2_paper_liquid: PASS, beats 3, spikes 18622, worst_open_loop_diff 8.881784197001252e-16, closed_loop_identical True
+[06:32:09]   check fast_path: PASS, paper True, maass True
+[06:32:09] == Maass's calibration, every front end of M1 and Q1
+[06:32:09] == job cal/median-robust-latency
+[06:34:25] Maass's calibration (median-robust-latency): input size 0.009131 (input neurons 8.15 Hz, Maass's 8.14 Hz), g 30 best, 0.1 chosen (135 s)
+[06:34:25] == job cal/median-robust-multi
+[06:36:35] Maass's calibration (median-robust-multi): input size 0.005488 (input neurons 8.17 Hz, Maass's 8.14 Hz), g 10 best, 3 chosen (130 s)
+[06:36:35] == job cal/median-robust-rate
+[06:38:51] Maass's calibration (median-robust-rate): input size 0.0004546 (input neurons 8.07 Hz, Maass's 8.14 Hz), g 7.143 best, 5.102 chosen (136 s)
+[06:38:51] == job cal/median-standard-latency
+[06:41:05] Maass's calibration (median-standard-latency): input size 0.008984 (input neurons 8.17 Hz, Maass's 8.14 Hz), g 10 best, 3 chosen (134 s)
+[06:41:05] == job cal/median-standard-multi

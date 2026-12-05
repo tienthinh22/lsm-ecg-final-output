@@ -1,0 +1,42 @@
+{
+ "kind": "lsm_ecg_rebuild",
+ "smoke": false,
+ "results_version": "rebuild-v1",
+ "sessions": [
+  {
+   "session": "20261204_062906",
+   "mode": "BENCHMARK",
+   "share": "ALL",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
+  },
+  {
+   "session": "20261204_064317",
+   "mode": "BENCHMARK",
+   "share": "ALL",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
+  },
+  {
+   "session": "20261204_071522",
+   "mode": "BENCHMARK",
+   "share": "ALL",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
+  },
+  {
+   "session": "20261204_072530",
+   "mode": "BENCHMARK",
+   "share": "ALL",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
+  },
+  {
+   "session": "20261205_043855",
+   "mode": "FULL",
+   "share": "2/3",
+   "merge_dirs": [],
+   "device": "NVIDIA GeForce RTX 3090"
+  }
+ ]
+}

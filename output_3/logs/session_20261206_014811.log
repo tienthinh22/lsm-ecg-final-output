@@ -1,0 +1,428 @@
+[01:49:47] MODE FULL, SHARE 3/3, seeds [2026, 69, 420], 24 per-beat configurations, 12 CV runs, cuda (NVIDIA GeForce RTX 3090), work dir /root/lsm_ecg/output_3
+[01:49:47] == self-test
+[01:49:51]   check frontends_vs_authors: PASS, beats 16, morph-standard-latency/final same, morph-standard-latency/cv-r1f1 same, morph-standard-multi/final same, morph-standard-multi/cv-r1f1 same, morph-robust-latency/final same, morph-robust-latency/cv-r1f1 same, morph-robust-multi/final same, morph-robust-multi/cv-r1f1 same, median-standard-latency/final same, median-standard-latency/cv-r1f1 same, median-standard-multi/final same, median-standard-multi/cv-r1f1 same, median-robust-latency/final same, median-robust-latency/cv-r1f1 same, median-robust-multi/final same, median-robust-multi/cv-r1f1 same
+[01:49:53]   check encoding_alignment_morph: PASS, final/DS1 0 of 200 beats differ, final/DS2 0 of 200 beats differ, cv-r1f1/DS1 0 of 200 beats differ
+[01:49:55]   check controls_without_loops: PASS, paper parent 157 synapses, control 155 (stored exact minimum); neurons and input identical: True; kept synapses as the parent's: True; no loop: True; every removed synapse closes a loop: True; window counts differing from the parent with the removed synapses at 0: 0.00e+00, maass parent 620 synapses, control 504 (stored exact minimum); neurons and input identical: True; kept synapses as the parent's: True; no loop: True; every removed synapse closes a loop: True; window counts differing from the parent with the removed synapses at 0: 0.00e+00
+[01:49:55]   check picks_hand_example: PASS, pick_a 11, pick_b 3
+[01:49:59]   check brian2_paper_liquid: PASS, beats 3, spikes 18622, worst_open_loop_diff 8.881784197001252e-16, closed_loop_identical True
+[01:50:10]   check fast_path: PASS, paper True, maass True
+[01:50:10] == checks
+[01:50:10]   check folds_and_order_match_authors: PASS
+[01:50:10]   check class_counts_table_3_2: PASS
+[01:50:10] == the jobs
+[01:50:10] == job B2/median-robust-multi/cv-r1f3
+[01:50:11]     B2 median-robust-multi cv-r1f3 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[01:50:11]     B2 median-robust-multi cv-r1f3 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[01:50:11]     B2 median-robust-multi cv-r1f3 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[01:50:19]     B2 median-robust-multi cv-r1f3 seed 2026: 11.13 Hz, {'A_in': 1.3206233766284787, 'mu_in': 0.34074817087430337}, 8 s
+[01:50:19]     B2 median-robust-multi cv-r1f3 seed 69: 11.26 Hz, {'A_in': 1.3206233766284787, 'mu_in': 0.34074817087430337}, 8 s
+[01:50:20]     B2 median-robust-multi cv-r1f3 seed 420: 10.68 Hz, {'A_in': 1.3206233766284787, 'mu_in': 0.34074817087430337}, 8 s
+[01:50:20] == job B2/median-robust-multi/cv-r2f2
+[01:50:21]     B2 median-robust-multi cv-r2f2 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[01:50:21]     B2 median-robust-multi cv-r2f2 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[01:50:21]     B2 median-robust-multi cv-r2f2 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[01:50:29]     B2 median-robust-multi cv-r2f2 seed 2026: 10.88 Hz, {'A_in': 1.2529549871733328, 'mu_in': 0.35915097079041974}, 9 s
+[01:50:30]     B2 median-robust-multi cv-r2f2 seed 69: 10.28 Hz, {'A_in': 1.2529549871733328, 'mu_in': 0.35915097079041974}, 9 s
+[01:50:30]     B2 median-robust-multi cv-r2f2 seed 420: 9.65 Hz, {'A_in': 1.2529549871733328, 'mu_in': 0.35915097079041974}, 9 s
+[01:50:31] == job B2/median-robust-multi/cv-r3f1
+[01:50:32]     B2 median-robust-multi cv-r3f1 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[01:50:32]     B2 median-robust-multi cv-r3f1 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[01:50:32]     B2 median-robust-multi cv-r3f1 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[01:50:41]     B2 median-robust-multi cv-r3f1 seed 2026: 10.60 Hz, {'A_in': 1.4168946847401243, 'mu_in': 0.31759594050741735}, 10 s
+[01:50:42]     B2 median-robust-multi cv-r3f1 seed 69: 10.43 Hz, {'A_in': 1.4168946847401243, 'mu_in': 0.31759594050741735}, 10 s
+[01:50:42]     B2 median-robust-multi cv-r3f1 seed 420: 10.32 Hz, {'A_in': 1.4168946847401243, 'mu_in': 0.31759594050741735}, 10 s
+[01:50:43] == job B2/median-robust-multi/cv-r3f4
+[01:50:44]     B2 median-robust-multi cv-r3f4 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[01:50:44]     B2 median-robust-multi cv-r3f4 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[01:50:44]     B2 median-robust-multi cv-r3f4 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[01:50:55]     B2 median-robust-multi cv-r3f4 seed 2026: 11.45 Hz, {'A_in': 1.177294025866892, 'mu_in': 0.38223246709219144}, 11 s
+[01:50:56]     B2 median-robust-multi cv-r3f4 seed 69: 11.09 Hz, {'A_in': 1.177294025866892, 'mu_in': 0.38223246709219144}, 11 s
+[01:50:57]     B2 median-robust-multi cv-r3f4 seed 420: 10.26 Hz, {'A_in': 1.177294025866892, 'mu_in': 0.38223246709219144}, 11 s
+[01:50:58] == job B2/morph-robust-multi/cv-r1f3
+[01:50:58]     B2 morph-robust-multi cv-r1f3 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[01:50:58]     B2 morph-robust-multi cv-r1f3 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[01:50:58]     B2 morph-robust-multi cv-r1f3 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[01:51:09]     B2 morph-robust-multi cv-r1f3 seed 2026: 11.16 Hz, {'A_in': 1.3011647221074742, 'mu_in': 0.3458439906602625}, 11 s
+[01:51:10]     B2 morph-robust-multi cv-r1f3 seed 69: 11.10 Hz, {'A_in': 1.3011647221074742, 'mu_in': 0.3458439906602625}, 11 s
+[01:51:11]     B2 morph-robust-multi cv-r1f3 seed 420: 10.66 Hz, {'A_in': 1.3011647221074742, 'mu_in': 0.3458439906602625}, 11 s
+[01:51:12] == job B2/morph-robust-multi/cv-r2f2
+[01:51:13]     B2 morph-robust-multi cv-r2f2 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[01:51:13]     B2 morph-robust-multi cv-r2f2 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[01:51:13]     B2 morph-robust-multi cv-r2f2 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[01:51:23]     B2 morph-robust-multi cv-r2f2 seed 2026: 10.60 Hz, {'A_in': 1.2404139889429373, 'mu_in': 0.3627821066283554}, 11 s
+[01:51:24]     B2 morph-robust-multi cv-r2f2 seed 69: 10.64 Hz, {'A_in': 1.2404139889429373, 'mu_in': 0.3627821066283554}, 11 s
+[01:51:24]     B2 morph-robust-multi cv-r2f2 seed 420: 9.66 Hz, {'A_in': 1.2404139889429373, 'mu_in': 0.3627821066283554}, 11 s
+[01:51:25] == job B2/morph-robust-multi/cv-r3f1
+[01:51:26]     B2 morph-robust-multi cv-r3f1 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[01:51:26]     B2 morph-robust-multi cv-r3f1 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[01:51:26]     B2 morph-robust-multi cv-r3f1 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[01:51:37]     B2 morph-robust-multi cv-r3f1 seed 2026: 10.59 Hz, {'A_in': 1.3955603531660428, 'mu_in': 0.32245112078392474}, 11 s
+[01:51:37]     B2 morph-robust-multi cv-r3f1 seed 69: 10.51 Hz, {'A_in': 1.3955603531660428, 'mu_in': 0.32245112078392474}, 11 s
+[01:51:37]     B2 morph-robust-multi cv-r3f1 seed 420: 10.53 Hz, {'A_in': 1.3955603531660428, 'mu_in': 0.32245112078392474}, 11 s
+[01:51:38] == job B2/morph-robust-multi/cv-r3f4
+[01:51:39]     B2 morph-robust-multi cv-r3f4 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[01:51:39]     B2 morph-robust-multi cv-r3f4 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[01:51:39]     B2 morph-robust-multi cv-r3f4 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[01:51:50]     B2 morph-robust-multi cv-r3f4 seed 2026: 11.26 Hz, {'A_in': 1.1648691965743334, 'mu_in': 0.3863094683277468}, 10 s
+[01:51:50]     B2 morph-robust-multi cv-r3f4 seed 69: 11.41 Hz, {'A_in': 1.1648691965743334, 'mu_in': 0.3863094683277468}, 10 s
+[01:51:50]     B2 morph-robust-multi cv-r3f4 seed 420: 10.37 Hz, {'A_in': 1.1648691965743334, 'mu_in': 0.3863094683277468}, 10 s
+[01:51:52] == job M2/median-robust-multi/cv-r1f3
+[01:51:52]     M2 median-robust-multi cv-r1f3 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[01:51:52]     M2 median-robust-multi cv-r1f3 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[01:51:52]     M2 median-robust-multi cv-r1f3 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[01:51:52]     M2 median-robust-multi cv-r1f3: seeds [2026, 69, 420], stacked True, pieces 5
+[01:52:40]     fit B2__c24__s69__cv-r1f3: macro F1 0.5734, SVEB F1 0.030, VEB F1 0.746
+[01:52:44]     fit B2__c24__s420__cv-r1f3: macro F1 0.5809, SVEB F1 0.035, VEB F1 0.769
+[01:52:47]     fit B2__c24__s2026__cv-r1f3: macro F1 0.5688, SVEB F1 0.036, VEB F1 0.729
+[01:53:15]     fit B2__c24__s69__cv-r2f2: macro F1 0.8352, SVEB F1 0.546, VEB F1 0.967
+[01:53:20]     fit B2__c24__s2026__cv-r2f2: macro F1 0.8357, SVEB F1 0.547, VEB F1 0.968
+[01:53:22]     fit B2__c24__s420__cv-r2f2: macro F1 0.8384, SVEB F1 0.554, VEB F1 0.970
+[01:53:29]     fit B2__c24__s420__cv-r3f1: macro F1 0.6441, SVEB F1 0.218, VEB F1 0.743
+[01:53:33]     fit B2__c24__s2026__cv-r3f4: macro F1 0.5861, SVEB F1 0.037, VEB F1 0.764
+[01:53:36]     fit B2__c24__s69__cv-r3f1: macro F1 0.6061, SVEB F1 0.128, VEB F1 0.726
+[01:53:42]     fit B2__c24__s2026__cv-r3f1: macro F1 0.5850, SVEB F1 0.126, VEB F1 0.667
+[01:55:16]     fit B2__c24__s69__cv-r3f4: macro F1 0.5811, SVEB F1 0.021, VEB F1 0.763
+[01:55:17]     fit B2__c24__s420__cv-r3f4: macro F1 0.5872, SVEB F1 0.037, VEB F1 0.766
+[01:55:25]     fit B2__c12__s2026__cv-r1f3: macro F1 0.5811, SVEB F1 0.053, VEB F1 0.739
+[01:55:48]     fit B2__c12__s69__cv-r1f3: macro F1 0.5784, SVEB F1 0.054, VEB F1 0.731
+[01:55:58]     fit B2__c12__s420__cv-r1f3: macro F1 0.5943, SVEB F1 0.056, VEB F1 0.774
+[01:56:07]     fit B2__c12__s2026__cv-r2f2: macro F1 0.8042, SVEB F1 0.472, VEB F1 0.953
+[01:56:20]     fit B2__c12__s420__cv-r2f2: macro F1 0.8189, SVEB F1 0.508, VEB F1 0.959
+[01:56:23]     fit B2__c12__s69__cv-r2f2: macro F1 0.8200, SVEB F1 0.505, VEB F1 0.966
+[01:56:31]     fit B2__c12__s2026__cv-r3f1: macro F1 0.6093, SVEB F1 0.208, VEB F1 0.659
+[01:56:33]     fit B2__c12__s69__cv-r3f1: macro F1 0.6408, SVEB F1 0.299, VEB F1 0.660
+[01:57:29]     fit B2__c12__s2026__cv-r3f4: macro F1 0.5854, SVEB F1 0.056, VEB F1 0.742
+[01:57:34]     fit B2__c12__s69__cv-r3f4: macro F1 0.5851, SVEB F1 0.047, VEB F1 0.748
+[01:57:38]     fit B2__c12__s420__cv-r3f1: macro F1 0.6347, SVEB F1 0.281, VEB F1 0.661
+[01:57:45]     fit B2__c12__s420__cv-r3f4: macro F1 0.5938, SVEB F1 0.052, VEB F1 0.768
+[02:03:27]     M2 median-robust-multi cv-r1f3 seed 2026: 3.32 Hz on DS1, silent 0.33, 695 s
+[02:03:27]     M2 median-robust-multi cv-r1f3 seed 69: 3.11 Hz on DS1, silent 0.30, 695 s
+[02:03:27]     M2 median-robust-multi cv-r1f3 seed 420: 3.09 Hz on DS1, silent 0.37, 695 s
+[02:03:28] == job M2/median-robust-multi/cv-r2f2
+[02:03:28]     M2 median-robust-multi cv-r2f2 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[02:03:28]     M2 median-robust-multi cv-r2f2 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[02:03:28]     M2 median-robust-multi cv-r2f2 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[02:03:28]     M2 median-robust-multi cv-r2f2: seeds [2026, 69, 420], stacked True, pieces 5
+[02:03:57]     fit M2__c24__s2026__cv-r1f3: macro F1 0.5306, SVEB F1 0.042, VEB F1 0.620
+[02:03:57]     fit M2__c24__s69__cv-r1f3: macro F1 0.5170, SVEB F1 0.037, VEB F1 0.589
+[02:03:57]     fit M2__c24__s420__cv-r1f3: macro F1 0.5209, SVEB F1 0.031, VEB F1 0.612
+[02:14:48]     M2 median-robust-multi cv-r2f2 seed 2026: 2.94 Hz on DS1, silent 0.33, 680 s
+[02:14:48]     M2 median-robust-multi cv-r2f2 seed 69: 2.79 Hz on DS1, silent 0.30, 680 s
+[02:14:48]     M2 median-robust-multi cv-r2f2 seed 420: 2.75 Hz on DS1, silent 0.37, 680 s
+[02:14:49] == job M2/median-robust-multi/cv-r3f1
+[02:14:49]     M2 median-robust-multi cv-r3f1 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[02:14:49]     M2 median-robust-multi cv-r3f1 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[02:14:49]     M2 median-robust-multi cv-r3f1 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[02:14:49]     M2 median-robust-multi cv-r3f1: seeds [2026, 69, 420], stacked True, pieces 5
+[02:15:22]     fit M2__c24__s2026__cv-r2f2: macro F1 0.7546, SVEB F1 0.365, VEB F1 0.907
+[02:15:22]     fit M2__c24__s420__cv-r2f2: macro F1 0.7616, SVEB F1 0.364, VEB F1 0.928
+[02:15:22]     fit M2__c24__s69__cv-r2f2: macro F1 0.7451, SVEB F1 0.320, VEB F1 0.924
+[02:26:10]     M2 median-robust-multi cv-r3f1 seed 2026: 3.42 Hz on DS1, silent 0.33, 680 s
+[02:26:10]     M2 median-robust-multi cv-r3f1 seed 69: 3.34 Hz on DS1, silent 0.30, 680 s
+[02:26:10]     M2 median-robust-multi cv-r3f1 seed 420: 3.22 Hz on DS1, silent 0.36, 680 s
+[02:26:10] == job M2/median-robust-multi/cv-r3f4
+[02:26:10]     M2 median-robust-multi cv-r3f4 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[02:26:10]     M2 median-robust-multi cv-r3f4 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[02:26:10]     M2 median-robust-multi cv-r3f4 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[02:26:10]     M2 median-robust-multi cv-r3f4: seeds [2026, 69, 420], stacked True, pieces 5
+[02:26:43]     fit M2__c24__s2026__cv-r3f1: macro F1 0.5696, SVEB F1 0.017, VEB F1 0.718
+[02:26:44]     fit M2__c24__s420__cv-r3f1: macro F1 0.5601, SVEB F1 0.039, VEB F1 0.673
+[02:26:44]     fit M2__c24__s69__cv-r3f1: macro F1 0.5639, SVEB F1 0.082, VEB F1 0.644
+[02:37:31]     M2 median-robust-multi cv-r3f4 seed 2026: 2.90 Hz on DS1, silent 0.33, 680 s
+[02:37:31]     M2 median-robust-multi cv-r3f4 seed 69: 2.75 Hz on DS1, silent 0.30, 680 s
+[02:37:31]     M2 median-robust-multi cv-r3f4 seed 420: 2.73 Hz on DS1, silent 0.37, 680 s
+[02:37:32] == job M2/morph-robust-multi/cv-r1f3
+[02:37:32]     M2 morph-robust-multi cv-r1f3 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[02:37:32]     M2 morph-robust-multi cv-r1f3 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[02:37:32]     M2 morph-robust-multi cv-r1f3 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[02:37:32]     M2 morph-robust-multi cv-r1f3: seeds [2026, 69, 420], stacked True, pieces 5
+[02:38:02]     fit M2__c24__s69__cv-r3f4: macro F1 0.5894, SVEB F1 0.011, VEB F1 0.795
+[02:38:02]     fit M2__c24__s420__cv-r3f4: macro F1 0.5741, SVEB F1 0.004, VEB F1 0.770
+[02:38:02]     fit M2__c24__s2026__cv-r3f4: macro F1 0.5844, SVEB F1 0.027, VEB F1 0.774
+[02:48:53]     M2 morph-robust-multi cv-r1f3 seed 2026: 2.86 Hz on DS1, silent 0.44, 680 s
+[02:48:53]     M2 morph-robust-multi cv-r1f3 seed 69: 2.74 Hz on DS1, silent 0.44, 680 s
+[02:48:53]     M2 morph-robust-multi cv-r1f3 seed 420: 2.71 Hz on DS1, silent 0.46, 680 s
+[02:48:53] == job M2/morph-robust-multi/cv-r2f2
+[02:48:53]     M2 morph-robust-multi cv-r2f2 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[02:48:53]     M2 morph-robust-multi cv-r2f2 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[02:48:53]     M2 morph-robust-multi cv-r2f2 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[02:48:53]     M2 morph-robust-multi cv-r2f2: seeds [2026, 69, 420], stacked True, pieces 5
+[02:49:22]     fit M2__c11__s420__cv-r1f3: macro F1 0.5352, SVEB F1 0.026, VEB F1 0.641
+[02:49:22]     fit M2__c11__s69__cv-r1f3: macro F1 0.5259, SVEB F1 0.037, VEB F1 0.602
+[02:49:22]     fit M2__c11__s2026__cv-r1f3: macro F1 0.5349, SVEB F1 0.043, VEB F1 0.618
+[03:00:14]     M2 morph-robust-multi cv-r2f2 seed 2026: 2.51 Hz on DS1, silent 0.44, 680 s
+[03:00:14]     M2 morph-robust-multi cv-r2f2 seed 69: 2.42 Hz on DS1, silent 0.44, 680 s
+[03:00:14]     M2 morph-robust-multi cv-r2f2 seed 420: 2.39 Hz on DS1, silent 0.47, 680 s
+[03:00:15] == job M2/morph-robust-multi/cv-r3f1
+[03:00:15]     M2 morph-robust-multi cv-r3f1 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[03:00:15]     M2 morph-robust-multi cv-r3f1 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[03:00:15]     M2 morph-robust-multi cv-r3f1 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[03:00:15]     M2 morph-robust-multi cv-r3f1: seeds [2026, 69, 420], stacked True, pieces 5
+[03:00:46]     fit M2__c11__s420__cv-r2f2: macro F1 0.7423, SVEB F1 0.320, VEB F1 0.915
+[03:00:46]     fit M2__c11__s2026__cv-r2f2: macro F1 0.7524, SVEB F1 0.347, VEB F1 0.917
+[03:00:46]     fit M2__c11__s69__cv-r2f2: macro F1 0.7204, SVEB F1 0.283, VEB F1 0.887
+[03:11:36]     M2 morph-robust-multi cv-r3f1 seed 2026: 2.96 Hz on DS1, silent 0.44, 680 s
+[03:11:36]     M2 morph-robust-multi cv-r3f1 seed 69: 2.90 Hz on DS1, silent 0.44, 680 s
+[03:11:36]     M2 morph-robust-multi cv-r3f1 seed 420: 2.81 Hz on DS1, silent 0.46, 680 s
+[03:11:36] == job M2/morph-robust-multi/cv-r3f4
+[03:11:36]     M2 morph-robust-multi cv-r3f4 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[03:11:36]     M2 morph-robust-multi cv-r3f4 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[03:11:36]     M2 morph-robust-multi cv-r3f4 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[03:11:36]     M2 morph-robust-multi cv-r3f4: seeds [2026, 69, 420], stacked True, pieces 5
+[03:12:07]     fit M2__c11__s2026__cv-r3f1: macro F1 0.6083, SVEB F1 0.016, VEB F1 0.826
+[03:12:08]     fit M2__c11__s69__cv-r3f1: macro F1 0.5464, SVEB F1 0.021, VEB F1 0.655
+[03:12:08]     fit M2__c11__s420__cv-r3f1: macro F1 0.5895, SVEB F1 0.052, VEB F1 0.740
+[03:22:57]     M2 morph-robust-multi cv-r3f4 seed 2026: 2.48 Hz on DS1, silent 0.44, 680 s
+[03:22:57]     M2 morph-robust-multi cv-r3f4 seed 69: 2.39 Hz on DS1, silent 0.44, 680 s
+[03:22:57]     M2 morph-robust-multi cv-r3f4 seed 420: 2.36 Hz on DS1, silent 0.47, 680 s
+[03:22:57] == job P2/morph-robust-multi/cv-r1f1
+[03:22:57]     P2 morph-robust-multi cv-r1f1 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[03:22:57]     P2 morph-robust-multi cv-r1f1 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[03:22:57]     P2 morph-robust-multi cv-r1f1 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[03:22:57]     P2 morph-robust-multi cv-r1f1: seeds [2026, 69, 420], stacked True, pieces 1
+[03:23:27]     fit M2__c11__s420__cv-r3f4: macro F1 0.5801, SVEB F1 0.011, VEB F1 0.781
+[03:23:27]     fit M2__c11__s69__cv-r3f4: macro F1 0.5746, SVEB F1 0.007, VEB F1 0.753
+[03:23:28]     fit M2__c11__s2026__cv-r3f4: macro F1 0.5767, SVEB F1 0.004, VEB F1 0.774
+[03:24:08]     P2 morph-robust-multi cv-r1f1 seed 2026: 11.78 Hz on DS1, silent 0.00, 70 s
+[03:24:08]     P2 morph-robust-multi cv-r1f1 seed 69: 11.98 Hz on DS1, silent 0.00, 70 s
+[03:24:08]     P2 morph-robust-multi cv-r1f1 seed 420: 10.83 Hz on DS1, silent 0.00, 70 s
+[03:24:09] == job P2/morph-robust-multi/cv-r1f2
+[03:24:09]     P2 morph-robust-multi cv-r1f2 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[03:24:09]     P2 morph-robust-multi cv-r1f2 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[03:24:09]     P2 morph-robust-multi cv-r1f2 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[03:24:09]     P2 morph-robust-multi cv-r1f2: seeds [2026, 69, 420], stacked True, pieces 1
+[03:26:01]     fit P2__c11__s69__cv-r1f1: macro F1 0.6778, SVEB F1 0.321, VEB F1 0.745
+[03:26:05]     fit P2__c11__s420__cv-r1f1: macro F1 0.6914, SVEB F1 0.393, VEB F1 0.718
+[03:26:06]     fit P2__c11__s2026__cv-r1f1: macro F1 0.6768, SVEB F1 0.350, VEB F1 0.718
+[03:26:16]     P2 morph-robust-multi cv-r1f2 seed 2026: 12.01 Hz on DS1, silent 0.00, 126 s
+[03:26:16]     P2 morph-robust-multi cv-r1f2 seed 69: 11.35 Hz on DS1, silent 0.00, 126 s
+[03:26:16]     P2 morph-robust-multi cv-r1f2 seed 420: 10.71 Hz on DS1, silent 0.00, 126 s
+[03:26:18] == job P2/morph-robust-multi/cv-r1f4
+[03:26:18]     P2 morph-robust-multi cv-r1f4 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[03:26:18]     P2 morph-robust-multi cv-r1f4 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[03:26:18]     P2 morph-robust-multi cv-r1f4 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[03:26:18]     P2 morph-robust-multi cv-r1f4: seeds [2026, 69, 420], stacked True, pieces 1
+[03:28:14]     fit P2__c11__s2026__cv-r1f2: macro F1 0.7913, SVEB F1 0.487, VEB F1 0.892
+[03:28:16]     fit P2__c11__s420__cv-r1f2: macro F1 0.7834, SVEB F1 0.454, VEB F1 0.902
+[03:28:17]     fit P2__c11__s69__cv-r1f2: macro F1 0.7765, SVEB F1 0.433, VEB F1 0.903
+[03:28:26]     P2 morph-robust-multi cv-r1f4 seed 2026: 11.37 Hz on DS1, silent 0.00, 127 s
+[03:28:26]     P2 morph-robust-multi cv-r1f4 seed 69: 11.48 Hz on DS1, silent 0.00, 127 s
+[03:28:26]     P2 morph-robust-multi cv-r1f4 seed 420: 10.36 Hz on DS1, silent 0.00, 127 s
+[03:28:27] == job P2/morph-robust-multi/cv-r2f2
+[03:28:27]     P2 morph-robust-multi cv-r2f2 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[03:28:27]     P2 morph-robust-multi cv-r2f2 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[03:28:27]     P2 morph-robust-multi cv-r2f2 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[03:28:27]     P2 morph-robust-multi cv-r2f2: seeds [2026, 69, 420], stacked True, pieces 1
+[03:30:21]     fit P2__c11__s69__cv-r1f4: macro F1 0.7037, SVEB F1 0.277, VEB F1 0.868
+[03:30:21]     fit P2__c11__s420__cv-r1f4: macro F1 0.7008, SVEB F1 0.278, VEB F1 0.861
+[03:30:22]     fit P2__c11__s2026__cv-r1f4: macro F1 0.6919, SVEB F1 0.277, VEB F1 0.840
+[03:30:32]     P2 morph-robust-multi cv-r2f2 seed 2026: 11.38 Hz on DS1, silent 0.00, 125 s
+[03:30:32]     P2 morph-robust-multi cv-r2f2 seed 69: 11.48 Hz on DS1, silent 0.00, 125 s
+[03:30:32]     P2 morph-robust-multi cv-r2f2 seed 420: 10.34 Hz on DS1, silent 0.00, 125 s
+[03:30:34] == job P2/morph-robust-multi/cv-r3f1
+[03:30:34]     P2 morph-robust-multi cv-r3f1 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[03:30:34]     P2 morph-robust-multi cv-r3f1 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[03:30:34]     P2 morph-robust-multi cv-r3f1 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[03:30:34]     P2 morph-robust-multi cv-r3f1: seeds [2026, 69, 420], stacked True, pieces 1
+[03:32:27]     fit P2__c11__s2026__cv-r2f2: macro F1 0.8049, SVEB F1 0.471, VEB F1 0.955
+[03:32:29]     fit P2__c11__s420__cv-r2f2: macro F1 0.8215, SVEB F1 0.514, VEB F1 0.961
+[03:32:30]     fit P2__c11__s69__cv-r2f2: macro F1 0.8161, SVEB F1 0.492, VEB F1 0.967
+[03:32:40]     P2 morph-robust-multi cv-r3f1 seed 2026: 11.38 Hz on DS1, silent 0.00, 125 s
+[03:32:40]     P2 morph-robust-multi cv-r3f1 seed 69: 11.31 Hz on DS1, silent 0.00, 125 s
+[03:32:40]     P2 morph-robust-multi cv-r3f1 seed 420: 11.32 Hz on DS1, silent 0.00, 125 s
+[03:32:41] == job P2/morph-robust-multi/cv-r3f4
+[03:32:41]     P2 morph-robust-multi cv-r3f4 seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[03:32:41]     P2 morph-robust-multi cv-r3f4 seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[03:32:41]     P2 morph-robust-multi cv-r3f4 seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[03:32:41]     P2 morph-robust-multi cv-r3f4: seeds [2026, 69, 420], stacked True, pieces 1
+[03:34:38]     fit P2__c11__s69__cv-r3f1: macro F1 0.6086, SVEB F1 0.192, VEB F1 0.669
+[03:34:39]     fit P2__c11__s2026__cv-r3f1: macro F1 0.5882, SVEB F1 0.144, VEB F1 0.657
+[03:34:40]     fit P2__c11__s420__cv-r3f1: macro F1 0.6089, SVEB F1 0.218, VEB F1 0.646
+[03:34:49]     P2 morph-robust-multi cv-r3f4 seed 2026: 12.06 Hz on DS1, silent 0.00, 127 s
+[03:34:49]     P2 morph-robust-multi cv-r3f4 seed 69: 12.31 Hz on DS1, silent 0.00, 127 s
+[03:34:49]     P2 morph-robust-multi cv-r3f4 seed 420: 11.10 Hz on DS1, silent 0.00, 127 s
+[03:34:50] == job Q2/median-robust-multi/cv-r1f3
+[03:34:50]     Q2 median-robust-multi cv-r1f3 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[03:34:50]     Q2 median-robust-multi cv-r1f3 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[03:34:50]     Q2 median-robust-multi cv-r1f3 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[03:36:19]     fit P2__c11__s420__cv-r3f4: macro F1 0.5975, SVEB F1 0.049, VEB F1 0.778
+[03:36:26]     fit P2__c11__s2026__cv-r3f4: macro F1 0.5808, SVEB F1 0.035, VEB F1 0.752
+[03:36:29]     fit P2__c11__s69__cv-r3f4: macro F1 0.5899, SVEB F1 0.036, VEB F1 0.771
+[03:42:59]     Q2 median-robust-multi cv-r1f3 seed 2026: 3.41 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[03:42:59]     Q2 median-robust-multi cv-r1f3 seed 69: 3.20 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[03:42:59]     Q2 median-robust-multi cv-r1f3 seed 420: 3.21 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[03:42:59] == job Q2/median-robust-multi/cv-r2f2
+[03:43:00]     Q2 median-robust-multi cv-r2f2 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[03:43:00]     Q2 median-robust-multi cv-r2f2 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[03:43:00]     Q2 median-robust-multi cv-r2f2 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[03:43:28]     fit Q2__c23__s420__cv-r1f3: macro F1 0.5058, SVEB F1 0.025, VEB F1 0.571
+[03:43:28]     fit Q2__c23__s69__cv-r1f3: macro F1 0.5001, SVEB F1 0.041, VEB F1 0.542
+[03:43:28]     fit Q2__c23__s2026__cv-r1f3: macro F1 0.4986, SVEB F1 0.025, VEB F1 0.548
+[03:51:08]     Q2 median-robust-multi cv-r2f2 seed 2026: 3.06 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[03:51:08]     Q2 median-robust-multi cv-r2f2 seed 69: 2.90 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[03:51:08]     Q2 median-robust-multi cv-r2f2 seed 420: 2.89 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[03:51:09] == job Q2/median-robust-multi/cv-r3f1
+[03:51:09]     Q2 median-robust-multi cv-r3f1 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[03:51:09]     Q2 median-robust-multi cv-r3f1 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[03:51:09]     Q2 median-robust-multi cv-r3f1 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[03:51:40]     fit Q2__c23__s420__cv-r2f2: macro F1 0.7680, SVEB F1 0.388, VEB F1 0.927
+[03:51:40]     fit Q2__c23__s69__cv-r2f2: macro F1 0.7617, SVEB F1 0.390, VEB F1 0.906
+[03:51:40]     fit Q2__c23__s2026__cv-r2f2: macro F1 0.7722, SVEB F1 0.399, VEB F1 0.928
+[03:59:17]     Q2 median-robust-multi cv-r3f1 seed 2026: 3.51 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[03:59:18]     Q2 median-robust-multi cv-r3f1 seed 69: 3.41 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[03:59:18]     Q2 median-robust-multi cv-r3f1 seed 420: 3.34 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[03:59:18] == job Q2/median-robust-multi/cv-r3f4
+[03:59:19]     Q2 median-robust-multi cv-r3f4 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[03:59:19]     Q2 median-robust-multi cv-r3f4 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[03:59:19]     Q2 median-robust-multi cv-r3f4 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[03:59:49]     fit Q2__c23__s2026__cv-r3f1: macro F1 0.6154, SVEB F1 0.016, VEB F1 0.845
+[03:59:50]     fit Q2__c23__s69__cv-r3f1: macro F1 0.6438, SVEB F1 0.084, VEB F1 0.862
+[03:59:50]     fit Q2__c23__s420__cv-r3f1: macro F1 0.5841, SVEB F1 0.016, VEB F1 0.758
+[04:07:27]     Q2 median-robust-multi cv-r3f4 seed 2026: 3.03 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[04:07:27]     Q2 median-robust-multi cv-r3f4 seed 69: 2.86 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[04:07:27]     Q2 median-robust-multi cv-r3f4 seed 420: 2.86 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 488 s
+[04:07:28] == job Q2/morph-standard-multi/cv-r1f3
+[04:07:28]     Q2 morph-standard-multi cv-r1f3 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[04:07:28]     Q2 morph-standard-multi cv-r1f3 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[04:07:28]     Q2 morph-standard-multi cv-r1f3 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[04:07:56]     fit Q2__c23__s69__cv-r3f4: macro F1 0.5690, SVEB F1 0.019, VEB F1 0.729
+[04:07:56]     fit Q2__c23__s420__cv-r3f4: macro F1 0.5409, SVEB F1 0.023, VEB F1 0.653
+[04:07:57]     fit Q2__c23__s2026__cv-r3f4: macro F1 0.5516, SVEB F1 0.012, VEB F1 0.694
+[04:15:36]     Q2 morph-standard-multi cv-r1f3 seed 2026: 5.49 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:15:36]     Q2 morph-standard-multi cv-r1f3 seed 69: 5.41 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:15:36]     Q2 morph-standard-multi cv-r1f3 seed 420: 5.39 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:15:37] == job Q2/morph-standard-multi/cv-r2f2
+[04:15:37]     Q2 morph-standard-multi cv-r2f2 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[04:15:37]     Q2 morph-standard-multi cv-r2f2 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[04:15:37]     Q2 morph-standard-multi cv-r2f2 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[04:16:06]     fit Q2__c06__s69__cv-r1f3: macro F1 0.5289, SVEB F1 0.044, VEB F1 0.634
+[04:16:06]     fit Q2__c06__s420__cv-r1f3: macro F1 0.5579, SVEB F1 0.052, VEB F1 0.699
+[04:16:06]     fit Q2__c06__s2026__cv-r1f3: macro F1 0.5397, SVEB F1 0.047, VEB F1 0.656
+[04:23:45]     Q2 morph-standard-multi cv-r2f2 seed 2026: 5.49 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:23:46]     Q2 morph-standard-multi cv-r2f2 seed 69: 5.41 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:23:46]     Q2 morph-standard-multi cv-r2f2 seed 420: 5.39 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:23:46] == job Q2/morph-standard-multi/cv-r3f1
+[04:23:46]     Q2 morph-standard-multi cv-r3f1 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[04:23:46]     Q2 morph-standard-multi cv-r3f1 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[04:23:46]     Q2 morph-standard-multi cv-r3f1 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[04:24:19]     fit Q2__c06__s2026__cv-r2f2: macro F1 0.7226, SVEB F1 0.310, VEB F1 0.870
+[04:24:19]     fit Q2__c06__s69__cv-r2f2: macro F1 0.7344, SVEB F1 0.328, VEB F1 0.886
+[04:24:19]     fit Q2__c06__s420__cv-r2f2: macro F1 0.7344, SVEB F1 0.316, VEB F1 0.897
+[04:31:55]     Q2 morph-standard-multi cv-r3f1 seed 2026: 5.49 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:31:55]     Q2 morph-standard-multi cv-r3f1 seed 69: 5.41 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:31:55]     Q2 morph-standard-multi cv-r3f1 seed 420: 5.39 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:31:55] == job Q2/morph-standard-multi/cv-r3f4
+[04:31:56]     Q2 morph-standard-multi cv-r3f4 seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[04:31:56]     Q2 morph-standard-multi cv-r3f4 seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[04:31:56]     Q2 morph-standard-multi cv-r3f4 seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[04:32:28]     fit Q2__c06__s69__cv-r3f1: macro F1 0.8287, SVEB F1 0.593, VEB F1 0.901
+[04:32:28]     fit Q2__c06__s420__cv-r3f1: macro F1 0.8430, SVEB F1 0.635, VEB F1 0.901
+[04:32:29]     fit Q2__c06__s2026__cv-r3f1: macro F1 0.8595, SVEB F1 0.640, VEB F1 0.943
+[04:40:04]     Q2 morph-standard-multi cv-r3f4 seed 2026: 5.49 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:40:04]     Q2 morph-standard-multi cv-r3f4 seed 69: 5.41 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:40:04]     Q2 morph-standard-multi cv-r3f4 seed 420: 5.39 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 488 s
+[04:40:05] == job B2/median-robust-multi/final
+[04:40:05]     B2 median-robust-multi final seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[04:40:05]     B2 median-robust-multi final seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[04:40:05]     B2 median-robust-multi final seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[04:40:22]     B2 median-robust-multi final seed 2026: 11.16 Hz, {'A_in': 1.246562376580697, 'mu_in': 0.36099276574858935}, 17 s
+[04:40:23]     B2 median-robust-multi final seed 69: 10.72 Hz, {'A_in': 1.246562376580697, 'mu_in': 0.36099276574858935}, 17 s
+[04:40:23]     B2 median-robust-multi final seed 420: 10.00 Hz, {'A_in': 1.246562376580697, 'mu_in': 0.36099276574858935}, 17 s
+[04:40:24] == job B2/morph-robust-multi/final
+[04:40:25]     B2 morph-robust-multi final seed 2026: without loops, 2 of 157 synapses removed (stored exact minimum)
+[04:40:25]     B2 morph-robust-multi final seed 69: without loops, 4 of 153 synapses removed (stored exact minimum)
+[04:40:25]     B2 morph-robust-multi final seed 420: without loops, 3 of 134 synapses removed (stored exact minimum)
+[04:40:38]     fit Q2__c06__s69__cv-r3f4: macro F1 0.5959, SVEB F1 0.038, VEB F1 0.826
+[04:40:38]     fit Q2__c06__s2026__cv-r3f4: macro F1 0.5972, SVEB F1 0.039, VEB F1 0.818
+[04:40:38]     fit Q2__c06__s420__cv-r3f4: macro F1 0.6057, SVEB F1 0.040, VEB F1 0.842
+[04:40:43]     B2 morph-robust-multi final seed 2026: 10.93 Hz, {'A_in': 1.2381741232822339, 'mu_in': 0.3634383820000297}, 18 s
+[04:40:44]     B2 morph-robust-multi final seed 69: 11.04 Hz, {'A_in': 1.2381741232822339, 'mu_in': 0.3634383820000297}, 18 s
+[04:40:44]     B2 morph-robust-multi final seed 420: 10.08 Hz, {'A_in': 1.2381741232822339, 'mu_in': 0.3634383820000297}, 18 s
+[04:40:46] == job M2/median-robust-multi/final
+[04:40:46]     M2 median-robust-multi final seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[04:40:46]     M2 median-robust-multi final seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[04:40:46]     M2 median-robust-multi final seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[04:40:46]     M2 median-robust-multi final: seeds [2026, 69, 420], stacked True, pieces 5
+[04:43:25]     fit B2__c24__s2026__DS1: macro F1 0.6375, SVEB F1 0.104, VEB F1 0.850
+[04:43:26]     fit B2__c24__s420__DS1: macro F1 0.6282, SVEB F1 0.107, VEB F1 0.821
+[04:43:31]     fit B2__c24__s69__DS1: macro F1 0.6282, SVEB F1 0.109, VEB F1 0.820
+[04:43:48]     fit B2__c12__s2026__DS1: macro F1 0.6432, SVEB F1 0.089, VEB F1 0.881
+[04:43:55]     fit B2__c12__s420__DS1: macro F1 0.6308, SVEB F1 0.090, VEB F1 0.845
+[04:43:56]     fit B2__c12__s69__DS1: macro F1 0.6402, SVEB F1 0.089, VEB F1 0.873
+[04:54:32]     M2 median-robust-multi final seed 2026: 3.01 Hz on DS1, silent 0.33, 826 s
+[04:54:32]     M2 median-robust-multi final seed 69: 2.87 Hz on DS1, silent 0.30, 826 s
+[04:54:32]     M2 median-robust-multi final seed 420: 2.83 Hz on DS1, silent 0.37, 826 s
+[04:54:34] == job refit/B2/median-robust-multi/no201
+[04:54:34] == job refit/B2/morph-robust-multi/no201
+[04:54:35] == job M2/morph-robust-multi/final
+[04:54:35]     M2 morph-robust-multi final seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[04:54:35]     M2 morph-robust-multi final seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[04:54:35]     M2 morph-robust-multi final seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[04:54:35]     M2 morph-robust-multi final: seeds [2026, 69, 420], stacked True, pieces 5
+[04:55:56]     fit M2__c24__s2026__DS1: macro F1 0.6702, SVEB F1 0.165, VEB F1 0.877
+[04:56:01]     fit M2__c24__s69__DS1: macro F1 0.6512, SVEB F1 0.097, VEB F1 0.887
+[04:56:03]     fit M2__c24__s420__DS1: macro F1 0.6578, SVEB F1 0.110, VEB F1 0.895
+[04:57:43]     fit B2__c24__s2026__DS1-no201: macro F1 0.6329, SVEB F1 0.068, VEB F1 0.870
+[04:57:50]     fit B2__c12__s69__DS1-no201: macro F1 0.6405, SVEB F1 0.058, VEB F1 0.904
+[04:57:50]     fit B2__c24__s69__DS1-no201: macro F1 0.6243, SVEB F1 0.059, VEB F1 0.854
+[04:57:51]     fit B2__c12__s2026__DS1-no201: macro F1 0.6435, SVEB F1 0.059, VEB F1 0.910
+[04:57:53]     fit B2__c24__s420__DS1-no201: macro F1 0.6249, SVEB F1 0.071, VEB F1 0.844
+[04:57:53]     fit B2__c12__s420__DS1-no201: macro F1 0.6389, SVEB F1 0.064, VEB F1 0.892
+[05:08:23]     M2 morph-robust-multi final seed 2026: 2.59 Hz on DS1, silent 0.44, 827 s
+[05:08:23]     M2 morph-robust-multi final seed 69: 2.49 Hz on DS1, silent 0.44, 827 s
+[05:08:23]     M2 morph-robust-multi final seed 420: 2.46 Hz on DS1, silent 0.47, 827 s
+[05:08:25] == job refit/M2/median-robust-multi/from30s
+[05:08:25] == job refit/M2/median-robust-multi/no201
+[05:08:25] == job Q2/median-robust-multi/final
+[05:08:25]     Q2 median-robust-multi final seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[05:08:25]     Q2 median-robust-multi final seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[05:08:25]     Q2 median-robust-multi final seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[05:09:19]     fit M2__c11__s2026__DS1: macro F1 0.6880, SVEB F1 0.210, VEB F1 0.888
+[05:09:21]     fit M2__c11__s69__DS1: macro F1 0.6856, SVEB F1 0.191, VEB F1 0.899
+[05:09:21]     fit M2__c24__s2026__DS1-no201: macro F1 0.6759, SVEB F1 0.182, VEB F1 0.876
+[05:09:22]     fit M2__c11__s420__DS1: macro F1 0.6551, SVEB F1 0.119, VEB F1 0.882
+[05:09:23]     fit M2__c24__s420__DS1-no201: macro F1 0.6368, SVEB F1 0.071, VEB F1 0.873
+[05:09:23]     fit M2__c24__s69__DS1-no201: macro F1 0.6341, SVEB F1 0.066, VEB F1 0.868
+[05:09:24]     fit M2__c24__s2026__DS1-from30s: macro F1 0.6575, SVEB F1 0.142, VEB F1 0.860
+[05:09:24]     fit M2__c24__s420__DS1-from30s: macro F1 0.6896, SVEB F1 0.202, VEB F1 0.897
+[05:09:25]     fit M2__c24__s69__DS1-from30s: macro F1 0.6775, SVEB F1 0.179, VEB F1 0.883
+[05:24:31]     Q2 median-robust-multi final seed 2026: 3.13 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 965 s
+[05:24:31]     Q2 median-robust-multi final seed 69: 2.97 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 965 s
+[05:24:31]     Q2 median-robust-multi final seed 420: 2.97 Hz, {'g': 3.6443148688046656, 'input_size': 0.005488288001166561}, 965 s
+[05:24:32] == job refit/M2/morph-robust-multi/from30s
+[05:24:32] == job refit/M2/morph-robust-multi/no201
+[05:24:32] == job Q2/morph-standard-multi/final
+[05:24:34]     Q2 morph-standard-multi final seed 2026: without loops, 116 of 620 synapses removed (stored exact minimum)
+[05:24:34]     Q2 morph-standard-multi final seed 69: without loops, 110 of 621 synapses removed (stored exact minimum)
+[05:24:34]     Q2 morph-standard-multi final seed 420: without loops, 128 of 679 synapses removed (stored exact minimum)
+[05:25:28]     fit M2__c11__s69__DS1-no201: macro F1 0.6556, SVEB F1 0.121, VEB F1 0.879
+[05:25:29]     fit M2__c11__s69__DS1-from30s: macro F1 0.7055, SVEB F1 0.243, VEB F1 0.906
+[05:25:29]     fit M2__c11__s2026__DS1-no201: macro F1 0.6748, SVEB F1 0.171, VEB F1 0.887
+[05:25:29]     fit M2__c11__s420__DS1-no201: macro F1 0.6314, SVEB F1 0.072, VEB F1 0.857
+[05:25:29]     fit M2__c11__s420__DS1-from30s: macro F1 0.6716, SVEB F1 0.166, VEB F1 0.884
+[05:25:31]     fit M2__c11__s2026__DS1-from30s: macro F1 0.6936, SVEB F1 0.228, VEB F1 0.887
+[05:25:31]     fit Q2__c23__s2026__DS1: macro F1 0.6503, SVEB F1 0.085, VEB F1 0.907
+[05:25:32]     fit Q2__c23__s69__DS1: macro F1 0.6381, SVEB F1 0.056, VEB F1 0.907
+[05:25:32]     fit Q2__c23__s420__DS1: macro F1 0.6587, SVEB F1 0.123, VEB F1 0.887
+[05:40:39]     Q2 morph-standard-multi final seed 2026: 5.49 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 965 s
+[05:40:39]     Q2 morph-standard-multi final seed 69: 5.41 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 965 s
+[05:40:40]     Q2 morph-standard-multi final seed 420: 5.39 Hz, {'g': 14.0, 'input_size': 0.0028656376350145976}, 965 s
+[05:40:40] == job refit/Q2/median-robust-multi/no201
+[05:41:27]     fit Q2__c23__s69__DS1-no201: macro F1 0.6239, SVEB F1 0.040, VEB F1 0.882
+[05:41:27]     fit Q2__c23__s420__DS1-no201: macro F1 0.6362, SVEB F1 0.072, VEB F1 0.872
+[05:41:27]     fit Q2__c23__s2026__DS1-no201: macro F1 0.6388, SVEB F1 0.057, VEB F1 0.906
+[05:41:31]     fit Q2__c06__s2026__DS1: macro F1 0.6698, SVEB F1 0.137, VEB F1 0.903
+[05:41:31]     fit Q2__c06__s69__DS1: macro F1 0.6723, SVEB F1 0.150, VEB F1 0.896
+[05:41:31]     fit Q2__c06__s420__DS1: macro F1 0.6606, SVEB F1 0.110, VEB F1 0.902
+[05:41:32] == job refit/Q2/morph-standard-multi/no201
+[05:42:15]     fit Q2__c06__s69__DS1-no201: macro F1 0.6797, SVEB F1 0.162, VEB F1 0.908
+[05:42:15]     fit Q2__c06__s2026__DS1-no201: macro F1 0.6734, SVEB F1 0.141, VEB F1 0.911
+[05:42:15]     fit Q2__c06__s420__DS1-no201: macro F1 0.6716, SVEB F1 0.122, VEB F1 0.923
+[05:42:15] jobs run this session: 44
+[05:43:14] export: 2837 result lines from 2509 fits (59 s)
+[05:43:14]   share 1/3: 180 of 207 jobs done, 27 ready, 0 waiting
+[05:43:14]   share 2/3: 175 of 207 jobs done, 30 ready, 2 waiting
+[05:43:14]   share 3/3: 208 of 208 jobs done, 0 ready, 0 waiting
+[05:43:14]   share ANY: 5 of 5 jobs done, 0 ready, 0 waiting
+[05:43:14] download copy: not made, 59 job(s) of the plan not done yet (e.g. B2/morph-robust-multi/cv-r1f1)
+[05:43:14] results: /root/lsm_ecg/output_3/export

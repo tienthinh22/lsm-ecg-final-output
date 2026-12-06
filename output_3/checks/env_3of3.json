@@ -16,7 +16,7 @@
  "cuda": "12.6",
  "mode": "FULL",
  "share": "3/3",
- "session": "20261206_012325",
+ "session": "20261206_014811",
  "settings": {
   "INPUT_DIRECTORY": "~/lsm_ecg/mitdb-1.0.0/mit-bih-arrhythmia-database-1.0.0",
   "WORK_DIRECTORY": "~/lsm_ecg/output_3",

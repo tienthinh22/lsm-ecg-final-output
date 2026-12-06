@@ -1,0 +1,9 @@
+{
+ "job": "cal/morph-standard-multi",
+ "results_version": "rebuild-v1",
+ "session": "20261204_072530",
+ "share": "ALL",
+ "machine": "aidev",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "utc": "2026-12-04T07:51:59+00:00"
+}

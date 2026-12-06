@@ -1,0 +1,9 @@
+{
+ "job": "refit/M1/median-robust-multi/from30s",
+ "results_version": "rebuild-v1",
+ "session": "20261205_162142",
+ "share": "2/3",
+ "machine": "aidev",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "utc": "2026-12-05T16:59:02+00:00"
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "share": "ALL",
+  "jobs": 622,
+  "done": 622,
+  "ready": 0,
+  "waiting": 0,
+  "ready_examples": [],
+  "waiting_examples": []
+ },
+ {
+  "share": "ANY",
+  "jobs": 5,
+  "done": 5,
+  "ready": 0,
+  "waiting": 0,
+  "ready_examples": [],
+  "waiting_examples": []
+ }
+]

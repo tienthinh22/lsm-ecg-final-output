@@ -1,0 +1,7 @@
+[06:29:06] MODE FULL, SHARE ALL, seeds [2026, 69, 420], 24 per-beat configurations, 12 CV runs, cuda (Tesla P40), work dir /root/lsm_ecg/output-round4-merge
+[06:29:08] merge: /root/lsm_ecg/output_1: 6057 files copied, 1 already here, 24 state files left there
+[06:29:12] merge: /root/lsm_ecg/output_2: 227 files copied, 5872 already here, 24 state files left there
+[06:29:16] merge: /root/lsm_ecg/output_3: 334 files copied, 5872 already here, 36 state files left there
+[06:30:22] export: 3032 result lines from 2680 fits (66 s)
+[06:30:22]   share ALL: 622 of 622 jobs done, 0 ready, 0 waiting
+[06:30:22]   share ANY: 5 of 5 jobs done, 0 ready, 0 waiting

@@ -1,4 +1,4 @@
-"""The two liquids (3.4, Table 3.5) and their controls without internal connections (3.7)."""
+"""The two liquids (3.4, Table 3.5) and their controls without loops (3.7)."""
 import contextlib
 import dataclasses
 
@@ -8,6 +8,7 @@ import torch
 from lsm_ecg.config import config
 from lsm_ecg import utilities
 from lsm_ecg.liquids.gamma_shape_scale import GammaShapeScale
+from lsm_ecg.liquids import loops
 from lsm_ecg.liquids.liquid import Liquid
 
 
@@ -32,7 +33,8 @@ def sortedSynapses(weightsOrConnections, types):
 
 
 def withoutConnections(liquid):
-    """The same liquid with its internal connections removed: same neurons, input wiring and weights (3.7)."""
+    """The same liquid with all its internal connections removed: same neurons, input wiring and weights (the
+    input-size calibration and the memory test's version without connections; the controls are withoutLoops)."""
     noIndices = numpy.zeros(0, numpy.int64)
     noValues = numpy.zeros(0)
     dynamic = liquid.utilisations is not None
@@ -46,6 +48,31 @@ def withoutConnections(liquid):
         depressionMilliseconds = noValues.copy() if dynamic else None,
         facilitationMilliseconds = noValues.copy() if dynamic else None,
         metadata = {**liquid.metadata, "connections": False}
+    )
+
+
+def withoutLoops(liquid):
+    """A control (3.7): the same liquid without its loops. The fewest internal synapses are removed so that no chain
+    of synapses leads from a neuron back to itself (loops.py): activity still spreads through the liquid, but passes
+    through once and never comes back. Same neurons, input wiring, and the kept synapses' types, weights and dynamics.
+    Its metadata says how many synapses were removed, and how they were chosen."""
+    keep, method = loops.keptSynapses(liquid.neuronCount, liquid.presynapticNeurons, liquid.postsynapticNeurons)
+    dynamic = liquid.utilisations is not None
+    return dataclasses.replace(
+        liquid,
+        presynapticNeurons = liquid.presynapticNeurons[keep],
+        postsynapticNeurons = liquid.postsynapticNeurons[keep],
+        synapseTypes = liquid.synapseTypes[keep],
+        weights = liquid.weights[keep],
+        utilisations = liquid.utilisations[keep] if dynamic else None,
+        depressionMilliseconds = liquid.depressionMilliseconds[keep] if dynamic else None,
+        facilitationMilliseconds = liquid.facilitationMilliseconds[keep] if dynamic else None,
+        metadata = {
+            **liquid.metadata,
+            "connections": "without loops",
+            "removedSynapses": int((~keep).sum()),
+            "loopRemoval": method
+        }
     )
 
 

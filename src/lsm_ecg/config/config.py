@@ -187,7 +187,7 @@ CROSS_VALIDATION_FOLDS = 4
 LIQUID_SEEDS = (2026, 69, 420)
 STAGE1_ROWS = ("A1", "B1", "P1", "M1", "Q1")              # rows that pick their configurations by CV (3.8.1)
 # The rows of stage 2 and their parent: the row whose picks they run at and whose saved liquid they take, without
-# its internal connections (3.7).
+# its loops (3.7; liquids/loops.py).
 PARENT_OF_ROW = {"B2": "B1", "P2": "P1", "M2": "M1", "Q2": "Q1"}
 STAGE2_ROWS = ("B2", "P2", "M2", "Q2")
 ROWS = ("A1", "B1", "P1", "M1", "Q1", "B2", "P2", "M2", "Q2")

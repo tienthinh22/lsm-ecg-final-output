@@ -12,7 +12,7 @@
     forget/<front end>          M1's forgetting time, at M1's picks                                  (GPU)
 Q1 is Maass's liquid fed per beat (3.5), each beat from rest, 650 steps, over the per-beat grid with its own picks;
 its liquid for a seed is M1's network with as many input channels as the encoding has, at its front end's own
-calibration. Q2 is Q1 without internal connections. A job that needs a pick appears once the pick is done, and
+calibration. Q2 is Q1 without loops. A job that needs a pick appears once the pick is done, and
 until then a stand-in (no run) holds its place in the status. The plan is rebuilt from what is done."""
 import dataclasses
 import os
@@ -303,10 +303,15 @@ class WorkPlan:
             return pickle.load(file)
 
     def controlOf(self, row, frontEnd, split, seed):
-        """A control: its parent's saved liquid without internal connections (3.7); M1's and Q1's is the same on
-        every split."""
+        """A control: its parent's saved liquid without loops (3.7); M1's and Q1's is the same on every split."""
         parent = self.loadLiquid(self.liquidPath(config.PARENT_OF_ROW[row], frontEnd, split, seed))
-        return construction.withoutConnections(parent)
+        control = construction.withoutLoops(parent)
+        environment.log(
+            f"    {row} {config.frontEndTag(frontEnd)} {split} seed {seed}: without loops, "
+            f"{control.metadata['removedSynapses']} of {parent.synapseCount} synapses removed "
+            f"({control.metadata['loopRemoval']})"
+        )
+        return control
 
     def firingStats(self, liquids, spikes, seconds, extra):
         """Per liquid: mean rate (Hz) over all neurons and by type, share of silent neurons; spikes (L, N) summed."""
@@ -459,7 +464,7 @@ class WorkPlan:
     def perBeatLiquids(self, row, frontEnd, split, seeds, normalisedDS1):
         """(liquids, g, input size, information) of a per-beat row: B1 the liquid of [1] (A_in from the split's
         training beats), B2 its control; Q1 Maass's liquid of the seed with the encoding's input channels (M1's
-        network) at its front end's calibrated g and input size, Q2 Q1's saved liquid without internal connections."""
+        network) at its front end's calibrated g and input size, Q2 Q1's saved liquid without loops."""
         if row in ("Q1", "Q2"):
             calibration = self.requiredJSON(self.calibrationPath(frontEnd))
             gains = [float(calibration["g"][str(seed)]) for seed in seeds]

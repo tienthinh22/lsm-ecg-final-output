@@ -1,4 +1,6 @@
 """The two liquids (3.4, Table 3.5), the three corrections, the controls (3.7) and the simulator (3.9)."""
+import dataclasses
+import itertools
 import math
 
 import numpy
@@ -7,7 +9,7 @@ import snntorch
 import torch
 
 from lsm_ecg.config import config
-from lsm_ecg.liquids import construction
+from lsm_ecg.liquids import construction, loops
 from lsm_ecg.liquids.liquid import Liquid
 from lsm_ecg.simulate import simulate
 from lsm_ecg.simulate.maass_simulator import MaassSimulator
@@ -398,6 +400,103 @@ def testControlsWithoutConnections(paperLiquids, maassLiquids):
         steps = 80
     )[0]                                # the parent at g = 0
     assert torch.equal(controlCounts, parentCounts) and int(controlCounts.sum()) > 0
+
+
+def fewestRemovedByTryingEveryOrder(neuronCount, presynapticNeurons, postsynapticNeurons):
+    """The exact minimum for a tiny network: the fewest synapses pointing backwards (or onto themselves) over every
+    order of the neurons."""
+    fewest = len(presynapticNeurons)
+    for order in itertools.permutations(range(neuronCount)):
+        position = numpy.empty(neuronCount, int)
+        position[list(order)] = numpy.arange(neuronCount)
+        fewest = min(fewest, int((position[presynapticNeurons] >= position[postsynapticNeurons]).sum()))
+    return fewest
+
+
+def testLoopRemovalOnTinyNetworks():
+    """3.7: on 200 random networks of 3 to 7 neurons (self-connections included), the exact solver finds the true
+    minimum, and the heuristic leaves no loop, removes nothing needlessly and never fewer than the minimum."""
+    generator = numpy.random.default_rng(5)
+    heuristicAtMinimum = 0
+    for _ in range(200):
+        neuronCount = int(generator.integers(3, 8))
+        presynapticNeurons, postsynapticNeurons = numpy.nonzero(
+            generator.random((neuronCount, neuronCount)) < generator.uniform(0.2, 0.7)
+        )
+        fewest = fewestRemovedByTryingEveryOrder(neuronCount, presynapticNeurons, postsynapticNeurons)
+        exactKeep = loops.minimumLoopFreeSynapses(neuronCount, presynapticNeurons, postsynapticNeurons)
+        heuristicKeep = loops.heuristicLoopFreeSynapses(neuronCount, presynapticNeurons, postsynapticNeurons)
+        for keep in (exactKeep, heuristicKeep):
+            assert loops.isLoopFree(neuronCount, presynapticNeurons[keep], postsynapticNeurons[keep])
+            assert loops.removedSynapsesCloseLoops(neuronCount, presynapticNeurons, postsynapticNeurons, keep)
+            assert int((~keep).sum()) >= fewest
+        assert int((~exactKeep).sum()) == fewest
+        heuristicAtMinimum += int((~heuristicKeep).sum()) == fewest
+    assert heuristicAtMinimum >= 190
+
+
+def testControlsWithoutLoops(paperLiquids, maassLiquids):
+    """3.7: every parent liquid of the run gets the stored exact minimum (a new exact solve removes as many); the
+    control's neurons and input are the parent's, its synapses the parent's kept ones with their types, weights and
+    dynamics; it has no loop, and every removed synapse would close one if put back; it runs as the parent with the
+    removed synapses at weight 0."""
+    for liquid in list(paperLiquids.values()) + list(maassLiquids.values()):
+        control = construction.withoutLoops(liquid)
+        keep, method = loops.keptSynapses(liquid.neuronCount, liquid.presynapticNeurons, liquid.postsynapticNeurons)
+        assert method == "stored exact minimum" and control.metadata["loopRemoval"] == method
+        exactKeep = loops.minimumLoopFreeSynapses(
+            liquid.neuronCount,
+            liquid.presynapticNeurons,
+            liquid.postsynapticNeurons
+        )
+        fewest = int((~exactKeep).sum())
+        assert control.metadata["removedSynapses"] == int((~keep).sum()) == fewest > 0
+        assert control.synapseCount == liquid.synapseCount - fewest
+        assert loops.isLoopFree(control.neuronCount, control.presynapticNeurons, control.postsynapticNeurons)
+        assert loops.removedSynapsesCloseLoops(
+            liquid.neuronCount,
+            liquid.presynapticNeurons,
+            liquid.postsynapticNeurons,
+            keep
+        )
+        for field in ("inputWeights", "isExcitatory", "positions"):
+            numpy.testing.assert_array_equal(getattr(control, field), getattr(liquid, field))
+        synapseFields = ["presynapticNeurons", "postsynapticNeurons", "synapseTypes", "weights"]
+        if liquid.utilisations is not None:
+            synapseFields += ["utilisations", "depressionMilliseconds", "facilitationMilliseconds"]
+        for field in synapseFields:
+            numpy.testing.assert_array_equal(getattr(control, field), getattr(liquid, field)[keep])
+        assert control.kind == liquid.kind and control.metadata["seed"] == liquid.metadata["seed"]
+    generator = numpy.random.default_rng(3)
+    inputSpikes = torch.from_numpy((generator.random((4, 60, 200)) < 0.05).astype(numpy.uint8))
+    for liquid in (paperLiquids[2026], maassLiquids[2026]):
+        keep = loops.keptSynapses(liquid.neuronCount, liquid.presynapticNeurons, liquid.postsynapticNeurons)[0]
+        silencedParent = dataclasses.replace(liquid, weights = numpy.where(keep, liquid.weights, 0.0))
+        controlCounts, parentCounts = (
+            simulate.runBeats(
+                simulate.makeSimulator(
+                    [version],
+                    CPU,
+                    gains = 2.0 if liquid.kind == "maass" else 1.0,
+                    dataType = FLOAT64,
+                    **({"inputSizes": 0.02, "subSteps": 4} if liquid.kind == "maass" else {})
+                ),
+                inputSpikes,
+                steps = 80
+            )[0]
+            for version in (construction.withoutLoops(liquid), silencedParent)
+        )
+        assert torch.equal(controlCounts, parentCounts) and int(controlCounts.sum()) > 0
+
+
+def testStoredRemovalNeedsTheSameSynapses(maassLiquids):
+    """A network whose synapses differ from a stored one (here one synapse fewer) is not given the stored removal:
+    it gets the heuristic."""
+    liquid = maassLiquids[69]
+    presynapticNeurons, postsynapticNeurons = liquid.presynapticNeurons[1:], liquid.postsynapticNeurons[1:]
+    keep, method = loops.keptSynapses(liquid.neuronCount, presynapticNeurons, postsynapticNeurons)
+    assert method == "heuristic"
+    assert loops.isLoopFree(liquid.neuronCount, presynapticNeurons[keep], postsynapticNeurons[keep])
 
 
 def testStackingEqualsSeparateRuns(paperLiquids, maassLiquids):

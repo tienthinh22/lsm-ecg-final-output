@@ -14,7 +14,7 @@ from lsm_ecg.environment import environment
 from lsm_ecg.export.exporter import Exporter
 from lsm_ecg.jobs import scheduling
 from lsm_ecg.jobs.claims import Claims
-from lsm_ecg.liquids import construction
+from lsm_ecg.liquids import construction, loops
 from lsm_ecg.plan import plan
 from lsm_ecg.session.context import Context
 from lsm_ecg.simulate.maass_simulator import MaassSimulator
@@ -168,8 +168,8 @@ def testSmokeAndFullSizes():
 
 def testQ1IsMaassFedPerBeatAtItsOwnCalibration(context):
     """3.5, 3.7: Q1 is Maass's liquid of the seed with the encoding's input channels (M1's recurrent network) at its
-    front end's own calibration, fed per beat (B1's path, from rest); Q2 is Q1's saved liquid without internal
-    connections, after Q1's final unit. The calibration's rate-coded beats are the same on every call."""
+    front end's own calibration, fed per beat (B1's path, from rest); Q2 is Q1's saved liquid without loops, after
+    Q1's final unit. The calibration's rate-coded beats are the same on every call."""
     workPlan, seeds = context.workPlan, context.settings.seeds
     frontEnd = config.frontEndOf(1)                                   # morph, standard, rate coding (64 channels)
     frontEndTag = config.frontEndTag(frontEnd)
@@ -206,8 +206,12 @@ def testQ1IsMaassFedPerBeatAtItsOwnCalibration(context):
     ) == workPlan.liquidPath("Q1", frontEnd, "final", seeds[0])
     controls, controlGains, controlInputSizes, _ = workPlan.perBeatLiquids("Q2", frontEnd, "cv-r1f1", seeds, None)
     assert controlGains == gains and controlInputSizes == inputSizes
-    for control, liquid in zip(controls, liquids):
-        assert control.synapseCount == 0 and liquid.synapseCount > 0
+    for control, liquid, seed in zip(controls, liquids, seeds):
+        if seed in config.LIQUID_SEEDS:
+            assert control.metadata["loopRemoval"] == "stored exact minimum"
+        removedCount = control.metadata["removedSynapses"]
+        assert 0 < removedCount < liquid.synapseCount and control.synapseCount == liquid.synapseCount - removedCount
+        assert loops.isLoopFree(control.neuronCount, control.presynapticNeurons, control.postsynapticNeurons)
         assert numpy.array_equal(control.inputWeights, liquid.inputWeights)
     spikesOf = workPlan.calibrationBeats(frontEnd)
     spikes = spikesOf([0, 2, 5])

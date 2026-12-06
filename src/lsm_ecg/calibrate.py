@@ -334,13 +334,13 @@ def segmentInputs(seed, inputCount, rateHertz, channels, poissonCounts):
 
 
 def segmentTask(liquid, gain, inputSize, inputs, labels, trainingCount, settings, device):
-    """With and without the internal connections: a least-squares readout (+-1 targets) of the 30 ms-filtered state
-    at the end of the input, per segment, trained on the first trainingCount inputs; accuracy on the rest (oldest
-    segment first) and the liquid's mean rate."""
+    """With and without the liquid's loops ("on", and "off": construction.withoutLoops, as the controls): a
+    least-squares readout (+-1 targets) of the 30 ms-filtered state at the end of the input, per segment, trained on
+    the first trainingCount inputs; accuracy on the rest (oldest segment first) and the liquid's mean rate."""
     resultOfVersion = {}
     stepCount = inputs.shape[1]
     voltages = startVoltages(liquid.neuronCount, liquid.metadata["seed"], 4, len(inputs))[None]
-    for versionName, version in (("on", liquid), ("off", construction.withoutConnections(liquid))):
+    for versionName, version in (("on", liquid), ("off", construction.withoutLoops(liquid))):
         counts, states = runInputs(
             maassSimulator([version], gain, inputSize, settings, device),
             inputs,
@@ -401,8 +401,8 @@ def templateRate(liquid, gain, inputSize, targetHertz, settings, device, inputCo
 
 
 def memoryTest(calibration, m1Rates, settings, device, log = print):
-    """The task of [5, Figs. 4-5] on our build of Maass's liquid, every seed, with and without its internal
-    connections: at Maass's own scaling (his gain per seed, input size 0.12, one 20 Hz Poisson channel), and at M1's
+    """The task of [5, Figs. 4-5] on our build of Maass's liquid, every seed, with and without its loops (the
+    controls' version): at Maass's own scaling (his gain per seed, input size 0.12, one 20 Hz Poisson channel), and at M1's
     settings (the calibrated g and input size, 200 channels, template rate giving the liquid its DS1 rate in M1)."""
     trainingCount, testCount = settings.memoryTestSizes
     result = {

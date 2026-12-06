@@ -1,5 +1,6 @@
 """The checks the thesis reports (3.9, Tables 3.10 and 3.11), run on the session's own data and device, and the
 self-test."""
+import dataclasses
 import traceback
 
 import numpy
@@ -11,7 +12,7 @@ from lsm_ecg.config import config
 from lsm_ecg.encode import encode, normalisation
 from lsm_ecg.encode.stream_encoder import StreamEncoder
 from lsm_ecg.environment import environment
-from lsm_ecg.liquids import construction
+from lsm_ecg.liquids import construction, loops
 from lsm_ecg.plan import plan
 from lsm_ecg.simulate import simulate
 from lsm_ecg.simulate.step_runner import StepRunner
@@ -263,9 +264,12 @@ def endOfRecord(context, checkResults):
     return checkResults.record("end_of_record", bool(inputSpikes[:, 100:].sum() == 0), steps_after_end = 700)
 
 
-def controlsWithoutConnections(context, checkResults):
-    """Table 3.11: a control is its parent without internal connections, everything else identical, and runs as the
-    parent with its recurrence switched off."""
+def controlsWithoutLoops(context, checkResults, differingShareLimit = 0.001):
+    """Table 3.11: a control is its parent without its loops. Its neurons and input are the parent's; its synapses
+    are the parent's kept ones, with their types, weights and dynamics; they have no loop; every removed synapse would
+    close a loop if put back; the run's liquids (not SMOKE) use the stored exact minimum; and it runs as the parent
+    with the removed synapses at weight 0 (the window counts may differ only where a sum over a different number of
+    synapses rounds differently: at most differingShareLimit of them)."""
     seed = context.settings.seeds[0]
     maassLiquid, gain, inputSize, _ = maassAtM1(context, seed)
     informationOfLiquid, passed = {}, True
@@ -276,37 +280,49 @@ def controlsWithoutConnections(context, checkResults):
         ("paper", paperFinal(context, seed), {}),
         ("maass", maassLiquid, {"inputSizes": inputSize, "subSteps": context.settings.subSteps})
     ):
-        control = construction.withoutConnections(parent)
-        same = all(
+        control = construction.withoutLoops(parent)
+        keep = loops.keptSynapses(parent.neuronCount, parent.presynapticNeurons, parent.postsynapticNeurons)[0]
+        sameNeuronsAndInput = all(
             numpy.array_equal(getattr(control, field), getattr(parent, field))
             for field in ("isExcitatory", "positions", "inputWeights")
         )
-        controlWindows = simulate.runBeats(
-            simulate.makeSimulator(
-                [control],
-                context.device,
-                gains = gain if name == "maass" else 1.0,
-                **keywordArguments
-            ),
-            inputSpikes,
-            steps = 250
-        )[0]
-        parentSimulator = simulate.makeSimulator(
-            [parent],
-            context.device,
-            gains = 0.0 if name == "maass" else 1.0,
-            **keywordArguments
+        synapseFields = ["presynapticNeurons", "postsynapticNeurons", "synapseTypes", "weights"]
+        if parent.utilisations is not None:
+            synapseFields += ["utilisations", "depressionMilliseconds", "facilitationMilliseconds"]
+        keptAsParent = all(
+            numpy.array_equal(getattr(control, field), getattr(parent, field)[keep]) for field in synapseFields
         )
-        if name == "paper":
-            parentSimulator.recurrentWeights.zero_()          # the parent with its recurrent weights at 0
-        parentWindows = simulate.runBeats(parentSimulator, inputSpikes, steps = 250)[0]
-        runsAsParent = bool(torch.equal(controlWindows, parentWindows))
+        loopFree = loops.isLoopFree(control.neuronCount, control.presynapticNeurons, control.postsynapticNeurons)
+        nothingNeedless = loops.removedSynapsesCloseLoops(
+            parent.neuronCount,
+            parent.presynapticNeurons,
+            parent.postsynapticNeurons,
+            keep
+        )
+        exact = context.settings.smoke or control.metadata["loopRemoval"] == "stored exact minimum"
+        gains = gain if name == "maass" else 1.0
+        silencedParent = dataclasses.replace(parent, weights = numpy.where(keep, parent.weights, 0.0))
+        controlWindows, parentWindows = (
+            simulate.runBeats(
+                simulate.makeSimulator([liquid], context.device, gains = gains, **keywordArguments),
+                inputSpikes,
+                steps = 250
+            )[0]
+            for liquid in (control, silencedParent)
+        )
+        differingShare = float((controlWindows != parentWindows).float().mean())
         informationOfLiquid[name] = (
-            f"parent {parent.synapseCount} synapses, control {control.synapseCount}; neurons "
-            f"and input identical: {same}; runs as parent without recurrence: {runsAsParent}"
+            f"parent {parent.synapseCount} synapses, control {control.synapseCount} "
+            f"({control.metadata['loopRemoval']}); neurons and input identical: {sameNeuronsAndInput}; kept synapses "
+            f"as the parent's: {keptAsParent}; no loop: {loopFree}; every removed synapse closes a loop: "
+            f"{nothingNeedless}; window counts differing from the parent with the removed synapses at 0: "
+            f"{differingShare:.2e}"
         )
-        passed &= same and control.synapseCount == 0 and parent.synapseCount > 0 and runsAsParent
-    return checkResults.record("controls_without_connections", passed, **informationOfLiquid)
+        passed &= (
+            sameNeuronsAndInput and keptAsParent and loopFree and nothingNeedless and exact
+            and differingShare <= differingShareLimit
+        )
+    return checkResults.record("controls_without_loops", passed, **informationOfLiquid)
 
 
 def frontEndsVersusAuthors(context, checkResults, beatCount = 200):
@@ -480,7 +496,7 @@ def runAll(context, full = True):
         + [
             ("segments_vs_one_run", lambda: segmentsVersusOneRun(context, checkResults)),
             ("frontends_vs_authors", lambda: frontEndsVersusAuthors(context, checkResults)),
-            ("controls_without_connections", lambda: controlsWithoutConnections(context, checkResults)),
+            ("controls_without_loops", lambda: controlsWithoutLoops(context, checkResults)),
             ("picks_hand_example", lambda: picksExample(context, checkResults)),
             ("brian2_paper_liquid", lambda: brian2Paper(context, checkResults)),
             ("brian2_maass_liquid", lambda: brian2Maass(context, checkResults)),
@@ -510,7 +526,7 @@ def selfTest(context):
     quickChecks = [
         ("frontends_vs_authors", lambda: frontEndsVersusAuthors(context, checkResults, beatCount = 16)),
         ("encoding_alignment_morph", lambda: encodingAlignment(context, checkResults, "morph", beatCount = 200)),
-        ("controls_without_connections", lambda: controlsWithoutConnections(context, checkResults)),
+        ("controls_without_loops", lambda: controlsWithoutLoops(context, checkResults)),
         ("picks_hand_example", lambda: picksExample(context, checkResults)),
         ("brian2_paper_liquid", lambda: brian2Paper(context, checkResults, perClass = 1))
     ]

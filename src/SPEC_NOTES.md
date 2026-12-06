@@ -23,7 +23,7 @@ thesis results the run does not produce.
    as Section 3.5 defines per beat (each beat from rest, 650 steps, input silent after the segment), through the same
    selection as B1: all 24 configurations on the CV splits, its own two picks (3.8.1). For a seed its liquid is M1's
    network (the same neurons and recurrent synapses) with as many input channels as the encoding has (200, 64 or 10),
-   at its front end's own calibration. Q2 is Q1 without internal connections, at Q1's picks. Q1 replaces the earlier
+   at its front end's own calibration. Q2 is Q1 without loops, at Q1's picks. Q1 replaces the earlier
    M0 variation (random starting voltages, run once on DS2); the numbers in Chapter 4 come from the official run.
 8. **Maass's calibration per front end** (3.4): the input size and the gain are set for every front end Maass's liquid
    runs on (M1's two, and Q1's twelve, which hold them), by the same unlabelled steps on DS1 beats, and are fixed
@@ -31,6 +31,15 @@ thesis results the run does not produce.
 9. **The final split (DS1 -> DS2) runs at the picks only** (3.8): A1, B1, P1, M1 and Q1 simulate and fit DS1 -> DS2
    only for the configurations their pick chose, once the pick is done; the refits, the controls, the memory test and
    the forgetting time follow the picks. The previous notebook ran the final split over the whole grid.
+10. **The controls B2, P2, M2 and Q2 are their parent without loops** (3.7): the fewest internal synapses are removed
+   so that no chain of synapses leads from a neuron back to itself (the minimum feedback arc set), so activity still
+   spreads through the liquid but never comes back. Removing every internal synapse instead would also cut the
+   spread: in Maass's liquid only 41 of the 135 neurons receive the input, and the other 94 would fall silent. The
+   exact minimum of each parent liquid is stored in `lsm_ecg/liquids/loop_removals.json` (made once by
+   `make_loop_removals.py`, an integer program): 116, 110 and 128 of 620, 621 and 679 synapses of Maass's network
+   (seeds 2026, 69, 420), 2, 4 and 3 of 157, 153 and 134 of the liquid of [1]. The memory test's "off" version
+   (3.4) is the same: its liquid without loops. Only the input-size calibration still removes every internal synapse,
+   since it matches the rate of the neurons that receive the input on their own.
 
 ## 2. Details the code fixes that the thesis does not state
 

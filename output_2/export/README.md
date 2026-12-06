@@ -3,7 +3,7 @@
 Rebuilt from the saved files at the end of every session and in merge mode. Nothing here is a statistic or a rule.
 
 * `results.csv`: one line per row (A1, B1, P1, M1 and Q1, Maass's liquid fed per beat; B2, P2, M2, Q2 without
-  internal connections), configuration, seed, training set and test set.
+  loops), configuration, seed, training set and test set.
   `train`: `cv-r<rep>f<fold>` (test `val`: the split's held-out DS1 beats; every configuration of the grid), `DS1`
   (at the picks; tests DS2, DS2 without record 202, without 232, and DS2 from 10 / 20 / 30 / 60 s into each record),
   `DS1-from<k>s` (refit on DS1 beats at least k s into their record; test DS2 from k s), `DS1-no201` (refit without

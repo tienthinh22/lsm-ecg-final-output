@@ -125,48 +125,48 @@ P1,morph-robust-multi,69,DS1,all,30 s or more,all,49721,7629.292753564892,7692.0
 P1,morph-robust-multi,69,DS1,all,30 s or more,N,45043,7611.511200408499,7679.0,5526.5,8668.0
 P1,morph-robust-multi,69,DS1,all,30 s or more,SVEB,943,8907.643690349947,8736.0,5486.0,11944.5
 P1,morph-robust-multi,69,DS1,all,30 s or more,VEB,3735,7520.979384203481,7674.0,6535.0,8538.5
-P2,morph-robust-multi,2026,DS1,all,all,all,50557,7557.728484680658,7821.0,5222.0,8812.0
-P2,morph-robust-multi,2026,DS1,all,all,N,45827,7546.255024330635,7826.0,5171.0,8821.0
-P2,morph-robust-multi,2026,DS1,all,all,SVEB,943,9041.53446447508,8850.0,5548.0,12154.0
-P2,morph-robust-multi,2026,DS1,all,all,VEB,3787,7327.088196461579,7640.0,6268.5,8423.5
-P2,morph-robust-multi,2026,DS1,all,first 10 s,all,264,8157.060606060606,7495.5,4979.5,8498.25
-P2,morph-robust-multi,2026,DS1,all,first 10 s,N,247,8114.068825910931,7504.0,4990.0,8552.0
-P2,morph-robust-multi,2026,DS1,all,first 10 s,VEB,17,8781.70588235294,7487.0,3967.0,8004.0
-P2,morph-robust-multi,2026,DS1,all,10-30 s,all,572,7509.031468531469,7980.0,5026.0,8597.0
-P2,morph-robust-multi,2026,DS1,all,10-30 s,N,537,7550.791433891993,7985.0,5047.0,8617.0
-P2,morph-robust-multi,2026,DS1,all,10-30 s,VEB,35,6868.314285714286,7790.0,3515.0,8325.5
-P2,morph-robust-multi,2026,DS1,all,30 s or more,all,49721,7555.106474125621,7820.0,5225.0,8816.0
-P2,morph-robust-multi,2026,DS1,all,30 s or more,N,45043,7543.087249961148,7825.0,5174.0,8824.0
-P2,morph-robust-multi,2026,DS1,all,30 s or more,SVEB,943,9041.53446447508,8850.0,5548.0,12154.0
-P2,morph-robust-multi,2026,DS1,all,30 s or more,VEB,3735,7324.766532797858,7643.0,6276.0,8427.5
-P2,morph-robust-multi,420,DS1,all,all,all,50557,6974.718159700931,7272.0,4731.0,8164.0
-P2,morph-robust-multi,420,DS1,all,all,N,45827,6955.065223558165,7271.0,4665.0,8166.0
-P2,morph-robust-multi,420,DS1,all,all,SVEB,943,8412.519618239661,8268.0,5119.0,11501.5
-P2,morph-robust-multi,420,DS1,all,all,VEB,3787,6854.514391338791,7165.0,5907.5,7918.0
-P2,morph-robust-multi,420,DS1,all,first 10 s,all,264,7478.246212121212,6930.5,4476.75,8004.0
-P2,morph-robust-multi,420,DS1,all,first 10 s,N,247,7431.421052631579,6844.0,4486.5,8074.5
-P2,morph-robust-multi,420,DS1,all,first 10 s,VEB,17,8158.588235294118,7038.0,3527.0,7663.0
-P2,morph-robust-multi,420,DS1,all,10-30 s,all,572,6949.475524475524,7414.0,4490.25,7962.75
-P2,morph-robust-multi,420,DS1,all,10-30 s,N,537,6987.284916201117,7426.0,4524.0,7997.0
-P2,morph-robust-multi,420,DS1,all,10-30 s,VEB,35,6369.371428571429,7096.0,3159.5,7885.5
-P2,morph-robust-multi,420,DS1,all,30 s or more,all,49721,6972.335009352185,7272.0,4735.0,8167.0
-P2,morph-robust-multi,420,DS1,all,30 s or more,N,45043,6952.068934129609,7271.0,4668.0,8168.0
-P2,morph-robust-multi,420,DS1,all,30 s or more,SVEB,943,8412.519618239661,8268.0,5119.0,11501.5
-P2,morph-robust-multi,420,DS1,all,30 s or more,VEB,3735,6853.125033467202,7166.0,5914.5,7919.5
-P2,morph-robust-multi,69,DS1,all,all,all,50557,7617.490040943885,7677.0,5554.0,8660.0
-P2,morph-robust-multi,69,DS1,all,all,N,45827,7600.231522901347,7664.0,5515.5,8650.0
-P2,morph-robust-multi,69,DS1,all,all,SVEB,943,8890.361611876988,8722.0,5474.0,11925.0
-P2,morph-robust-multi,69,DS1,all,all,VEB,3787,7509.380248217586,7655.0,6515.0,8519.5
-P2,morph-robust-multi,69,DS1,all,first 10 s,all,264,8233.905303030304,7336.5,5454.75,8433.25
-P2,morph-robust-multi,69,DS1,all,first 10 s,N,247,8179.182186234818,7330.0,5469.5,8453.0
-P2,morph-robust-multi,69,DS1,all,first 10 s,VEB,17,9029.0,7366.0,4754.0,8241.0
-P2,morph-robust-multi,69,DS1,all,10-30 s,all,572,7599.627622377622,7823.0,5486.5,8595.25
-P2,morph-robust-multi,69,DS1,all,10-30 s,N,537,7633.744878957169,7827.0,5508.0,8615.0
-P2,morph-robust-multi,69,DS1,all,10-30 s,VEB,35,7076.171428571429,7819.0,4188.0,8436.0
-P2,morph-robust-multi,69,DS1,all,30 s or more,all,49721,7614.422598097383,7676.0,5557.0,8661.0
-P2,morph-robust-multi,69,DS1,all,30 s or more,N,45043,7596.657216437627,7663.0,5517.0,8651.5
-P2,morph-robust-multi,69,DS1,all,30 s or more,SVEB,943,8890.361611876988,8722.0,5474.0,11925.0
-P2,morph-robust-multi,69,DS1,all,30 s or more,VEB,3735,7506.5231593038825,7655.0,6521.0,8520.0
+P2,morph-robust-multi,2026,DS1,all,all,all,50557,7565.284253416935,7828.0,5224.0,8821.0
+P2,morph-robust-multi,2026,DS1,all,all,N,45827,7553.814432539769,7834.0,5173.5,8831.0
+P2,morph-robust-multi,2026,DS1,all,all,SVEB,943,9049.309650053023,8865.0,5549.5,12166.0
+P2,morph-robust-multi,2026,DS1,all,all,VEB,3787,7334.54528650647,7648.0,6279.5,8428.5
+P2,morph-robust-multi,2026,DS1,all,first 10 s,all,264,8165.098484848485,7499.5,4987.0,8505.0
+P2,morph-robust-multi,2026,DS1,all,first 10 s,N,247,8122.076923076923,7507.0,4992.5,8564.5
+P2,morph-robust-multi,2026,DS1,all,first 10 s,VEB,17,8790.176470588236,7492.0,3969.0,8006.0
+P2,morph-robust-multi,2026,DS1,all,10-30 s,all,572,7516.402097902098,7988.0,5032.75,8605.0
+P2,morph-robust-multi,2026,DS1,all,10-30 s,N,537,7558.3184357541895,7993.0,5059.0,8624.0
+P2,morph-robust-multi,2026,DS1,all,10-30 s,VEB,35,6873.285714285715,7790.0,3513.0,8332.0
+P2,morph-robust-multi,2026,DS1,all,30 s or more,all,49721,7562.6618129160715,7827.0,5228.0,8825.0
+P2,morph-robust-multi,2026,DS1,all,30 s or more,N,45043,7550.644584064116,7833.0,5177.0,8834.0
+P2,morph-robust-multi,2026,DS1,all,30 s or more,SVEB,943,9049.309650053023,8865.0,5549.5,12166.0
+P2,morph-robust-multi,2026,DS1,all,30 s or more,VEB,3735,7332.242302543507,7650.0,6283.5,8431.0
+P2,morph-robust-multi,420,DS1,all,all,all,50557,6989.573253950986,7288.0,4740.0,8182.0
+P2,morph-robust-multi,420,DS1,all,all,N,45827,6970.014794771641,7287.0,4674.5,8183.0
+P2,morph-robust-multi,420,DS1,all,all,SVEB,943,8428.813361611878,8283.0,5124.5,11517.0
+P2,morph-robust-multi,420,DS1,all,all,VEB,3787,6867.867969368894,7176.0,5916.5,7933.5
+P2,morph-robust-multi,420,DS1,all,first 10 s,all,264,7494.371212121212,6939.5,4486.25,8023.25
+P2,morph-robust-multi,420,DS1,all,first 10 s,N,247,7447.493927125506,6860.0,4497.0,8086.0
+P2,morph-robust-multi,420,DS1,all,first 10 s,VEB,17,8175.470588235294,7050.0,3533.0,7673.0
+P2,morph-robust-multi,420,DS1,all,10-30 s,all,572,6964.608391608392,7423.5,4503.0,7975.25
+P2,morph-robust-multi,420,DS1,all,10-30 s,N,537,7002.513966480447,7436.0,4532.0,8014.0
+P2,morph-robust-multi,420,DS1,all,10-30 s,VEB,35,6383.028571428571,7112.0,3164.5,7904.5
+P2,morph-robust-multi,420,DS1,all,30 s or more,all,49721,6987.180165322499,7288.0,4744.0,8185.0
+P2,morph-robust-multi,420,DS1,all,30 s or more,N,45043,6967.009013609218,7286.0,4677.0,8186.0
+P2,morph-robust-multi,420,DS1,all,30 s or more,SVEB,943,8428.813361611878,8283.0,5124.5,11517.0
+P2,morph-robust-multi,420,DS1,all,30 s or more,VEB,3735,6866.459705488621,7179.0,5925.0,7937.5
+P2,morph-robust-multi,69,DS1,all,all,all,50557,7632.136499396721,7692.0,5565.0,8676.0
+P2,morph-robust-multi,69,DS1,all,all,N,45827,7614.86344294848,7680.0,5525.0,8667.0
+P2,morph-robust-multi,69,DS1,all,all,SVEB,943,8907.37221633086,8736.0,5486.0,11944.0
+P2,morph-robust-multi,69,DS1,all,all,VEB,3787,7523.613942434645,7674.0,6528.5,8536.5
+P2,morph-robust-multi,69,DS1,all,first 10 s,all,264,8249.42803030303,7345.0,5470.75,8449.25
+P2,morph-robust-multi,69,DS1,all,first 10 s,N,247,8194.668016194331,7340.0,5486.0,8467.5
+P2,morph-robust-multi,69,DS1,all,first 10 s,VEB,17,9045.058823529413,7375.0,4762.0,8264.0
+P2,morph-robust-multi,69,DS1,all,10-30 s,all,572,7614.0874125874125,7833.5,5497.5,8617.25
+P2,morph-robust-multi,69,DS1,all,10-30 s,N,537,7648.266294227188,7843.0,5516.0,8632.0
+P2,morph-robust-multi,69,DS1,all,10-30 s,VEB,35,7089.685714285714,7821.0,4197.0,8448.0
+P2,morph-robust-multi,69,DS1,all,30 s or more,all,49721,7629.06655135657,7692.0,5568.0,8679.0
+P2,morph-robust-multi,69,DS1,all,30 s or more,N,45043,7611.28577137402,7679.0,5526.5,8668.0
+P2,morph-robust-multi,69,DS1,all,30 s or more,SVEB,943,8907.37221633086,8736.0,5486.0,11944.0
+P2,morph-robust-multi,69,DS1,all,30 s or more,VEB,3735,7520.755287817939,7674.0,6535.0,8537.5
 M1,median-robust-multi,2026,DS2,all,all,all,49272,731.2900227309628,708.0,509.0,871.0
 M1,median-robust-multi,2026,DS2,all,all,N,44216,728.3236385018997,710.0,498.0,868.0
 M1,median-robust-multi,2026,DS2,all,all,SVEB,1837,572.9156232988569,571.0,477.0,624.0
@@ -689,177 +689,177 @@ P1,morph-robust-multi,69,DS2,232,30 s or more,"N, after an SVEB beat",268,4053.2
 P1,morph-robust-multi,69,DS2,232,30 s or more,"N, after a normal beat",120,4145.058333333333,4188.0,3794.5,4504.25
 P1,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, 3rd-9th of a run",723,4972.492392807745,4996.0,4571.5,5336.0
 P1,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, 10th or later",120,5169.541666666667,4967.5,4409.75,5656.75
-P2,morph-robust-multi,2026,DS2,all,all,all,49272,6794.385695729827,6572.0,4940.0,7895.0
-P2,morph-robust-multi,2026,DS2,all,all,N,44216,6817.279536819251,6623.0,4967.0,7911.25
-P2,morph-robust-multi,2026,DS2,all,all,SVEB,1837,4926.982035928144,4666.0,4121.0,5202.0
-P2,morph-robust-multi,2026,DS2,all,all,VEB,3219,7545.59614787201,7198.0,5921.0,8273.0
-P2,morph-robust-multi,2026,DS2,all,first 10 s,all,251,6606.286852589641,6282.0,5004.0,7532.0
-P2,morph-robust-multi,2026,DS2,all,first 10 s,N,227,6624.497797356828,6299.0,4911.5,7532.0
-P2,morph-robust-multi,2026,DS2,all,first 10 s,SVEB,6,5141.666666666667,5157.0,5111.5,5245.25
-P2,morph-robust-multi,2026,DS2,all,first 10 s,VEB,18,6864.833333333333,6928.5,6204.0,7690.75
-P2,morph-robust-multi,2026,DS2,all,10-30 s,all,541,6587.953789279113,6339.0,4884.0,7598.0
-P2,morph-robust-multi,2026,DS2,all,10-30 s,N,493,6648.839756592292,6430.0,4871.0,7669.0
-P2,morph-robust-multi,2026,DS2,all,10-30 s,SVEB,16,5370.3125,5009.0,4623.0,5566.75
-P2,morph-robust-multi,2026,DS2,all,10-30 s,VEB,32,6258.75,6273.0,5792.75,7141.5
-P2,morph-robust-multi,2026,DS2,all,30 s or more,all,48480,6797.663180693069,6577.0,4940.0,7899.0
-P2,morph-robust-multi,2026,DS2,all,30 s or more,N,43496,6820.194799521795,6626.0,4968.0,7918.0
-P2,morph-robust-multi,2026,DS2,all,30 s or more,SVEB,1815,4922.364187327824,4656.0,4110.0,5198.0
-P2,morph-robust-multi,2026,DS2,all,30 s or more,VEB,3169,7562.4572420321865,7212.0,5922.0,8303.0
-P2,morph-robust-multi,2026,DS2,without 232,all,all,47492,6890.276004379685,6671.0,5049.0,7971.0
-P2,morph-robust-multi,2026,DS2,without 232,all,N,43818,6848.651809758547,6646.5,5002.25,7931.0
-P2,morph-robust-multi,2026,DS2,without 232,all,SVEB,455,6262.613186813187,5869.0,4782.5,7051.5
-P2,morph-robust-multi,2026,DS2,without 232,all,VEB,3219,7545.59614787201,7198.0,5921.0,8273.0
-P2,morph-robust-multi,2026,DS2,without 232,first 10 s,all,243,6662.728395061728,6381.0,5021.5,7548.0
-P2,morph-robust-multi,2026,DS2,without 232,first 10 s,N,224,6652.745535714285,6353.0,4938.25,7537.0
-P2,morph-robust-multi,2026,DS2,without 232,first 10 s,SVEB,1,5261.0,5261.0,5261.0,5261.0
-P2,morph-robust-multi,2026,DS2,without 232,first 10 s,VEB,18,6864.833333333333,6928.5,6204.0,7690.75
-P2,morph-robust-multi,2026,DS2,without 232,10-30 s,all,521,6667.243761996161,6451.0,4961.0,7640.0
-P2,morph-robust-multi,2026,DS2,without 232,10-30 s,N,486,6688.475308641975,6535.5,4923.75,7689.75
-P2,morph-robust-multi,2026,DS2,without 232,10-30 s,SVEB,3,7585.0,7432.0,7392.5,7701.0
-P2,morph-robust-multi,2026,DS2,without 232,10-30 s,VEB,32,6258.75,6273.0,5792.75,7141.5
-P2,morph-robust-multi,2026,DS2,without 232,30 s or more,all,46728,6893.94604947783,6674.0,5051.0,7976.0
-P2,morph-robust-multi,2026,DS2,without 232,30 s or more,N,43108,6851.475619374594,6650.0,5003.0,7938.0
-P2,morph-robust-multi,2026,DS2,without 232,30 s or more,SVEB,451,6256.037694013304,5854.0,4765.5,7038.5
-P2,morph-robust-multi,2026,DS2,without 232,30 s or more,VEB,3169,7562.4572420321865,7212.0,5922.0,8303.0
-P2,morph-robust-multi,2026,DS2,232,all,all,1780,4235.94606741573,4273.5,3657.5,4819.75
-P2,morph-robust-multi,2026,DS2,232,all,N,398,3363.334170854271,3403.5,2798.75,3804.0
-P2,morph-robust-multi,2026,DS2,232,all,SVEB,1382,4487.248191027496,4511.0,4007.25,4927.75
-P2,morph-robust-multi,2026,DS2,232,first 10 s,all,8,4891.875,5113.0,4300.5,5168.0
-P2,morph-robust-multi,2026,DS2,232,first 10 s,N,3,4515.333333333333,4407.0,4194.0,4782.5
-P2,morph-robust-multi,2026,DS2,232,first 10 s,SVEB,5,5117.8,5116.0,5110.0,5198.0
-P2,morph-robust-multi,2026,DS2,232,10-30 s,all,20,4522.45,4405.0,4216.0,4985.5
-P2,morph-robust-multi,2026,DS2,232,10-30 s,N,7,3897.0,4186.0,3605.5,4254.5
-P2,morph-robust-multi,2026,DS2,232,10-30 s,SVEB,13,4859.2307692307695,4902.0,4455.0,5126.0
-P2,morph-robust-multi,2026,DS2,232,30 s or more,all,1752,4229.680365296804,4267.5,3652.5,4816.25
-P2,morph-robust-multi,2026,DS2,232,30 s or more,N,388,3344.798969072165,3394.5,2776.25,3783.75
-P2,morph-robust-multi,2026,DS2,232,30 s or more,SVEB,1364,4481.391495601173,4506.5,4003.0,4923.0
-P2,morph-robust-multi,2026,DS2,232,all,"SVEB, first of a run",276,4549.300724637681,4569.5,4181.0,4923.25
-P2,morph-robust-multi,2026,DS2,232,all,"SVEB, second of a run",258,4306.174418604651,4326.5,3725.25,4811.25
-P2,morph-robust-multi,2026,DS2,232,all,"SVEB, third or later",848,4522.142688679245,4524.5,4016.25,4975.75
-P2,morph-robust-multi,2026,DS2,232,all,"N, after an SVEB beat",275,3310.12,3302.0,2743.0,3707.5
-P2,morph-robust-multi,2026,DS2,232,all,"N, after a normal beat",122,3474.7295081967213,3545.5,3041.75,3894.0
-P2,morph-robust-multi,2026,DS2,232,all,"SVEB, 3rd-9th of a run",728,4501.792582417583,4527.0,4045.25,4937.75
-P2,morph-robust-multi,2026,DS2,232,all,"SVEB, 10th or later",120,4645.6,4499.5,3847.5,5294.5
-P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, first of a run",268,4538.805970149254,4561.0,4181.0,4903.75
-P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, second of a run",253,4297.754940711462,4316.0,3715.0,4809.0
-P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, third or later",843,4518.251482799526,4522.0,4008.0,4970.0
-P2,morph-robust-multi,2026,DS2,232,30 s or more,"N, after an SVEB beat",268,3288.4850746268658,3292.0,2727.5,3696.5
-P2,morph-robust-multi,2026,DS2,232,30 s or more,"N, after a normal beat",120,3470.5666666666666,3545.5,3021.75,3890.0
-P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, 3rd-9th of a run",723,4497.114799446749,4527.0,4041.0,4925.0
-P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, 10th or later",120,4645.6,4499.5,3847.5,5294.5
-P2,morph-robust-multi,420,DS2,all,all,all,49272,6273.862619743465,6028.5,4381.0,7459.0
-P2,morph-robust-multi,420,DS2,all,all,N,44216,6293.00545051565,6081.0,4409.0,7463.0
-P2,morph-robust-multi,420,DS2,all,all,SVEB,1837,4380.588459444747,4105.0,3598.0,4620.0
-P2,morph-robust-multi,420,DS2,all,all,VEB,3219,7091.360360360361,6783.0,5430.5,7934.0
-P2,morph-robust-multi,420,DS2,all,first 10 s,all,251,6125.266932270916,5761.0,4444.5,7096.0
-P2,morph-robust-multi,420,DS2,all,first 10 s,N,227,6142.290748898678,5792.0,4396.5,7096.0
-P2,morph-robust-multi,420,DS2,all,first 10 s,SVEB,6,4425.166666666667,4455.0,4445.75,4499.5
-P2,morph-robust-multi,420,DS2,all,first 10 s,VEB,18,6477.277777777777,6432.5,5699.25,7598.25
-P2,morph-robust-multi,420,DS2,all,10-30 s,all,541,6105.007393715342,5836.0,4334.0,7131.0
-P2,morph-robust-multi,420,DS2,all,10-30 s,N,493,6160.68154158215,5883.0,4334.0,7146.0
-P2,morph-robust-multi,420,DS2,all,10-30 s,SVEB,16,4758.375,4241.0,3936.25,4808.0
-P2,morph-robust-multi,420,DS2,all,10-30 s,VEB,32,5920.59375,5727.0,5412.25,6799.25
-P2,morph-robust-multi,420,DS2,all,30 s or more,all,48480,6276.516254125412,6033.0,4381.0,7463.0
-P2,morph-robust-multi,420,DS2,all,30 s or more,N,43496,6295.291819937465,6085.0,4410.75,7466.0
-P2,morph-robust-multi,420,DS2,all,30 s or more,SVEB,1815,4377.1107438016525,4099.0,3593.0,4617.5
-P2,morph-robust-multi,420,DS2,all,30 s or more,VEB,3169,7106.670558535816,6796.0,5430.0,7950.0
-P2,morph-robust-multi,420,DS2,without 232,all,all,47492,6370.236608270867,6134.0,4520.0,7538.0
-P2,morph-robust-multi,420,DS2,without 232,all,N,43818,6323.6497558081155,6107.0,4451.25,7481.0
-P2,morph-robust-multi,420,DS2,without 232,all,SVEB,455,5754.951648351648,5226.0,4265.0,6507.0
-P2,morph-robust-multi,420,DS2,without 232,all,VEB,3219,7091.360360360361,6783.0,5430.5,7934.0
-P2,morph-robust-multi,420,DS2,without 232,first 10 s,all,243,6188.148148148148,5848.0,4451.5,7125.5
-P2,morph-robust-multi,420,DS2,without 232,first 10 s,N,224,6172.392857142857,5834.0,4405.25,7108.5
-P2,morph-robust-multi,420,DS2,without 232,first 10 s,SVEB,1,4513.0,4513.0,4513.0,4513.0
-P2,morph-robust-multi,420,DS2,without 232,first 10 s,VEB,18,6477.277777777777,6432.5,5699.25,7598.25
-P2,morph-robust-multi,420,DS2,without 232,10-30 s,all,521,6191.959692898273,5919.0,4407.0,7148.0
-P2,morph-robust-multi,420,DS2,without 232,10-30 s,N,486,6202.969135802469,5930.0,4364.25,7152.5
-P2,morph-robust-multi,420,DS2,without 232,10-30 s,SVEB,3,7303.0,7255.0,7206.0,7376.0
-P2,morph-robust-multi,420,DS2,without 232,10-30 s,VEB,32,5920.59375,5727.0,5412.25,6799.25
-P2,morph-robust-multi,420,DS2,without 232,30 s or more,all,46728,6373.171246361924,6139.0,4523.0,7543.0
-P2,morph-robust-multi,420,DS2,without 232,30 s or more,N,43108,6325.796279112926,6111.0,4455.0,7488.0
-P2,morph-robust-multi,420,DS2,without 232,30 s or more,SVEB,451,5747.40798226164,5225.0,4260.5,6494.0
-P2,morph-robust-multi,420,DS2,without 232,30 s or more,VEB,3169,7106.670558535816,6796.0,5430.0,7950.0
-P2,morph-robust-multi,420,DS2,232,all,all,1780,3702.51797752809,3739.0,3170.0,4237.25
-P2,morph-robust-multi,420,DS2,232,all,N,398,2919.2060301507536,2953.0,2438.0,3305.0
-P2,morph-robust-multi,420,DS2,232,all,SVEB,1382,3928.1027496382053,3946.0,3487.0,4351.5
-P2,morph-robust-multi,420,DS2,232,first 10 s,all,8,4215.25,4447.5,3693.0,4466.75
-P2,morph-robust-multi,420,DS2,232,first 10 s,N,3,3894.6666666666665,3789.0,3597.0,4139.5
-P2,morph-robust-multi,420,DS2,232,first 10 s,SVEB,5,4407.6,4451.0,4444.0,4459.0
-P2,morph-robust-multi,420,DS2,232,10-30 s,all,20,3839.9,3830.0,3458.5,4208.0
-P2,morph-robust-multi,420,DS2,232,10-30 s,N,7,3224.714285714286,3451.0,2989.5,3503.5
-P2,morph-robust-multi,420,DS2,232,10-30 s,SVEB,13,4171.153846153846,4130.0,3883.0,4417.0
-P2,morph-robust-multi,420,DS2,232,30 s or more,all,1752,3698.6084474885843,3736.0,3161.5,4236.25
-P2,morph-robust-multi,420,DS2,232,30 s or more,N,388,2906.15206185567,2943.5,2432.25,3281.25
-P2,morph-robust-multi,420,DS2,232,30 s or more,SVEB,1364,3924.0285923753668,3937.0,3483.0,4347.0
-P2,morph-robust-multi,420,DS2,232,all,"SVEB, first of a run",276,3951.376811594203,3954.5,3609.75,4304.75
-P2,morph-robust-multi,420,DS2,232,all,"SVEB, second of a run",258,3761.8062015503874,3799.0,3262.75,4228.25
-P2,morph-robust-multi,420,DS2,232,all,"SVEB, third or later",848,3971.122641509434,3986.5,3520.25,4389.25
-P2,morph-robust-multi,420,DS2,232,all,"N, after an SVEB beat",275,2877.650909090909,2855.0,2377.5,3255.0
-P2,morph-robust-multi,420,DS2,232,all,"N, after a normal beat",122,3005.745901639344,3075.5,2599.75,3396.75
-P2,morph-robust-multi,420,DS2,232,all,"SVEB, 3rd-9th of a run",728,3953.0164835164837,3990.0,3544.25,4364.75
-P2,morph-robust-multi,420,DS2,232,all,"SVEB, 10th or later",120,4080.9666666666667,3927.0,3353.25,4663.25
-P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, first of a run",268,3946.167910447761,3944.0,3609.75,4301.75
-P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, second of a run",253,3754.6719367588935,3788.0,3261.0,4226.0
-P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, third or later",843,3967.817319098458,3984.0,3517.5,4380.5
-P2,morph-robust-multi,420,DS2,232,30 s or more,"N, after an SVEB beat",268,2861.791044776119,2841.0,2357.25,3240.25
-P2,morph-robust-multi,420,DS2,232,30 s or more,"N, after a normal beat",120,3005.225,3075.5,2609.25,3396.25
-P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, 3rd-9th of a run",723,3949.0373443983403,3988.0,3539.5,4363.5
-P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, 10th or later",120,4080.9666666666667,3927.0,3353.25,4663.25
-P2,morph-robust-multi,69,DS2,all,all,all,49272,6989.324443903231,6680.0,5338.0,7910.0
-P2,morph-robust-multi,69,DS2,all,all,N,44216,7000.167699475303,6704.0,5356.0,7915.0
-P2,morph-robust-multi,69,DS2,all,all,SVEB,1837,5386.732716385411,5124.0,4634.0,5664.0
-P2,morph-robust-multi,69,DS2,all,all,VEB,3219,7754.939732836285,7428.0,6242.0,8351.0
-P2,morph-robust-multi,69,DS2,all,first 10 s,all,251,6841.418326693227,6510.0,5331.0,7523.0
-P2,morph-robust-multi,69,DS2,all,first 10 s,N,227,6848.7400881057265,6485.0,5244.0,7467.0
-P2,morph-robust-multi,69,DS2,all,first 10 s,SVEB,6,5769.0,5819.0,5459.25,5933.5
-P2,morph-robust-multi,69,DS2,all,first 10 s,VEB,18,7106.555555555556,7190.0,6489.25,7782.5
-P2,morph-robust-multi,69,DS2,all,10-30 s,all,541,6839.7578558225505,6553.0,5258.0,7564.0
-P2,morph-robust-multi,69,DS2,all,10-30 s,N,493,6887.509127789047,6591.0,5206.0,7601.0
-P2,morph-robust-multi,69,DS2,all,10-30 s,SVEB,16,5947.75,5573.0,5331.25,6055.75
-P2,morph-robust-multi,69,DS2,all,10-30 s,VEB,32,6550.09375,6515.5,6045.25,7367.5
-P2,morph-robust-multi,69,DS2,all,30 s or more,all,48480,6991.759261551155,6683.0,5339.0,7916.0
-P2,morph-robust-multi,69,DS2,all,30 s or more,N,43496,7002.234895162774,6706.0,5359.0,7919.0
-P2,morph-robust-multi,69,DS2,all,30 s or more,SVEB,1815,5380.523415977961,5113.0,4625.0,5658.5
-P2,morph-robust-multi,69,DS2,all,30 s or more,VEB,3169,7770.788892395078,7438.0,6245.0,8366.0
-P2,morph-robust-multi,69,DS2,without 232,all,all,47492,7072.600332687611,6762.0,5432.0,7976.0
-P2,morph-robust-multi,69,DS2,without 232,all,N,43818,7026.552170340956,6725.0,5384.0,7931.0
-P2,morph-robust-multi,69,DS2,without 232,all,SVEB,455,6679.826373626373,6293.0,5452.5,7187.5
-P2,morph-robust-multi,69,DS2,without 232,all,VEB,3219,7754.939732836285,7428.0,6242.0,8351.0
-P2,morph-robust-multi,69,DS2,without 232,first 10 s,all,243,6879.473251028807,6539.0,5345.5,7529.5
-P2,morph-robust-multi,69,DS2,without 232,first 10 s,N,224,6868.035714285715,6499.0,5279.0,7486.25
-P2,morph-robust-multi,69,DS2,without 232,first 10 s,SVEB,1,5354.0,5354.0,5354.0,5354.0
-P2,morph-robust-multi,69,DS2,without 232,first 10 s,VEB,18,7106.555555555556,7190.0,6489.25,7782.5
-P2,morph-robust-multi,69,DS2,without 232,10-30 s,all,521,6901.013435700575,6642.0,5288.0,7593.0
-P2,morph-robust-multi,69,DS2,without 232,10-30 s,N,486,6918.572016460906,6649.0,5255.0,7629.0
-P2,morph-robust-multi,69,DS2,without 232,10-30 s,SVEB,3,7799.666666666667,7688.0,7463.5,8080.0
-P2,morph-robust-multi,69,DS2,without 232,10-30 s,VEB,32,6550.09375,6515.5,6045.25,7367.5
-P2,morph-robust-multi,69,DS2,without 232,30 s or more,all,46728,7075.517783769902,6763.0,5434.0,7982.0
-P2,morph-robust-multi,69,DS2,without 232,30 s or more,N,43108,7028.593230954812,6726.0,5387.0,7934.0
-P2,morph-robust-multi,69,DS2,without 232,30 s or more,SVEB,451,6675.317073170731,6284.0,5452.5,7175.0
-P2,morph-robust-multi,69,DS2,without 232,30 s or more,VEB,3169,7770.788892395078,7438.0,6245.0,8366.0
-P2,morph-robust-multi,69,DS2,232,all,all,1780,4767.4488764044945,4779.5,4267.75,5236.0
-P2,morph-robust-multi,69,DS2,232,all,N,398,4095.356783919598,4087.5,3658.75,4439.5
-P2,morph-robust-multi,69,DS2,232,all,SVEB,1382,4961.003617945007,4971.0,4510.25,5343.0
-P2,morph-robust-multi,69,DS2,232,first 10 s,all,8,5685.5,5819.0,5146.0,5989.25
-P2,morph-robust-multi,69,DS2,232,first 10 s,N,3,5408.0,5223.0,5069.0,5654.5
-P2,morph-robust-multi,69,DS2,232,first 10 s,SVEB,5,5852.0,5863.0,5775.0,5957.0
-P2,morph-robust-multi,69,DS2,232,10-30 s,all,20,5244.05,5258.0,4995.0,5560.5
-P2,morph-robust-multi,69,DS2,232,10-30 s,N,7,4730.857142857143,4898.0,4465.0,5032.0
-P2,morph-robust-multi,69,DS2,232,10-30 s,SVEB,13,5520.384615384615,5514.0,5296.0,5762.0
-P2,morph-robust-multi,69,DS2,232,30 s or more,all,1752,4757.816210045662,4760.0,4261.0,5226.0
-P2,morph-robust-multi,69,DS2,232,30 s or more,N,388,4073.742268041237,4062.0,3655.25,4428.5
-P2,morph-robust-multi,69,DS2,232,30 s or more,SVEB,1364,4952.406158357771,4959.0,4506.5,5331.25
-P2,morph-robust-multi,69,DS2,232,all,"SVEB, first of a run",276,4984.677536231884,4986.0,4632.0,5305.0
-P2,morph-robust-multi,69,DS2,232,all,"SVEB, second of a run",258,4826.507751937985,4817.0,4330.5,5294.5
-P2,morph-robust-multi,69,DS2,232,all,"SVEB, third or later",848,4994.218160377359,4983.5,4534.5,5373.25
-P2,morph-robust-multi,69,DS2,232,all,"N, after an SVEB beat",275,4070.1781818181817,3995.0,3615.5,4424.0
-P2,morph-robust-multi,69,DS2,232,all,"N, after a normal beat",122,4142.868852459016,4180.5,3791.75,4491.75
-P2,morph-robust-multi,69,DS2,232,all,"SVEB, 3rd-9th of a run",728,4966.938186813187,4984.0,4565.75,5328.0
-P2,morph-robust-multi,69,DS2,232,all,"SVEB, 10th or later",120,5159.716666666666,4959.5,4400.0,5647.5
-P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, first of a run",268,4967.0335820895525,4980.5,4613.75,5289.25
-P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, second of a run",253,4812.505928853755,4802.0,4325.0,5280.0
-P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, third or later",843,4989.742586002372,4981.0,4529.5,5363.5
-P2,morph-robust-multi,69,DS2,232,30 s or more,"N, after an SVEB beat",268,4045.526119402985,3988.0,3582.75,4382.75
-P2,morph-robust-multi,69,DS2,232,30 s or more,"N, after a normal beat",120,4136.758333333333,4180.5,3785.75,4489.25
-P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, 3rd-9th of a run",723,4961.531120331951,4983.0,4561.0,5323.5
-P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, 10th or later",120,5159.716666666666,4959.5,4400.0,5647.5
+P2,morph-robust-multi,2026,DS2,all,all,all,49272,6801.647690371814,6581.0,4946.0,7904.0
+P2,morph-robust-multi,2026,DS2,all,all,N,44216,6824.475031662747,6631.0,4972.0,7923.0
+P2,morph-robust-multi,2026,DS2,all,all,SVEB,1837,4931.798584648884,4669.0,4122.0,5204.0
+P2,morph-robust-multi,2026,DS2,all,all,VEB,3219,7555.167132649891,7211.0,5928.0,8289.5
+P2,morph-robust-multi,2026,DS2,all,first 10 s,all,251,6612.808764940239,6286.0,5005.5,7540.0
+P2,morph-robust-multi,2026,DS2,all,first 10 s,N,227,6631.070484581498,6307.0,4913.5,7540.0
+P2,morph-robust-multi,2026,DS2,all,first 10 s,SVEB,6,5140.666666666667,5156.0,5110.75,5243.25
+P2,morph-robust-multi,2026,DS2,all,first 10 s,VEB,18,6873.222222222223,6940.0,6212.75,7699.75
+P2,morph-robust-multi,2026,DS2,all,10-30 s,all,541,6595.22550831793,6350.0,4884.0,7611.0
+P2,morph-robust-multi,2026,DS2,all,10-30 s,N,493,6656.160243407708,6434.0,4880.0,7689.0
+P2,morph-robust-multi,2026,DS2,all,10-30 s,SVEB,16,5374.5,5012.5,4624.0,5565.0
+P2,morph-robust-multi,2026,DS2,all,10-30 s,VEB,32,6266.8125,6278.0,5801.75,7147.75
+P2,morph-robust-multi,2026,DS2,all,30 s or more,all,48480,6804.928898514851,6585.0,4946.0,7909.0
+P2,morph-robust-multi,2026,DS2,all,30 s or more,N,43496,6827.392128011771,6636.0,4973.0,7927.25
+P2,morph-robust-multi,2026,DS2,all,30 s or more,SVEB,1815,4927.2055096418735,4658.0,4117.5,5202.0
+P2,morph-robust-multi,2026,DS2,all,30 s or more,VEB,3169,7572.050173556327,7223.0,5930.0,8316.0
+P2,morph-robust-multi,2026,DS2,without 232,all,all,47492,6897.671671018276,6680.0,5054.0,7982.0
+P2,morph-robust-multi,2026,DS2,without 232,all,N,43818,6855.894107444429,6654.0,5007.0,7942.0
+P2,morph-robust-multi,2026,DS2,without 232,all,SVEB,455,6269.389010989011,5875.0,4784.0,7057.5
+P2,morph-robust-multi,2026,DS2,without 232,all,VEB,3219,7555.167132649891,7211.0,5928.0,8289.5
+P2,morph-robust-multi,2026,DS2,without 232,first 10 s,all,243,6669.481481481482,6384.0,5023.0,7557.0
+P2,morph-robust-multi,2026,DS2,without 232,first 10 s,N,224,6659.40625,6358.5,4942.0,7543.5
+P2,morph-robust-multi,2026,DS2,without 232,first 10 s,SVEB,1,5259.0,5259.0,5259.0,5259.0
+P2,morph-robust-multi,2026,DS2,without 232,first 10 s,VEB,18,6873.222222222223,6940.0,6212.75,7699.75
+P2,morph-robust-multi,2026,DS2,without 232,10-30 s,all,521,6674.7082533589255,6460.0,4971.0,7645.0
+P2,morph-robust-multi,2026,DS2,without 232,10-30 s,N,486,6695.868312757201,6545.0,4929.5,7702.5
+P2,morph-robust-multi,2026,DS2,without 232,10-30 s,SVEB,3,7597.666666666667,7445.0,7406.0,7713.0
+P2,morph-robust-multi,2026,DS2,without 232,10-30 s,VEB,32,6266.8125,6278.0,5801.75,7147.75
+P2,morph-robust-multi,2026,DS2,without 232,30 s or more,all,46728,6901.3442903612395,6683.0,5056.0,7988.0
+P2,morph-robust-multi,2026,DS2,without 232,30 s or more,N,43108,6858.719240048251,6658.0,5009.0,7946.25
+P2,morph-robust-multi,2026,DS2,without 232,30 s or more,SVEB,451,6262.79379157428,5860.0,4768.5,7043.5
+P2,morph-robust-multi,2026,DS2,without 232,30 s or more,VEB,3169,7572.050173556327,7223.0,5930.0,8316.0
+P2,morph-robust-multi,2026,DS2,232,all,all,1780,4239.641573033708,4278.5,3658.75,4825.75
+P2,morph-robust-multi,2026,DS2,232,all,N,398,3365.3768844221104,3406.0,2800.75,3803.25
+P2,morph-robust-multi,2026,DS2,232,all,SVEB,1382,4491.41968162084,4515.0,4012.25,4934.0
+P2,morph-robust-multi,2026,DS2,232,first 10 s,all,8,4891.375,5112.5,4300.75,5168.25
+P2,morph-robust-multi,2026,DS2,232,first 10 s,N,3,4515.333333333333,4408.0,4193.5,4783.5
+P2,morph-robust-multi,2026,DS2,232,first 10 s,SVEB,5,5117.0,5116.0,5109.0,5196.0
+P2,morph-robust-multi,2026,DS2,232,10-30 s,all,20,4524.7,4409.5,4217.5,4989.25
+P2,morph-robust-multi,2026,DS2,232,10-30 s,N,7,3899.285714285714,4189.0,3607.0,4257.5
+P2,morph-robust-multi,2026,DS2,232,10-30 s,SVEB,13,4861.461538461538,4909.0,4459.0,5132.0
+P2,morph-robust-multi,2026,DS2,232,30 s or more,all,1752,4233.411529680366,4271.0,3655.25,4823.0
+P2,morph-robust-multi,2026,DS2,232,30 s or more,N,388,3346.853092783505,3398.0,2778.5,3785.25
+P2,morph-robust-multi,2026,DS2,232,30 s or more,SVEB,1364,4485.599706744868,4513.5,4007.0,4926.25
+P2,morph-robust-multi,2026,DS2,232,all,"SVEB, first of a run",276,4553.239130434783,4579.0,4185.25,4922.0
+P2,morph-robust-multi,2026,DS2,232,all,"SVEB, second of a run",258,4310.279069767442,4331.0,3730.5,4822.5
+P2,morph-robust-multi,2026,DS2,232,all,"SVEB, third or later",848,4526.41037735849,4529.0,4020.0,4982.25
+P2,morph-robust-multi,2026,DS2,232,all,"N, after an SVEB beat",275,3312.0145454545454,3305.0,2743.5,3710.0
+P2,morph-robust-multi,2026,DS2,232,all,"N, after a normal beat",122,3477.1147540983607,3546.5,3045.75,3900.5
+P2,morph-robust-multi,2026,DS2,232,all,"SVEB, 3rd-9th of a run",728,4506.197802197802,4532.0,4047.75,4949.25
+P2,morph-robust-multi,2026,DS2,232,all,"SVEB, 10th or later",120,4649.033333333334,4503.5,3846.75,5293.5
+P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, first of a run",268,4542.809701492537,4563.5,4185.25,4907.0
+P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, second of a run",253,4301.909090909091,4323.0,3719.0,4818.0
+P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, third or later",843,4522.540925266904,4528.0,4013.5,4980.0
+P2,morph-robust-multi,2026,DS2,232,30 s or more,"N, after an SVEB beat",268,3290.402985074627,3295.0,2730.0,3696.0
+P2,morph-robust-multi,2026,DS2,232,30 s or more,"N, after a normal beat",120,3472.925,3546.5,3026.5,3895.5
+P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, 3rd-9th of a run",723,4501.54633471646,4529.0,4043.0,4929.5
+P2,morph-robust-multi,2026,DS2,232,30 s or more,"SVEB, 10th or later",120,4649.033333333334,4503.5,3846.75,5293.5
+P2,morph-robust-multi,420,DS2,all,all,all,49272,6286.866902094496,6042.0,4389.0,7475.0
+P2,morph-robust-multi,420,DS2,all,all,N,44216,6305.930047946445,6096.0,4416.0,7479.0
+P2,morph-robust-multi,420,DS2,all,all,SVEB,1837,4390.860097985847,4110.0,3608.0,4632.0
+P2,morph-robust-multi,420,DS2,all,all,VEB,3219,7107.018639328984,6801.0,5439.5,7956.0
+P2,morph-robust-multi,420,DS2,all,first 10 s,all,251,6138.103585657371,5774.0,4457.5,7106.0
+P2,morph-robust-multi,420,DS2,all,first 10 s,N,227,6155.074889867841,5804.0,4404.5,7106.0
+P2,morph-robust-multi,420,DS2,all,first 10 s,SVEB,6,4432.333333333333,4463.0,4460.0,4502.75
+P2,morph-robust-multi,420,DS2,all,first 10 s,VEB,18,6492.666666666667,6448.0,5713.0,7611.25
+P2,morph-robust-multi,420,DS2,all,10-30 s,all,541,6117.031423290204,5854.0,4334.0,7143.0
+P2,morph-robust-multi,420,DS2,all,10-30 s,N,493,6172.657200811359,5897.0,4334.0,7163.0
+P2,morph-robust-multi,420,DS2,all,10-30 s,SVEB,16,4770.6875,4247.0,3943.0,4828.75
+P2,morph-robust-multi,420,DS2,all,10-30 s,VEB,32,5933.21875,5732.5,5420.75,6817.25
+P2,morph-robust-multi,420,DS2,all,30 s or more,all,48480,6289.532343234323,6047.0,4389.0,7480.0
+P2,morph-robust-multi,420,DS2,all,30 s or more,N,43496,6308.227906014346,6100.0,4418.0,7482.0
+P2,morph-robust-multi,420,DS2,all,30 s or more,SVEB,1815,4387.3746556473825,4109.0,3601.0,4629.5
+P2,morph-robust-multi,420,DS2,all,30 s or more,VEB,3169,7122.360997159987,6813.0,5438.0,7971.0
+P2,morph-robust-multi,420,DS2,without 232,all,all,47492,6383.395392908279,6150.0,4528.0,7553.0
+P2,morph-robust-multi,420,DS2,without 232,all,N,43818,6336.635674836825,6122.0,4459.0,7496.75
+P2,morph-robust-multi,420,DS2,without 232,all,SVEB,455,5767.074725274725,5236.0,4272.5,6526.5
+P2,morph-robust-multi,420,DS2,without 232,all,VEB,3219,7107.018639328984,6801.0,5439.5,7956.0
+P2,morph-robust-multi,420,DS2,without 232,first 10 s,all,243,6201.17695473251,5871.0,4459.5,7142.5
+P2,morph-robust-multi,420,DS2,without 232,first 10 s,N,224,6185.276785714285,5844.0,4414.5,7120.5
+P2,morph-robust-multi,420,DS2,without 232,first 10 s,SVEB,1,4516.0,4516.0,4516.0,4516.0
+P2,morph-robust-multi,420,DS2,without 232,first 10 s,VEB,18,6492.666666666667,6448.0,5713.0,7611.25
+P2,morph-robust-multi,420,DS2,without 232,10-30 s,all,521,6204.072936660269,5938.0,4412.0,7164.0
+P2,morph-robust-multi,420,DS2,without 232,10-30 s,N,486,6215.014403292181,5940.0,4370.5,7166.25
+P2,morph-robust-multi,420,DS2,without 232,10-30 s,SVEB,3,7320.666666666667,7278.0,7228.5,7391.5
+P2,morph-robust-multi,420,DS2,without 232,10-30 s,VEB,32,5933.21875,5732.5,5420.75,6817.25
+P2,morph-robust-multi,420,DS2,without 232,30 s or more,all,46728,6386.342364321178,6154.0,4531.0,7560.0
+P2,morph-robust-multi,420,DS2,without 232,30 s or more,N,43108,6338.793333024033,6126.0,4462.0,7501.0
+P2,morph-robust-multi,420,DS2,without 232,30 s or more,SVEB,451,5759.514412416852,5235.0,4267.0,6517.5
+P2,morph-robust-multi,420,DS2,without 232,30 s or more,VEB,3169,7122.360997159987,6813.0,5438.0,7971.0
+P2,morph-robust-multi,420,DS2,232,all,all,1780,3711.4,3746.0,3174.0,4248.5
+P2,morph-robust-multi,420,DS2,232,all,N,398,2925.379396984925,2957.5,2442.75,3312.0
+P2,morph-robust-multi,420,DS2,232,all,SVEB,1382,3937.76483357453,3958.5,3495.5,4362.75
+P2,morph-robust-multi,420,DS2,232,first 10 s,all,8,4222.25,4461.0,3700.5,4471.25
+P2,morph-robust-multi,420,DS2,232,first 10 s,N,3,3900.0,3799.0,3602.0,4147.5
+P2,morph-robust-multi,420,DS2,232,first 10 s,SVEB,5,4415.6,4463.0,4459.0,4463.0
+P2,morph-robust-multi,420,DS2,232,10-30 s,all,20,3849.6,3835.5,3467.0,4216.0
+P2,morph-robust-multi,420,DS2,232,10-30 s,N,7,3231.8571428571427,3458.0,2993.0,3513.0
+P2,morph-robust-multi,420,DS2,232,10-30 s,SVEB,13,4182.2307692307695,4140.0,3886.0,4430.0
+P2,morph-robust-multi,420,DS2,232,30 s or more,all,1752,3707.4897260273974,3744.0,3165.5,4246.25
+P2,morph-robust-multi,420,DS2,232,30 s or more,N,388,2912.314432989691,2947.5,2437.25,3290.25
+P2,morph-robust-multi,420,DS2,232,30 s or more,SVEB,1364,3933.683284457478,3948.0,3491.0,4357.0
+P2,morph-robust-multi,420,DS2,232,all,"SVEB, first of a run",276,3961.2065217391305,3961.5,3617.75,4311.0
+P2,morph-robust-multi,420,DS2,232,all,"SVEB, second of a run",258,3770.9651162790697,3807.5,3275.0,4240.5
+P2,morph-robust-multi,420,DS2,232,all,"SVEB, third or later",848,3980.8832547169814,3996.0,3527.0,4400.5
+P2,morph-robust-multi,420,DS2,232,all,"N, after an SVEB beat",275,2883.5345454545454,2860.0,2380.5,3263.0
+P2,morph-robust-multi,420,DS2,232,all,"N, after a normal beat",122,3012.5409836065573,3082.0,2606.75,3405.25
+P2,morph-robust-multi,420,DS2,232,all,"SVEB, 3rd-9th of a run",728,3962.78021978022,4001.5,3553.0,4376.5
+P2,morph-robust-multi,420,DS2,232,all,"SVEB, 10th or later",120,4090.7083333333335,3933.5,3364.5,4673.5
+P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, first of a run",268,3956.070895522388,3954.5,3617.75,4311.0
+P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, second of a run",253,3763.8577075098815,3800.0,3270.0,4239.0
+P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, third or later",843,3977.5338078291816,3996.0,3525.0,4391.5
+P2,morph-robust-multi,420,DS2,232,30 s or more,"N, after an SVEB beat",268,2867.694029850746,2842.5,2362.75,3249.75
+P2,morph-robust-multi,420,DS2,232,30 s or more,"N, after a normal beat",120,3011.9666666666667,3082.0,2616.25,3403.75
+P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, 3rd-9th of a run",723,3958.749654218534,3999.0,3549.5,4373.0
+P2,morph-robust-multi,420,DS2,232,30 s or more,"SVEB, 10th or later",120,4090.7083333333335,3933.5,3364.5,4673.5
+P2,morph-robust-multi,69,DS2,all,all,all,49272,7002.352999675272,6693.0,5348.0,7926.0
+P2,morph-robust-multi,69,DS2,all,all,N,44216,7013.279378505518,6718.0,5366.0,7931.0
+P2,morph-robust-multi,69,DS2,all,all,SVEB,1837,5398.050081654872,5132.0,4642.0,5677.0
+P2,morph-robust-multi,69,DS2,all,all,VEB,3219,7767.803044423734,7440.0,6255.5,8364.0
+P2,morph-robust-multi,69,DS2,all,first 10 s,all,251,6854.310756972111,6516.0,5341.0,7532.5
+P2,morph-robust-multi,69,DS2,all,first 10 s,N,227,6862.061674008811,6504.0,5258.5,7485.0
+P2,morph-robust-multi,69,DS2,all,first 10 s,SVEB,6,5780.166666666667,5827.0,5472.25,5944.0
+P2,morph-robust-multi,69,DS2,all,first 10 s,VEB,18,7114.611111111111,7194.5,6493.25,7789.0
+P2,morph-robust-multi,69,DS2,all,10-30 s,all,541,6853.096118299445,6566.0,5266.0,7573.0
+P2,morph-robust-multi,69,DS2,all,10-30 s,N,493,6901.070993914807,6607.0,5213.0,7611.0
+P2,morph-robust-multi,69,DS2,all,10-30 s,SVEB,16,5958.125,5584.5,5344.75,6072.0
+P2,morph-robust-multi,69,DS2,all,10-30 s,VEB,32,6561.46875,6525.5,6067.25,7372.75
+P2,morph-robust-multi,69,DS2,all,30 s or more,all,48480,7004.785066006601,6695.0,5349.0,7931.0
+P2,morph-robust-multi,69,DS2,all,30 s or more,N,43496,7015.34037612654,6720.0,5369.0,7935.0
+P2,morph-robust-multi,69,DS2,all,30 s or more,SVEB,1815,5391.84958677686,5124.0,4635.5,5670.5
+P2,morph-robust-multi,69,DS2,all,30 s or more,VEB,3169,7783.694540864626,7452.0,6257.0,8378.0
+P2,morph-robust-multi,69,DS2,without 232,all,all,47492,7085.733260338583,6775.0,5442.0,7991.25
+P2,morph-robust-multi,69,DS2,without 232,all,N,43818,7039.711351499383,6738.0,5395.0,7945.0
+P2,morph-robust-multi,69,DS2,without 232,all,SVEB,455,6692.338461538461,6298.0,5464.0,7196.0
+P2,morph-robust-multi,69,DS2,without 232,all,VEB,3219,7767.803044423734,7440.0,6255.5,8364.0
+P2,morph-robust-multi,69,DS2,without 232,first 10 s,all,243,6892.465020576132,6545.0,5357.5,7540.0
+P2,morph-robust-multi,69,DS2,without 232,first 10 s,N,224,6881.419642857143,6510.5,5295.75,7500.25
+P2,morph-robust-multi,69,DS2,without 232,first 10 s,SVEB,1,5368.0,5368.0,5368.0,5368.0
+P2,morph-robust-multi,69,DS2,without 232,first 10 s,VEB,18,7114.611111111111,7194.5,6493.25,7789.0
+P2,morph-robust-multi,69,DS2,without 232,10-30 s,all,521,6914.493282149712,6652.0,5300.0,7611.0
+P2,morph-robust-multi,69,DS2,without 232,10-30 s,N,486,6932.20987654321,6660.5,5263.75,7647.25
+P2,morph-robust-multi,69,DS2,without 232,10-30 s,SVEB,3,7810.0,7697.0,7474.5,8089.0
+P2,morph-robust-multi,69,DS2,without 232,10-30 s,VEB,32,6561.46875,6525.5,6067.25,7372.75
+P2,morph-robust-multi,69,DS2,without 232,30 s or more,all,46728,7088.647577469611,6776.5,5445.0,7999.0
+P2,morph-robust-multi,69,DS2,without 232,30 s or more,N,43108,7041.745847638489,6739.0,5397.75,7949.0
+P2,morph-robust-multi,69,DS2,without 232,30 s or more,SVEB,451,6687.840354767184,6295.0,5464.0,7187.0
+P2,morph-robust-multi,69,DS2,without 232,30 s or more,VEB,3169,7783.694540864626,7452.0,6257.0,8378.0
+P2,morph-robust-multi,69,DS2,232,all,all,1780,4777.692696629213,4788.5,4275.5,5247.75
+P2,morph-robust-multi,69,DS2,232,all,N,398,4103.238693467337,4100.0,3667.25,4449.75
+P2,morph-robust-multi,69,DS2,232,all,SVEB,1382,4971.9276410998555,4980.5,4520.25,5356.75
+P2,morph-robust-multi,69,DS2,232,first 10 s,all,8,5695.375,5827.0,5154.25,5999.5
+P2,morph-robust-multi,69,DS2,232,first 10 s,N,3,5416.666666666667,5229.0,5079.5,5660.0
+P2,morph-robust-multi,69,DS2,232,first 10 s,SVEB,5,5862.6,5869.0,5785.0,5969.0
+P2,morph-robust-multi,69,DS2,232,10-30 s,all,20,5253.7,5270.0,5005.75,5571.25
+P2,morph-robust-multi,69,DS2,232,10-30 s,N,7,4739.142857142857,4906.0,4469.0,5042.0
+P2,morph-robust-multi,69,DS2,232,10-30 s,SVEB,13,5530.7692307692305,5519.0,5305.0,5771.0
+P2,morph-robust-multi,69,DS2,232,30 s or more,all,1752,4768.068493150685,4768.0,4270.0,5237.5
+P2,morph-robust-multi,69,DS2,232,30 s or more,N,388,4081.610824742268,4069.5,3658.75,4435.0
+P2,morph-robust-multi,69,DS2,232,30 s or more,SVEB,1364,4963.33651026393,4971.0,4513.0,5344.25
+P2,morph-robust-multi,69,DS2,232,all,"SVEB, first of a run",276,4996.471014492754,5001.0,4642.0,5315.5
+P2,morph-robust-multi,69,DS2,232,all,"SVEB, second of a run",258,4837.131782945737,4824.5,4340.75,5308.75
+P2,morph-robust-multi,69,DS2,232,all,"SVEB, third or later",848,5004.950471698113,4996.5,4546.0,5384.0
+P2,morph-robust-multi,69,DS2,232,all,"N, after an SVEB beat",275,4077.9054545454546,4005.0,3619.0,4430.0
+P2,morph-robust-multi,69,DS2,232,all,"N, after a normal beat",122,4151.11475409836,4188.0,3799.25,4504.0
+P2,morph-robust-multi,69,DS2,232,all,"SVEB, 3rd-9th of a run",728,4977.824175824176,4998.0,4573.5,5342.75
+P2,morph-robust-multi,69,DS2,232,all,"SVEB, 10th or later",120,5169.516666666666,4967.5,4409.75,5656.75
+P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, first of a run",268,4978.869402985075,4995.5,4623.5,5299.25
+P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, second of a run",253,4823.166007905138,4812.0,4339.0,5298.0
+P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, third or later",843,5000.466192170818,4994.0,4543.0,5375.5
+P2,morph-robust-multi,69,DS2,232,30 s or more,"N, after an SVEB beat",268,4053.216417910448,3993.0,3593.5,4394.25
+P2,morph-robust-multi,69,DS2,232,30 s or more,"N, after a normal beat",120,4145.025,4188.0,3794.5,4504.0
+P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, 3rd-9th of a run",723,4972.408022130014,4996.0,4571.0,5335.5
+P2,morph-robust-multi,69,DS2,232,30 s or more,"SVEB, 10th or later",120,5169.516666666666,4967.5,4409.75,5656.75

@@ -1,9 +1,0 @@
-{
- "job": "refit/Q2/morph-standard-multi/no201",
- "results_version": "rebuild-v1",
- "session": "20261205_182755",
- "share": "3/3",
- "machine": "aidev",
- "gpu": "NVIDIA GeForce RTX 3090",
- "utc": "2026-12-05T19:32:16+00:00"
-}

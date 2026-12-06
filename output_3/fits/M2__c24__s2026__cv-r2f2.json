@@ -48,9 +48,9 @@
   "specificity_VEB": 0.9987580211136411,
   "support_VEB": 1582
  },
- "fit_seconds": 28.77057433128357,
+ "fit_seconds": 28.399977922439575,
  "results_version": "rebuild-v1",
- "session": "20261205_182755",
+ "session": "20261206_012325",
  "share": "3/3",
  "machine": "aidev",
  "gpu": "NVIDIA GeForce RTX 3090"

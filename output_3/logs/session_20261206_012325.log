@@ -1,0 +1,110 @@
+[01:25:00] MODE FULL, SHARE 3/3, seeds [2026, 69, 420], 24 per-beat configurations, 12 CV runs, cuda (NVIDIA GeForce RTX 3090), work dir /root/lsm_ecg/output_3
+[01:25:00] == self-test
+[01:25:04]   check frontends_vs_authors: PASS, beats 16, morph-standard-latency/final same, morph-standard-latency/cv-r1f1 same, morph-standard-multi/final same, morph-standard-multi/cv-r1f1 same, morph-robust-latency/final same, morph-robust-latency/cv-r1f1 same, morph-robust-multi/final same, morph-robust-multi/cv-r1f1 same, median-standard-latency/final same, median-standard-latency/cv-r1f1 same, median-standard-multi/final same, median-standard-multi/cv-r1f1 same, median-robust-latency/final same, median-robust-latency/cv-r1f1 same, median-robust-multi/final same, median-robust-multi/cv-r1f1 same
+[01:25:06]   check encoding_alignment_morph: PASS, final/DS1 0 of 200 beats differ, final/DS2 0 of 200 beats differ, cv-r1f1/DS1 0 of 200 beats differ
+[01:25:08]   check controls_without_connections: PASS, paper parent 157 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True, maass parent 620 synapses, control 0; neurons and input identical: True; runs as parent without recurrence: True
+[01:25:08]   check picks_hand_example: PASS, pick_a 11, pick_b 3
+[01:25:12]   check brian2_paper_liquid: PASS, beats 3, spikes 18622, worst_open_loop_diff 8.881784197001252e-16, closed_loop_identical True
+[01:25:23]   check fast_path: PASS, paper True, maass True
+[01:25:23] == checks
+[01:25:23]   check folds_and_order_match_authors: PASS
+[01:25:23]   check class_counts_table_3_2: PASS
+[01:25:23] == the jobs
+[01:25:23] == job B2/median-robust-multi/cv-r1f3
+[01:25:32]     B2 median-robust-multi cv-r1f3 seed 2026: 11.12 Hz, {'A_in': 1.3206233766284787, 'mu_in': 0.34074817087430337}, 8 s
+[01:25:32]     B2 median-robust-multi cv-r1f3 seed 69: 11.24 Hz, {'A_in': 1.3206233766284787, 'mu_in': 0.34074817087430337}, 8 s
+[01:25:32]     B2 median-robust-multi cv-r1f3 seed 420: 10.66 Hz, {'A_in': 1.3206233766284787, 'mu_in': 0.34074817087430337}, 8 s
+[01:25:33] == job B2/median-robust-multi/cv-r2f2
+[01:25:42]     B2 median-robust-multi cv-r2f2 seed 2026: 10.87 Hz, {'A_in': 1.2529549871733328, 'mu_in': 0.35915097079041974}, 9 s
+[01:25:43]     B2 median-robust-multi cv-r2f2 seed 69: 10.26 Hz, {'A_in': 1.2529549871733328, 'mu_in': 0.35915097079041974}, 9 s
+[01:25:43]     B2 median-robust-multi cv-r2f2 seed 420: 9.63 Hz, {'A_in': 1.2529549871733328, 'mu_in': 0.35915097079041974}, 9 s
+[01:25:44] == job B2/median-robust-multi/cv-r3f1
+[01:25:54]     B2 median-robust-multi cv-r3f1 seed 2026: 10.58 Hz, {'A_in': 1.4168946847401243, 'mu_in': 0.31759594050741735}, 10 s
+[01:25:55]     B2 median-robust-multi cv-r3f1 seed 69: 10.41 Hz, {'A_in': 1.4168946847401243, 'mu_in': 0.31759594050741735}, 10 s
+[01:25:55]     B2 median-robust-multi cv-r3f1 seed 420: 10.30 Hz, {'A_in': 1.4168946847401243, 'mu_in': 0.31759594050741735}, 10 s
+[01:25:56] == job B2/median-robust-multi/cv-r3f4
+[01:26:07]     B2 median-robust-multi cv-r3f4 seed 2026: 11.44 Hz, {'A_in': 1.177294025866892, 'mu_in': 0.38223246709219144}, 11 s
+[01:26:08]     B2 median-robust-multi cv-r3f4 seed 69: 11.07 Hz, {'A_in': 1.177294025866892, 'mu_in': 0.38223246709219144}, 11 s
+[01:26:08]     B2 median-robust-multi cv-r3f4 seed 420: 10.24 Hz, {'A_in': 1.177294025866892, 'mu_in': 0.38223246709219144}, 11 s
+[01:26:10] == job B2/morph-robust-multi/cv-r1f3
+[01:26:21]     B2 morph-robust-multi cv-r1f3 seed 2026: 11.15 Hz, {'A_in': 1.3011647221074742, 'mu_in': 0.3458439906602625}, 11 s
+[01:26:22]     B2 morph-robust-multi cv-r1f3 seed 69: 11.07 Hz, {'A_in': 1.3011647221074742, 'mu_in': 0.3458439906602625}, 11 s
+[01:26:22]     B2 morph-robust-multi cv-r1f3 seed 420: 10.64 Hz, {'A_in': 1.3011647221074742, 'mu_in': 0.3458439906602625}, 11 s
+[01:26:24] == job B2/morph-robust-multi/cv-r2f2
+[01:26:35]     B2 morph-robust-multi cv-r2f2 seed 2026: 10.59 Hz, {'A_in': 1.2404139889429373, 'mu_in': 0.3627821066283554}, 10 s
+[01:26:35]     B2 morph-robust-multi cv-r2f2 seed 69: 10.62 Hz, {'A_in': 1.2404139889429373, 'mu_in': 0.3627821066283554}, 10 s
+[01:26:36]     B2 morph-robust-multi cv-r2f2 seed 420: 9.64 Hz, {'A_in': 1.2404139889429373, 'mu_in': 0.3627821066283554}, 10 s
+[01:26:37] == job B2/morph-robust-multi/cv-r3f1
+[01:26:49]     B2 morph-robust-multi cv-r3f1 seed 2026: 10.58 Hz, {'A_in': 1.3955603531660428, 'mu_in': 0.32245112078392474}, 11 s
+[01:26:49]     B2 morph-robust-multi cv-r3f1 seed 69: 10.49 Hz, {'A_in': 1.3955603531660428, 'mu_in': 0.32245112078392474}, 11 s
+[01:26:50]     B2 morph-robust-multi cv-r3f1 seed 420: 10.51 Hz, {'A_in': 1.3955603531660428, 'mu_in': 0.32245112078392474}, 11 s
+[01:26:51] == job B2/morph-robust-multi/cv-r3f4
+[01:27:03]     B2 morph-robust-multi cv-r3f4 seed 2026: 11.25 Hz, {'A_in': 1.1648691965743334, 'mu_in': 0.3863094683277468}, 11 s
+[01:27:03]     B2 morph-robust-multi cv-r3f4 seed 69: 11.39 Hz, {'A_in': 1.1648691965743334, 'mu_in': 0.3863094683277468}, 11 s
+[01:27:04]     B2 morph-robust-multi cv-r3f4 seed 420: 10.35 Hz, {'A_in': 1.1648691965743334, 'mu_in': 0.3863094683277468}, 11 s
+[01:27:05] == job M2/median-robust-multi/cv-r1f3
+[01:27:05]     M2 median-robust-multi cv-r1f3: seeds [2026, 69, 420], stacked True, pieces 5
+[01:27:58]     fit B2__c24__s420__cv-r1f3: macro F1 0.5908, SVEB F1 0.041, VEB F1 0.788
+[01:27:58]     fit B2__c24__s2026__cv-r1f3: macro F1 0.5698, SVEB F1 0.037, VEB F1 0.730
+[01:28:00]     fit B2__c24__s69__cv-r1f3: macro F1 0.5732, SVEB F1 0.029, VEB F1 0.751
+[01:28:29]     fit B2__c24__s2026__cv-r2f2: macro F1 0.8300, SVEB F1 0.531, VEB F1 0.967
+[01:28:36]     fit B2__c24__s420__cv-r2f2: macro F1 0.8413, SVEB F1 0.565, VEB F1 0.967
+[01:28:40]     fit B2__c24__s2026__cv-r3f4: macro F1 0.5898, SVEB F1 0.037, VEB F1 0.770
+[01:28:42]     fit B2__c24__s69__cv-r2f2: macro F1 0.8370, SVEB F1 0.552, VEB F1 0.967
+[01:28:50]     fit B2__c24__s2026__cv-r3f1: macro F1 0.5858, SVEB F1 0.142, VEB F1 0.655
+[01:28:53]     fit B2__c24__s420__cv-r3f1: macro F1 0.6278, SVEB F1 0.214, VEB F1 0.702
+[01:28:59]     fit B2__c24__s69__cv-r3f1: macro F1 0.6096, SVEB F1 0.150, VEB F1 0.714
+[01:30:41]     fit B2__c12__s2026__cv-r1f3: macro F1 0.5826, SVEB F1 0.057, VEB F1 0.741
+[01:30:42]     fit B2__c24__s420__cv-r3f4: macro F1 0.5887, SVEB F1 0.032, VEB F1 0.776
+[01:30:44]     fit B2__c24__s69__cv-r3f4: macro F1 0.5845, SVEB F1 0.022, VEB F1 0.771
+[01:31:01]     M2 median-robust-multi cv-r1f3 seed 2026: 2.63 Hz on DS1, silent 0.70, 235 s
+[01:31:01]     M2 median-robust-multi cv-r1f3 seed 69: 2.46 Hz on DS1, silent 0.70, 235 s
+[01:31:01]     M2 median-robust-multi cv-r1f3 seed 420: 2.53 Hz on DS1, silent 0.70, 235 s
+[01:31:02] == job M2/median-robust-multi/cv-r2f2
+[01:31:02]     M2 median-robust-multi cv-r2f2: seeds [2026, 69, 420], stacked True, pieces 5
+[01:31:08]     fit B2__c12__s69__cv-r1f3: macro F1 0.5794, SVEB F1 0.054, VEB F1 0.734
+[01:31:18]     fit B2__c12__s420__cv-r1f3: macro F1 0.5930, SVEB F1 0.056, VEB F1 0.770
+[01:31:41]     fit B2__c12__s69__cv-r2f2: macro F1 0.8155, SVEB F1 0.500, VEB F1 0.958
+[01:31:41]     fit B2__c12__s2026__cv-r2f2: macro F1 0.8072, SVEB F1 0.476, VEB F1 0.958
+[01:31:46]     fit B2__c12__s2026__cv-r3f1: macro F1 0.6055, SVEB F1 0.211, VEB F1 0.645
+[01:31:50]     fit B2__c12__s420__cv-r2f2: macro F1 0.8129, SVEB F1 0.490, VEB F1 0.959
+[01:31:55]     fit B2__c12__s69__cv-r3f1: macro F1 0.6283, SVEB F1 0.291, VEB F1 0.635
+[01:32:22]     fit M2__c24__s2026__cv-r1f3: macro F1 0.5210, SVEB F1 0.027, VEB F1 0.605
+[01:32:39]     fit M2__c24__s420__cv-r1f3: macro F1 0.5098, SVEB F1 0.033, VEB F1 0.563
+[01:32:39]     fit M2__c24__s69__cv-r1f3: macro F1 0.5142, SVEB F1 0.040, VEB F1 0.571
+[01:32:59]     fit B2__c12__s69__cv-r3f4: macro F1 0.5844, SVEB F1 0.050, VEB F1 0.745
+[01:33:02]     fit B2__c12__s2026__cv-r3f4: macro F1 0.5671, SVEB F1 0.040, VEB F1 0.711
+[01:33:08]     fit B2__c12__s420__cv-r3f1: macro F1 0.6196, SVEB F1 0.264, VEB F1 0.636
+[01:33:14]     fit B2__c12__s420__cv-r3f4: macro F1 0.5950, SVEB F1 0.050, VEB F1 0.771
+[01:34:35]     M2 median-robust-multi cv-r2f2 seed 2026: 2.32 Hz on DS1, silent 0.70, 212 s
+[01:34:35]     M2 median-robust-multi cv-r2f2 seed 69: 2.18 Hz on DS1, silent 0.70, 212 s
+[01:34:35]     M2 median-robust-multi cv-r2f2 seed 420: 2.20 Hz on DS1, silent 0.70, 212 s
+[01:34:36] == job M2/median-robust-multi/cv-r3f1
+[01:34:36]     M2 median-robust-multi cv-r3f1: seeds [2026, 69, 420], stacked True, pieces 5
+[01:35:10]     fit M2__c24__s2026__cv-r2f2: macro F1 0.8170, SVEB F1 0.519, VEB F1 0.941
+[01:35:10]     fit M2__c24__s69__cv-r2f2: macro F1 0.7865, SVEB F1 0.449, VEB F1 0.921
+[01:35:10]     fit M2__c24__s420__cv-r2f2: macro F1 0.8239, SVEB F1 0.536, VEB F1 0.944
+[01:37:54]     M2 median-robust-multi cv-r3f1 seed 2026: 2.76 Hz on DS1, silent 0.70, 197 s
+[01:37:54]     M2 median-robust-multi cv-r3f1 seed 69: 2.67 Hz on DS1, silent 0.70, 197 s
+[01:37:54]     M2 median-robust-multi cv-r3f1 seed 420: 2.66 Hz on DS1, silent 0.70, 197 s
+[01:37:55] == job M2/median-robust-multi/cv-r3f4
+[01:37:55]     M2 median-robust-multi cv-r3f4: seeds [2026, 69, 420], stacked True, pieces 5
+[01:38:28]     fit M2__c24__s420__cv-r3f1: macro F1 0.5967, SVEB F1 0.018, VEB F1 0.790
+[01:38:29]     fit M2__c24__s2026__cv-r3f1: macro F1 0.6362, SVEB F1 0.037, VEB F1 0.883
+[01:38:29]     fit M2__c24__s69__cv-r3f1: macro F1 0.5747, SVEB F1 0.053, VEB F1 0.699
+[01:41:12]     M2 median-robust-multi cv-r3f4 seed 2026: 2.29 Hz on DS1, silent 0.70, 197 s
+[01:41:12]     M2 median-robust-multi cv-r3f4 seed 69: 2.14 Hz on DS1, silent 0.70, 197 s
+[01:41:12]     M2 median-robust-multi cv-r3f4 seed 420: 2.17 Hz on DS1, silent 0.70, 197 s
+[01:41:13] == job M2/morph-robust-multi/cv-r1f3
+[01:41:13]     M2 morph-robust-multi cv-r1f3: seeds [2026, 69, 420], stacked True, pieces 5
+[01:41:44]     fit M2__c24__s420__cv-r3f4: macro F1 0.5644, SVEB F1 0.027, VEB F1 0.709
+[01:41:44]     fit M2__c24__s2026__cv-r3f4: macro F1 0.5712, SVEB F1 0.012, VEB F1 0.752
+[01:41:44]     fit M2__c24__s69__cv-r3f4: macro F1 0.5597, SVEB F1 0.022, VEB F1 0.704
+[01:44:31]     M2 morph-robust-multi cv-r1f3 seed 2026: 2.61 Hz on DS1, silent 0.70, 197 s
+[01:44:31]     M2 morph-robust-multi cv-r1f3 seed 69: 2.45 Hz on DS1, silent 0.70, 197 s
+[01:44:31]     M2 morph-robust-multi cv-r1f3 seed 420: 2.52 Hz on DS1, silent 0.70, 197 s
+[01:44:31] == job M2/morph-robust-multi/cv-r2f2
+[01:44:31]     M2 morph-robust-multi cv-r2f2: seeds [2026, 69, 420], stacked True, pieces 5
+[01:45:00]     fit M2__c11__s420__cv-r1f3: macro F1 0.5099, SVEB F1 0.035, VEB F1 0.553
+[01:45:00]     fit M2__c11__s2026__cv-r1f3: macro F1 0.5259, SVEB F1 0.039, VEB F1 0.598
+[01:45:00]     fit M2__c11__s69__cv-r1f3: macro F1 0.5044, SVEB F1 0.037, VEB F1 0.545

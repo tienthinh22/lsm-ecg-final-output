@@ -1,9 +1,0 @@
-{
- "job": "M2/median-robust-multi/cv-r3f3",
- "results_version": "rebuild-v1",
- "session": "20261205_162142",
- "share": "2/3",
- "machine": "aidev",
- "gpu": "NVIDIA GeForce RTX 3090",
- "utc": "2026-12-05T17:14:26+00:00"
-}

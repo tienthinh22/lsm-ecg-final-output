@@ -1,9 +1,0 @@
-{
- "job": "B2/morph-robust-multi/cv-r3f4",
- "results_version": "rebuild-v1",
- "session": "20261205_162225",
- "share": "3/3",
- "machine": "aidev",
- "gpu": "NVIDIA GeForce RTX 3090",
- "utc": "2026-12-05T16:32:49+00:00"
-}

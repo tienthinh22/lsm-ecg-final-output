@@ -66,36 +66,36 @@ Choosing and ranking configurations · 4.2,III-0065,selection.common,11,none,non
 Choosing and ranking configurations · 4.2,III-0066,selection.A1.top1,11,6,6,changed,
 Choosing and ranking configurations · 4.2,III-0067,selection.B1.top1,11,24,24,changed,
 Choosing and ranking configurations · 4.2,III-0068,selection.Q1.top1,11,6,6,changed,
-Choosing and ranking configurations · 4.2,III-0069,cv.A1.6.meanrank,"3,25","3,42",3.4166666666666665,changed,"rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.meanrank)"
-Choosing and ranking configurations · 4.2,III-0070,cv.A1.6.macro,"0,564","0,577",0.5765053696871297,changed,"rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.macro)"
-Choosing and ranking configurations · 4.2,III-0071,cv.A1.6.sveb,"0,184","0,174",0.17358635711453818,changed,"rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.sveb)"
+Choosing and ranking configurations · 4.2,III-0069,cv.A1.6.meanrank,"3,25","3,42",3.4166666666666665,changed,rank 1: configuration 6; the thesis has configuration 11 here
+Choosing and ranking configurations · 4.2,III-0070,cv.A1.6.macro,"0,564","0,577",0.5765053696871297,changed,rank 1: configuration 6; the thesis has configuration 11 here
+Choosing and ranking configurations · 4.2,III-0071,cv.A1.6.sveb,"0,184","0,174",0.17358635711453818,changed,rank 1: configuration 6; the thesis has configuration 11 here
 Choosing and ranking configurations · 4.2,III-0072,selection.A1.top2,12,5,5,changed,
-Choosing and ranking configurations · 4.2,III-0073,cv.A1.5.meanrank,"4,08","3,58",3.5833333333333335,changed,"rank 2: configuration 5 (the thesis has configuration 12 at this rank, key cv.A1.12.meanrank)"
-Choosing and ranking configurations · 4.2,III-0074,cv.A1.5.macro,"0,561","0,579",0.5793946366558321,changed,"rank 2: configuration 5 (the thesis has configuration 12 at this rank, key cv.A1.12.macro)"
-Choosing and ranking configurations · 4.2,III-0075,cv.A1.5.sveb,"0,180","0,184",0.1842367150206523,changed,"rank 2: configuration 5 (the thesis has configuration 12 at this rank, key cv.A1.12.sveb)"
-Choosing and ranking configurations · 4.2,III-0076,cv.B1.24.meanrank,"3,67","4,00",4.0,changed,"rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.meanrank)"
-Choosing and ranking configurations · 4.2,III-0077,cv.B1.24.macro,"0,6192","0,6384",0.6383953512194399,changed,"rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.macro)"
-Choosing and ranking configurations · 4.2,III-0078,cv.B1.24.sveb,"0,227","0,245",0.2446539673690794,changed,"rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.sveb)"
+Choosing and ranking configurations · 4.2,III-0073,cv.A1.5.meanrank,"4,08","3,58",3.5833333333333335,changed,rank 2: configuration 5; the thesis has configuration 12 here
+Choosing and ranking configurations · 4.2,III-0074,cv.A1.5.macro,"0,561","0,579",0.5793946366558321,changed,rank 2: configuration 5; the thesis has configuration 12 here
+Choosing and ranking configurations · 4.2,III-0075,cv.A1.5.sveb,"0,180","0,184",0.1842367150206523,changed,rank 2: configuration 5; the thesis has configuration 12 here
+Choosing and ranking configurations · 4.2,III-0076,cv.B1.24.meanrank,"3,67","4,00",4.0,changed,rank 1: configuration 24; the thesis has configuration 11 here
+Choosing and ranking configurations · 4.2,III-0077,cv.B1.24.macro,"0,6192","0,6384",0.6383953512194399,changed,rank 1: configuration 24; the thesis has configuration 11 here
+Choosing and ranking configurations · 4.2,III-0078,cv.B1.24.sveb,"0,227","0,245",0.2446539673690794,changed,rank 1: configuration 24; the thesis has configuration 11 here
 Choosing and ranking configurations · 4.2,III-0079,selection.B1.top2,23,23,23,,
 Choosing and ranking configurations · 4.2,III-0080,cv.B1.23.meanrank,"3,83","4,42",4.416666666666667,changed,rank 2: configuration 23
 Choosing and ranking configurations · 4.2,III-0081,cv.B1.23.macro,"0,6165","0,6380",0.6380140740077235,changed,rank 2: configuration 23
 Choosing and ranking configurations · 4.2,III-0082,cv.B1.23.sveb,"0,208","0,244",0.24388143094476467,changed,rank 2: configuration 23
 Choosing and ranking configurations · 4.2,III-0083,selection.B1.top3,24,12,12,changed,
-Choosing and ranking configurations · 4.2,III-0084,cv.B1.12.meanrank,"4,08","4,58",4.583333333333333,changed,"rank 3: configuration 12 (the thesis has configuration 24 at this rank, key cv.B1.24.meanrank)"
-Choosing and ranking configurations · 4.2,III-0085,cv.B1.12.macro,"0,6156","0,6393",0.6392910468147998,changed,"rank 3: configuration 12 (the thesis has configuration 24 at this rank, key cv.B1.24.macro)"
-Choosing and ranking configurations · 4.2,III-0086,cv.B1.12.sveb,"0,206","0,259",0.2593677169133763,changed,"rank 3: configuration 12 (the thesis has configuration 24 at this rank, key cv.B1.24.sveb)"
+Choosing and ranking configurations · 4.2,III-0084,cv.B1.12.meanrank,"4,08","4,58",4.583333333333333,changed,"rank 3=: configuration 12, tied on mean rank with 11, 6 (order 3 by the run's rule); the thesis has configuration 24 here"
+Choosing and ranking configurations · 4.2,III-0085,cv.B1.12.macro,"0,6156","0,6393",0.6392910468147998,changed,"rank 3=: configuration 12, tied on mean rank with 11, 6 (order 3 by the run's rule); the thesis has configuration 24 here"
+Choosing and ranking configurations · 4.2,III-0086,cv.B1.12.sveb,"0,206","0,259",0.2593677169133763,changed,"rank 3=: configuration 12, tied on mean rank with 11, 6 (order 3 by the run's rule); the thesis has configuration 24 here"
 Choosing and ranking configurations · 4.2,III-0087,selection.B1.top4,12,11,11,changed,
-Choosing and ranking configurations · 4.2,III-0088,cv.B1.11.meanrank,"4,17","4,58",4.583333333333333,changed,"rank 4: configuration 11 (the thesis has configuration 12 at this rank, key cv.B1.12.meanrank)"
-Choosing and ranking configurations · 4.2,III-0089,cv.B1.11.macro,"0,6179","0,6388",0.6387796300675174,changed,"rank 4: configuration 11 (the thesis has configuration 12 at this rank, key cv.B1.12.macro)"
-Choosing and ranking configurations · 4.2,III-0090,cv.B1.11.sveb,"0,224","0,257",0.2571910976343938,changed,"rank 4: configuration 11 (the thesis has configuration 12 at this rank, key cv.B1.12.sveb)"
+Choosing and ranking configurations · 4.2,III-0088,cv.B1.11.meanrank,"4,17","4,58",4.583333333333333,changed,"rank 3=: configuration 11, tied on mean rank with 12, 6 (order 4 by the run's rule); the thesis has configuration 12 here"
+Choosing and ranking configurations · 4.2,III-0089,cv.B1.11.macro,"0,6179","0,6388",0.6387796300675174,changed,"rank 3=: configuration 11, tied on mean rank with 12, 6 (order 4 by the run's rule); the thesis has configuration 12 here"
+Choosing and ranking configurations · 4.2,III-0090,cv.B1.11.sveb,"0,224","0,257",0.2571910976343938,changed,"rank 3=: configuration 11, tied on mean rank with 12, 6 (order 4 by the run's rule); the thesis has configuration 12 here"
 Choosing and ranking configurations · 4.2,III-0091,selection.B1.top5,5,6,6,changed,
-Choosing and ranking configurations · 4.2,III-0092,cv.B1.6.meanrank,"4,75","4,58",4.583333333333333,changed,"rank 5: configuration 6 (the thesis has configuration 5 at this rank, key cv.B1.5.meanrank)"
-Choosing and ranking configurations · 4.2,III-0093,cv.B1.6.macro,"0,5985","0,6167",0.6166770379861266,changed,"rank 5: configuration 6 (the thesis has configuration 5 at this rank, key cv.B1.5.macro)"
-Choosing and ranking configurations · 4.2,III-0094,cv.B1.6.sveb,"0,204","0,228",0.22793245414257424,changed,"rank 5: configuration 6 (the thesis has configuration 5 at this rank, key cv.B1.5.sveb)"
+Choosing and ranking configurations · 4.2,III-0092,cv.B1.6.meanrank,"4,75","4,58",4.583333333333333,changed,"rank 3=: configuration 6, tied on mean rank with 12, 11 (order 5 by the run's rule); the thesis has configuration 5 here"
+Choosing and ranking configurations · 4.2,III-0093,cv.B1.6.macro,"0,5985","0,6167",0.6166770379861266,changed,"rank 3=: configuration 6, tied on mean rank with 12, 11 (order 5 by the run's rule); the thesis has configuration 5 here"
+Choosing and ranking configurations · 4.2,III-0094,cv.B1.6.sveb,"0,204","0,228",0.22793245414257424,changed,"rank 3=: configuration 6, tied on mean rank with 12, 11 (order 5 by the run's rule); the thesis has configuration 5 here"
 Choosing and ranking configurations · 4.2,III-0095,selection.B1.top6,6,5,5,changed,
-Choosing and ranking configurations · 4.2,III-0096,cv.B1.5.meanrank,"5,42","5,50",5.5,changed,"rank 6: configuration 5 (the thesis has configuration 6 at this rank, key cv.B1.6.meanrank)"
-Choosing and ranking configurations · 4.2,III-0097,cv.B1.5.macro,"0,5994","0,6148",0.6148072672631099,changed,"rank 6: configuration 5 (the thesis has configuration 6 at this rank, key cv.B1.6.macro)"
-Choosing and ranking configurations · 4.2,III-0098,cv.B1.5.sveb,"0,204","0,223",0.2234497722088987,changed,"rank 6: configuration 5 (the thesis has configuration 6 at this rank, key cv.B1.6.sveb)"
+Choosing and ranking configurations · 4.2,III-0096,cv.B1.5.meanrank,"5,42","5,50",5.5,changed,rank 6: configuration 5; the thesis has configuration 6 here
+Choosing and ranking configurations · 4.2,III-0097,cv.B1.5.macro,"0,5994","0,6148",0.6148072672631099,changed,rank 6: configuration 5; the thesis has configuration 6 here
+Choosing and ranking configurations · 4.2,III-0098,cv.B1.5.sveb,"0,204","0,223",0.2234497722088987,changed,rank 6: configuration 5; the thesis has configuration 6 here
 Choosing and ranking configurations · 4.2,III-0099,selection.B1.top7,18,18,18,,
 Choosing and ranking configurations · 4.2,III-0100,cv.B1.18.meanrank,"7,75","7,67",7.666666666666667,changed,rank 7: configuration 18
 Choosing and ranking configurations · 4.2,III-0101,cv.B1.18.macro,"0,5839","0,5970",0.5970042707447433,changed,rank 7: configuration 18
@@ -104,17 +104,17 @@ Choosing and ranking configurations · 4.2,III-0103,selection.B1.top8,17,17,17,,
 Choosing and ranking configurations · 4.2,III-0104,cv.B1.17.meanrank,"7,75","8,50",8.5,changed,rank 8: configuration 17
 Choosing and ranking configurations · 4.2,III-0105,cv.B1.17.macro,"0,5833","0,5954",0.5953845049856769,changed,rank 8: configuration 17
 Choosing and ranking configurations · 4.2,III-0106,cv.B1.17.sveb,"0,180","0,195",0.19470936201931652,changed,rank 8: configuration 17
-Choosing and ranking configurations · 4.2,III-0107,cv.Q1.6.meanrank,"3,50","5,33",5.333333333333333,changed,"rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.Q1.11.meanrank)"
-Choosing and ranking configurations · 4.2,III-0108,cv.Q1.6.macro,"0,614","0,626",0.6261714957564398,changed,"rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.Q1.11.macro)"
-Choosing and ranking configurations · 4.2,III-0109,cv.Q1.6.sveb,"0,220","0,162",0.1620602771095618,changed,"rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.Q1.11.sveb)"
+Choosing and ranking configurations · 4.2,III-0107,cv.Q1.6.meanrank,"3,50","5,33",5.333333333333333,changed,rank 1: configuration 6; the thesis has configuration 11 here
+Choosing and ranking configurations · 4.2,III-0108,cv.Q1.6.macro,"0,614","0,626",0.6261714957564398,changed,rank 1: configuration 6; the thesis has configuration 11 here
+Choosing and ranking configurations · 4.2,III-0109,cv.Q1.6.sveb,"0,220","0,162",0.1620602771095618,changed,rank 1: configuration 6; the thesis has configuration 11 here
 Choosing and ranking configurations · 4.2,III-0110,selection.Q1.top2,23,5,5,changed,
-Choosing and ranking configurations · 4.2,III-0111,cv.Q1.5.meanrank,"3,92","5,42",5.416666666666667,changed,"rank 2: configuration 5 (the thesis has configuration 23 at this rank, key cv.Q1.23.meanrank)"
-Choosing and ranking configurations · 4.2,III-0112,cv.Q1.5.macro,"0,611","0,627",0.6269752855970693,changed,"rank 2: configuration 5 (the thesis has configuration 23 at this rank, key cv.Q1.23.macro)"
-Choosing and ranking configurations · 4.2,III-0113,cv.Q1.5.sveb,"0,206","0,164",0.16424627689302854,changed,"rank 2: configuration 5 (the thesis has configuration 23 at this rank, key cv.Q1.23.sveb)"
+Choosing and ranking configurations · 4.2,III-0111,cv.Q1.5.meanrank,"3,92","5,42",5.416666666666667,changed,rank 2: configuration 5; the thesis has configuration 23 here
+Choosing and ranking configurations · 4.2,III-0112,cv.Q1.5.macro,"0,611","0,627",0.6269752855970693,changed,rank 2: configuration 5; the thesis has configuration 23 here
+Choosing and ranking configurations · 4.2,III-0113,cv.Q1.5.sveb,"0,206","0,164",0.16424627689302854,changed,rank 2: configuration 5; the thesis has configuration 23 here
 Choosing and ranking configurations · 4.2,III-0114,selection.Q1.top3,12,18,18,changed,
-Choosing and ranking configurations · 4.2,III-0115,cv.Q1.18.meanrank,"4,17","5,83",5.833333333333333,changed,"rank 3: configuration 18 (the thesis has configuration 12 at this rank, key cv.Q1.12.meanrank)"
-Choosing and ranking configurations · 4.2,III-0116,cv.Q1.18.macro,"0,612","0,623",0.6227749497079871,changed,"rank 3: configuration 18 (the thesis has configuration 12 at this rank, key cv.Q1.12.macro)"
-Choosing and ranking configurations · 4.2,III-0117,cv.Q1.18.sveb,"0,215","0,164",0.163910680582627,changed,"rank 3: configuration 18 (the thesis has configuration 12 at this rank, key cv.Q1.12.sveb)"
+Choosing and ranking configurations · 4.2,III-0115,cv.Q1.18.meanrank,"4,17","5,83",5.833333333333333,changed,rank 3: configuration 18; the thesis has configuration 12 here
+Choosing and ranking configurations · 4.2,III-0116,cv.Q1.18.macro,"0,612","0,623",0.6227749497079871,changed,rank 3: configuration 18; the thesis has configuration 12 here
+Choosing and ranking configurations · 4.2,III-0117,cv.Q1.18.sveb,"0,215","0,164",0.163910680582627,changed,rank 3: configuration 18; the thesis has configuration 12 here
 Choosing and ranking configurations · 4.2,III-0118,cv.A1.friedman.chi2,"212,33","205,59",205.58999999999997,changed,"24 configurations x 12 runs, ranks within runs (ties: mean rank), no tie correction"
 Choosing and ranking configurations · 4.2,III-0119,cv.A1.friedman.p,"1,37 × 10^-32","2,84 × 10^-31",2.8388992677382587e-31,changed,"24 configurations x 12 runs, ranks within runs (ties: mean rank), no tie correction; chi2 with 23 df"
 Choosing and ranking configurations · 4.2,III-0120,cv.A1.imanF,"36,68","32,12",32.118875159778426,changed,"24 configurations x 12 runs, ranks within runs (ties: mean rank), no tie correction; F(23, 253)"
@@ -354,14 +354,14 @@ Comparing the per-beat models · 4.4,III-0353,cv.B1-A1.sveb.delta,"+0,043","+0,0
 Comparing the per-beat models · 4.4,III-0354,cv.B1-A1.sveb.ci · lower,"-0,095","-0,066",-0.06628599539753614,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
 Comparing the per-beat models · 4.4,III-0355,cv.B1-A1.sveb.ci · upper,"+0,182","+0,208",0.20842121590661872,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
 Comparing the per-beat models · 4.4,III-0356,cv.B1-A1.sveb.p,"0,51","0,28",0.2789788499778537,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201; t = 1.139"
-Comparing the per-beat models · 4.4,III-0357,cv.A1.6.veb,"0,567","0,619",0.6189955516291773,changed,"rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.veb)"
-Comparing the per-beat models · 4.4,III-0358,cv.B1.24.veb,"0,676","0,710",0.7099798077279357,changed,"rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.veb)"
+Comparing the per-beat models · 4.4,III-0357,cv.A1.6.veb,"0,567","0,619",0.6189955516291773,changed,rank 1: configuration 6; the thesis has configuration 11 here
+Comparing the per-beat models · 4.4,III-0358,cv.B1.24.veb,"0,676","0,710",0.7099798077279357,changed,rank 1: configuration 24; the thesis has configuration 11 here
 Comparing the per-beat models · 4.4,III-0359,cv.B1-A1.veb.delta,"+0,109","+0,091",0.09098425609875845,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
 Comparing the per-beat models · 4.4,III-0360,cv.B1-A1.veb.ci · lower,"-0,039","-0,042",-0.04223977115103984,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
 Comparing the per-beat models · 4.4,III-0361,cv.B1-A1.veb.ci · upper,"+0,258","+0,224",0.22420828334855675,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
 Comparing the per-beat models · 4.4,III-0362,cv.B1-A1.veb.p,"0,13","0,16",0.16095670303701276,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201; t = 1.503"
-Comparing the per-beat models · 4.4,III-0363,cv.A1.6.n,"0,942","0,937",0.9369342003176735,changed,"rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.n)"
-Comparing the per-beat models · 4.4,III-0364,cv.B1.24.n,"0,954","0,961",0.9605522785613045,changed,"rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.n)"
+Comparing the per-beat models · 4.4,III-0363,cv.A1.6.n,"0,942","0,937",0.9369342003176735,changed,rank 1: configuration 6; the thesis has configuration 11 here
+Comparing the per-beat models · 4.4,III-0364,cv.B1.24.n,"0,954","0,961",0.9605522785613045,changed,rank 1: configuration 24; the thesis has configuration 11 here
 Comparing the per-beat models · 4.4,III-0365,cv.B1-A1.n.delta,"+0,012","+0,024",0.023618078243630946,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
 Comparing the per-beat models · 4.4,III-0366,cv.B1-A1.n.ci · lower,"-0,003","-0,031",-0.03064078865298991,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
 Comparing the per-beat models · 4.4,III-0367,cv.B1-A1.n.ci · upper,"+0,027","+0,078",0.0778769451402518,changed,"B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
@@ -537,39 +537,39 @@ Streaming against per beat on all of DS2 · 4.5,III-0444,full.interaction.positi
 "From 30 s on, and the refit readouts · 4.5",III-0530,cv.M1-B1.macro.ci · lower,"-0,017","-0,126",-0.1257367191943709,changed,"M1 c11 - B1 c24, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
 "From 30 s on, and the refit readouts · 4.5",III-0531,cv.M1-B1.macro.ci · upper,"+0,083","+0,019",0.018899305591780366,changed,"M1 c11 - B1 c24, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201"
 "From 30 s on, and the refit readouts · 4.5",III-0532,cv.M1-B1.macro.p,"0,17","0,13",0.13227534812879654,changed,"M1 c11 - B1 c24, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201; t = -1.626"
-Controls without internal connections · 4.6,III-0533,ab.B1-B2.sveb,"+0,002","+0,001",0.001176719167059137,changed,0.1070 - 0.1058; difference of the two values rounded as printed
-Controls without internal connections · 4.6,III-0534,ab.B1-B2.sveb.ci · lower,"-0,005","-0,004",-0.003653258367515358,changed,"20,000 record-level resamples of the 22 records (DS2)"
-Controls without internal connections · 4.6,III-0535,ab.B1-B2.sveb.ci · upper,"+0,011","+0,005",0.004573506272090771,changed,"20,000 record-level resamples of the 22 records (DS2)"
-Controls without internal connections · 4.6,III-0536,ab.B1-B2.sveb.positive,71,75,74.8,changed,"20,000 record-level resamples of the 22 records (DS2); share with difference > 0"
-Controls without internal connections · 4.6,III-0537,ab.B1-B2.warm.sveb,"0,000","+0,001",0.0012303834648579731,changed,0.1075 - 0.1063; difference of the two values rounded as printed
-Controls without internal connections · 4.6,III-0538,ab.B1-B2.macro,"+0,002","-0,003",-0.0026914021440375135,changed,0.6279 - 0.6305; difference of the two values rounded as printed
-Controls without internal connections · 4.6,III-0539,ab.B1-B2.veb,"+0,003","-0,009",-0.008148266883407862,changed,0.8204 - 0.8286; difference of the two values rounded as printed
-Controls without internal connections · 4.6,III-0540,ab.Q1-Q2.sveb,"+0,004","-0,007",-0.006842594860422463,changed,0.1211 - 0.1280
-Controls without internal connections · 4.6,III-0541,ab.Q1-Q2.sveb.ci · lower,"-0,009","-0,063",-0.0627089467420919,changed,"20,000 record-level resamples of the 22 records (DS2)"
-Controls without internal connections · 4.6,III-0542,ab.Q1-Q2.sveb.ci · upper,"+0,019","+0,027",0.026637302907704153,changed,"20,000 record-level resamples of the 22 records (DS2)"
-Controls without internal connections · 4.6,III-0543,ab.Q1-Q2.sveb.positive,73,29,28.625,changed,"20,000 record-level resamples of the 22 records (DS2); share with difference > 0"
-Controls without internal connections · 4.6,III-0544,ab.Q1-Q2.warm.sveb,"+0,005","-0,007",-0.007438417257163446,changed,0.1217 - 0.1292
-Controls without internal connections · 4.6,III-0545,ab.Q1-Q2.macro,"+0,008","+0,010",0.009809801503559257,changed,0.6597 - 0.6499
-Controls without internal connections · 4.6,III-0546,ab.Q1-Q2.veb,"+0,019","+0,034",0.033933397033897306,changed,0.8887 - 0.8547
-Controls without internal connections · 4.6,III-0547,ab.P1-P2.sveb,"+0,002","+0,001",0.0006397934186523346,changed,0.0820 - 0.0814
-Controls without internal connections · 4.6,III-0548,ab.P1-P2.sveb.ci · lower,"-0,003","-0,001",-0.0011531790841104144,changed,"20,000 record-level resamples of the 22 records (DS2)"
-Controls without internal connections · 4.6,III-0549,ab.P1-P2.sveb.ci · upper,"+0,011","+0,006",0.006172695305544651,changed,"20,000 record-level resamples of the 22 records (DS2)"
-Controls without internal connections · 4.6,III-0550,ab.P1-P2.warm.sveb,"-0,000","-0,001",-0.0007322957103219896,changed,0.0864 - 0.0871
-Controls without internal connections · 4.6,III-0551,ab.P1-P2.macro,"+0,002","+0,003",0.0027095835674620927,changed,0.6316 - 0.6289
-Controls without internal connections · 4.6,III-0552,ab.P1-P2.veb,"+0,003","+0,007",0.006652778520039648,changed,0.8551 - 0.8485
-Controls without internal connections · 4.6,III-0553,ab.M1-M2.sveb,"+0,074","+0,031",0.03128688577832728,changed,0.1354 - 0.1041
-Controls without internal connections · 4.6,III-0554,ab.M1-M2.sveb.ci · lower,"+0,016","-0,054",-0.05443093725578444,changed,"20,000 record-level resamples of the 22 records (DS2)"
-Controls without internal connections · 4.6,III-0555,ab.M1-M2.sveb.ci · upper,"+0,122","+0,054",0.05435871352127916,changed,"20,000 record-level resamples of the 22 records (DS2)"
-Controls without internal connections · 4.6,III-0556,ab.M1-M2.sveb.positive,"99,1","83,0",82.96,changed,"20,000 record-level resamples of the 22 records (DS2); share with difference > 0"
-Controls without internal connections · 4.6,III-0557,ab.M1-M2.warm.sveb,"+0,139","+0,109",0.10917370883147205,changed,0.2155 - 0.1063; difference of the two values rounded as printed
-Controls without internal connections · 4.6,III-0558,ab.M1-M2.macro,"+0,030","+0,012",0.011897020687962612,changed,0.6640 - 0.6521; difference of the two values rounded as printed
-Controls without internal connections · 4.6,III-0559,ab.M1-M2.veb,"+0,006","+0,005",0.004393049988771325,changed,0.8906 - 0.8862; difference of the two values rounded as printed
-Controls without internal connections · 4.6,III-0560,ab.P1-P2.sveb.positive,76,75,74.8,changed,"20,000 record-level resamples of the 22 records (DS2); share with difference > 0"
-Controls without internal connections · 4.6,III-0561,ab.P1-P2.warm.sveb.ci · lower,"-0,003","-0,006",-0.005566769639707319,changed,"20,000 record-level resamples of the 22 records (DS2-warm)"
-Controls without internal connections · 4.6,III-0562,ab.P1-P2.warm.sveb.ci · upper,"+0,002","+0,005",0.005105402793015649,changed,"20,000 record-level resamples of the 22 records (DS2-warm)"
-Controls without internal connections · 4.6,III-0563,firing.P1.ds1,"11,41","11,48",11.477191494220065,changed,"morph-robust-multi, mean over seeds: 69 11.918, 420 10.802, 2026 11.712"
-Controls without internal connections · 4.6,III-0564,firing.P2.ds1,"11,39","11,46",11.458484519562072,changed,"morph-robust-multi, mean over seeds: 69 11.895, 420 10.780, 2026 11.700"
-Controls without internal connections · 4.6,III-0565,firing.P1-P2.ds1,"+0,02","+0,02",0.018706974657993314,,
+Controls without loops · 4.6,III-0533,ab.B1-B2.sveb,"+0,002","+0,001",0.001176719167059137,changed,0.1070 - 0.1058; difference of the two values rounded as printed
+Controls without loops · 4.6,III-0534,ab.B1-B2.sveb.ci · lower,"-0,005","-0,004",-0.003653258367515358,changed,"20,000 record-level resamples of the 22 records (DS2)"
+Controls without loops · 4.6,III-0535,ab.B1-B2.sveb.ci · upper,"+0,011","+0,005",0.004573506272090771,changed,"20,000 record-level resamples of the 22 records (DS2)"
+Controls without loops · 4.6,III-0536,ab.B1-B2.sveb.positive,71,75,74.8,changed,"20,000 record-level resamples of the 22 records (DS2); share with difference > 0"
+Controls without loops · 4.6,III-0537,ab.B1-B2.warm.sveb,"0,000","+0,001",0.0012303834648579731,changed,0.1075 - 0.1063; difference of the two values rounded as printed
+Controls without loops · 4.6,III-0538,ab.B1-B2.macro,"+0,002","-0,003",-0.0026914021440375135,changed,0.6279 - 0.6305; difference of the two values rounded as printed
+Controls without loops · 4.6,III-0539,ab.B1-B2.veb,"+0,003","-0,009",-0.008148266883407862,changed,0.8204 - 0.8286; difference of the two values rounded as printed
+Controls without loops · 4.6,III-0540,ab.Q1-Q2.sveb,"+0,004","-0,007",-0.006842594860422463,changed,0.1211 - 0.1280
+Controls without loops · 4.6,III-0541,ab.Q1-Q2.sveb.ci · lower,"-0,009","-0,063",-0.0627089467420919,changed,"20,000 record-level resamples of the 22 records (DS2)"
+Controls without loops · 4.6,III-0542,ab.Q1-Q2.sveb.ci · upper,"+0,019","+0,027",0.026637302907704153,changed,"20,000 record-level resamples of the 22 records (DS2)"
+Controls without loops · 4.6,III-0543,ab.Q1-Q2.sveb.positive,73,29,28.625,changed,"20,000 record-level resamples of the 22 records (DS2); share with difference > 0"
+Controls without loops · 4.6,III-0544,ab.Q1-Q2.warm.sveb,"+0,005","-0,007",-0.007438417257163446,changed,0.1217 - 0.1292
+Controls without loops · 4.6,III-0545,ab.Q1-Q2.macro,"+0,008","+0,010",0.009809801503559257,changed,0.6597 - 0.6499
+Controls without loops · 4.6,III-0546,ab.Q1-Q2.veb,"+0,019","+0,034",0.033933397033897306,changed,0.8887 - 0.8547
+Controls without loops · 4.6,III-0547,ab.P1-P2.sveb,"+0,002","+0,001",0.0006397934186523346,changed,0.0820 - 0.0814
+Controls without loops · 4.6,III-0548,ab.P1-P2.sveb.ci · lower,"-0,003","-0,001",-0.0011531790841104144,changed,"20,000 record-level resamples of the 22 records (DS2)"
+Controls without loops · 4.6,III-0549,ab.P1-P2.sveb.ci · upper,"+0,011","+0,006",0.006172695305544651,changed,"20,000 record-level resamples of the 22 records (DS2)"
+Controls without loops · 4.6,III-0550,ab.P1-P2.warm.sveb,"-0,000","-0,001",-0.0007322957103219896,changed,0.0864 - 0.0871
+Controls without loops · 4.6,III-0551,ab.P1-P2.macro,"+0,002","+0,003",0.0027095835674620927,changed,0.6316 - 0.6289
+Controls without loops · 4.6,III-0552,ab.P1-P2.veb,"+0,003","+0,007",0.006652778520039648,changed,0.8551 - 0.8485
+Controls without loops · 4.6,III-0553,ab.M1-M2.sveb,"+0,074","+0,031",0.03128688577832728,changed,0.1354 - 0.1041
+Controls without loops · 4.6,III-0554,ab.M1-M2.sveb.ci · lower,"+0,016","-0,054",-0.05443093725578444,changed,"20,000 record-level resamples of the 22 records (DS2)"
+Controls without loops · 4.6,III-0555,ab.M1-M2.sveb.ci · upper,"+0,122","+0,054",0.05435871352127916,changed,"20,000 record-level resamples of the 22 records (DS2)"
+Controls without loops · 4.6,III-0556,ab.M1-M2.sveb.positive,"99,1","83,0",82.96,changed,"20,000 record-level resamples of the 22 records (DS2); share with difference > 0"
+Controls without loops · 4.6,III-0557,ab.M1-M2.warm.sveb,"+0,139","+0,109",0.10917370883147205,changed,0.2155 - 0.1063; difference of the two values rounded as printed
+Controls without loops · 4.6,III-0558,ab.M1-M2.macro,"+0,030","+0,012",0.011897020687962612,changed,0.6640 - 0.6521; difference of the two values rounded as printed
+Controls without loops · 4.6,III-0559,ab.M1-M2.veb,"+0,006","+0,005",0.004393049988771325,changed,0.8906 - 0.8862; difference of the two values rounded as printed
+Controls without loops · 4.6,III-0560,ab.P1-P2.sveb.positive,76,75,74.8,changed,"20,000 record-level resamples of the 22 records (DS2); share with difference > 0"
+Controls without loops · 4.6,III-0561,ab.P1-P2.warm.sveb.ci · lower,"-0,003","-0,006",-0.005566769639707319,changed,"20,000 record-level resamples of the 22 records (DS2-warm)"
+Controls without loops · 4.6,III-0562,ab.P1-P2.warm.sveb.ci · upper,"+0,002","+0,005",0.005105402793015649,changed,"20,000 record-level resamples of the 22 records (DS2-warm)"
+Controls without loops · 4.6,III-0563,firing.P1.ds1,"11,41","11,48",11.477191494220065,changed,"morph-robust-multi, mean over seeds: 69 11.918, 420 10.802, 2026 11.712"
+Controls without loops · 4.6,III-0564,firing.P2.ds1,"11,39","11,46",11.458484519562072,changed,"morph-robust-multi, mean over seeds: 69 11.895, 420 10.780, 2026 11.700"
+Controls without loops · 4.6,III-0565,firing.P1-P2.ds1,"+0,02","+0,02",0.018706974657993314,,
 Per record · 4.7,III-0566,record.minimum20.count,8,8,8,,"DS2 records with at least 20 SVEB: 100, 200, 202, 210, 213, 222, 232, 234"
 Per record · 4.7,III-0567,record.M1-B1.tp.largestGains · position 1,232,232,232,,+36.00
 Per record · 4.7,III-0568,record.M1-B1.tp.largestGains · position 2,222,213,213,changed,+20.67
@@ -1000,12 +1000,12 @@ Position in the SVEB runs · 4.9,III-0981,sequence.otherN.M1,"0,49","0,49",0.487
 "Calibration, recall and the simulator · 4.10",III-0993,recall.last.ecg.full · upper,"0,93","1,00",1.0,changed,"last segment, per seed: 1.000, 1.000, 1.000"
 "Calibration, recall and the simulator · 4.10",III-0994,recall.last.ecg.ablated · lower,"0,82","1,00",1.0,changed,"last segment, per seed: 1.000, 1.000, 1.000"
 "Calibration, recall and the simulator · 4.10",III-0995,recall.last.ecg.ablated · upper,"0,88","1,00",1.0,changed,"last segment, per seed: 1.000, 1.000, 1.000"
-"Calibration, recall and the simulator · 4.10",III-0996,recall.ablated.exceptionSegments,1,1,1,,"at Maass's scale; high = accuracy >= 0.75; (seed, earlier segment) cases without connections"
+"Calibration, recall and the simulator · 4.10",III-0996,recall.ablated.exceptionSegments,1,1,1,,"at Maass's scale; high = accuracy >= 0.75; (seed, earlier segment) cases without loops"
 "Calibration, recall and the simulator · 4.10",III-0997,recall.ablated.exceptionSeeds,1,1,1,,at Maass's scale; high = accuracy >= 0.75
 "Calibration, recall and the simulator · 4.10",III-0998,recall.full.accuracy · lower,"0,79","0,57",0.574,changed,"earlier segments, every seed, at Maass's scale; at M1's settings 0.578-0.902"
 "Calibration, recall and the simulator · 4.10",III-0999,recall.full.accuracy · upper,"0,88","1,00",1.0,changed,"earlier segments, every seed, at Maass's scale; at M1's settings 0.578-0.902"
-"Calibration, recall and the simulator · 4.10",III-1000,recall.ablated.accuracy · lower,"0,49","0,49",0.49,,"earlier segments without connections, the high cases left out; at M1's settings 0.476-0.554, 1 high case(s)"
-"Calibration, recall and the simulator · 4.10",III-1001,recall.ablated.accuracy · upper,"0,62","0,70",0.7,changed,"earlier segments without connections, the high cases left out; at M1's settings 0.476-0.554, 1 high case(s)"
+"Calibration, recall and the simulator · 4.10",III-1000,recall.ablated.accuracy · lower,"0,49","0,49",0.49,,"earlier segments without loops, the high cases left out; at M1's settings 0.476-0.554, 1 high case(s)"
+"Calibration, recall and the simulator · 4.10",III-1001,recall.ablated.accuracy · upper,"0,62","0,70",0.7,changed,"earlier segments without loops, the high cases left out; at M1's settings 0.476-0.554, 1 high case(s)"
 "Calibration, recall and the simulator · 4.10",III-1001.1,recall.ecg.full.seed2026.position1,,"0,826",0.826,,new: not in the thesis yet; M1's settings: 413 of 500 test inputs right
 "Calibration, recall and the simulator · 4.10",III-1001.2,recall.ecg.full.seed2026.position2,,"0,596",0.596,,new: not in the thesis yet; M1's settings: 298 of 500 test inputs right
 "Calibration, recall and the simulator · 4.10",III-1001.3,recall.ecg.full.seed2026.position3,,"0,594",0.594,,new: not in the thesis yet; M1's settings: 297 of 500 test inputs right
@@ -1024,24 +1024,24 @@ Position in the SVEB runs · 4.9,III-0981,sequence.otherN.M1,"0,49","0,49",0.487
 "Calibration, recall and the simulator · 4.10",III-1001.16,recall.ecg.ablated.seed420.position1,,"0,520",0.52,,new: not in the thesis yet; M1's settings: 260 of 500 test inputs right
 "Calibration, recall and the simulator · 4.10",III-1001.17,recall.ecg.ablated.seed420.position2,,"0,510",0.51,,new: not in the thesis yet; M1's settings: 255 of 500 test inputs right
 "Calibration, recall and the simulator · 4.10",III-1001.18,recall.ecg.ablated.seed420.position3,,"0,806",0.806,,new: not in the thesis yet; M1's settings: 403 of 500 test inputs right
-"Calibration, recall and the simulator · 4.10",III-1001.19,recall.ecg.difference.seed2026.position1,,"+0,328",0.32799999999999996,,"new: not in the thesis yet; with minus without the internal connections, same seed and position"
-"Calibration, recall and the simulator · 4.10",III-1001.20,recall.ecg.difference.seed2026.position2,,"+0,078",0.07799999999999996,,"new: not in the thesis yet; with minus without the internal connections, same seed and position"
-"Calibration, recall and the simulator · 4.10",III-1001.21,recall.ecg.difference.seed2026.position3,,"+0,086",0.08599999999999997,,"new: not in the thesis yet; with minus without the internal connections, same seed and position"
-"Calibration, recall and the simulator · 4.10",III-1001.22,recall.ecg.difference.seed69.position1,,"+0,114",0.11399999999999999,,"new: not in the thesis yet; with minus without the internal connections, same seed and position"
-"Calibration, recall and the simulator · 4.10",III-1001.23,recall.ecg.difference.seed69.position2,,"+0,102",0.10199999999999998,,"new: not in the thesis yet; with minus without the internal connections, same seed and position"
-"Calibration, recall and the simulator · 4.10",III-1001.24,recall.ecg.difference.seed69.position3,,"+0,116",0.11599999999999999,,"new: not in the thesis yet; with minus without the internal connections, same seed and position"
-"Calibration, recall and the simulator · 4.10",III-1001.25,recall.ecg.difference.seed420.position1,,"+0,382",0.382,,"new: not in the thesis yet; with minus without the internal connections, same seed and position"
-"Calibration, recall and the simulator · 4.10",III-1001.26,recall.ecg.difference.seed420.position2,,"+0,306",0.30599999999999994,,"new: not in the thesis yet; with minus without the internal connections, same seed and position"
-"Calibration, recall and the simulator · 4.10",III-1001.27,recall.ecg.difference.seed420.position3,,"-0,008",-0.008000000000000007,,"new: not in the thesis yet; with minus without the internal connections, same seed and position"
+"Calibration, recall and the simulator · 4.10",III-1001.19,recall.ecg.difference.seed2026.position1,,"+0,328",0.32799999999999996,,"new: not in the thesis yet; with minus without the loops, same seed and position"
+"Calibration, recall and the simulator · 4.10",III-1001.20,recall.ecg.difference.seed2026.position2,,"+0,078",0.07799999999999996,,"new: not in the thesis yet; with minus without the loops, same seed and position"
+"Calibration, recall and the simulator · 4.10",III-1001.21,recall.ecg.difference.seed2026.position3,,"+0,086",0.08599999999999997,,"new: not in the thesis yet; with minus without the loops, same seed and position"
+"Calibration, recall and the simulator · 4.10",III-1001.22,recall.ecg.difference.seed69.position1,,"+0,114",0.11399999999999999,,"new: not in the thesis yet; with minus without the loops, same seed and position"
+"Calibration, recall and the simulator · 4.10",III-1001.23,recall.ecg.difference.seed69.position2,,"+0,102",0.10199999999999998,,"new: not in the thesis yet; with minus without the loops, same seed and position"
+"Calibration, recall and the simulator · 4.10",III-1001.24,recall.ecg.difference.seed69.position3,,"+0,116",0.11599999999999999,,"new: not in the thesis yet; with minus without the loops, same seed and position"
+"Calibration, recall and the simulator · 4.10",III-1001.25,recall.ecg.difference.seed420.position1,,"+0,382",0.382,,"new: not in the thesis yet; with minus without the loops, same seed and position"
+"Calibration, recall and the simulator · 4.10",III-1001.26,recall.ecg.difference.seed420.position2,,"+0,306",0.30599999999999994,,"new: not in the thesis yet; with minus without the loops, same seed and position"
+"Calibration, recall and the simulator · 4.10",III-1001.27,recall.ecg.difference.seed420.position3,,"-0,008",-0.008000000000000007,,"new: not in the thesis yet; with minus without the loops, same seed and position"
 "Calibration, recall and the simulator · 4.10",III-1001.28,recall.ecg.full.earlySegments,,0,0,,"new: not in the thesis yet; at M1's settings; high = accuracy >= 0.75, in every seed; of the 3 earlier segments"
 "Calibration, recall and the simulator · 4.10",III-1001.29,recall.ecg.full.accuracy · lower,,"0,58",0.578,,"new: not in the thesis yet; earlier segments, every seed, at M1's settings"
 "Calibration, recall and the simulator · 4.10",III-1001.30,recall.ecg.full.accuracy · upper,,"0,90",0.902,,"new: not in the thesis yet; earlier segments, every seed, at M1's settings"
-"Calibration, recall and the simulator · 4.10",III-1001.31,recall.ecg.ablated.exceptionSegments,,1,1,,"new: not in the thesis yet; at M1's settings; high = accuracy >= 0.75; (seed, earlier segment) cases without connections"
+"Calibration, recall and the simulator · 4.10",III-1001.31,recall.ecg.ablated.exceptionSegments,,1,1,,"new: not in the thesis yet; at M1's settings; high = accuracy >= 0.75; (seed, earlier segment) cases without loops"
 "Calibration, recall and the simulator · 4.10",III-1001.32,recall.ecg.ablated.exceptionSeeds,,1,1,,new: not in the thesis yet; at M1's settings; high = accuracy >= 0.75
-"Calibration, recall and the simulator · 4.10",III-1001.33,recall.ecg.ablated.accuracy · lower,,"0,48",0.476,,"new: not in the thesis yet; earlier segments without connections, the high cases left out (the rule at Maass's scale)"
-"Calibration, recall and the simulator · 4.10",III-1001.34,recall.ecg.ablated.accuracy · upper,,"0,55",0.554,,"new: not in the thesis yet; earlier segments without connections, the high cases left out (the rule at Maass's scale)"
-"Calibration, recall and the simulator · 4.10",III-1001.35,recall.ecg.ablated.all · lower,,"0,48",0.476,,"new: not in the thesis yet; earlier segments without connections, every case"
-"Calibration, recall and the simulator · 4.10",III-1001.36,recall.ecg.ablated.all · upper,,"0,81",0.806,,"new: not in the thesis yet; earlier segments without connections, every case"
+"Calibration, recall and the simulator · 4.10",III-1001.33,recall.ecg.ablated.accuracy · lower,,"0,48",0.476,,"new: not in the thesis yet; earlier segments without loops, the high cases left out (the rule at Maass's scale)"
+"Calibration, recall and the simulator · 4.10",III-1001.34,recall.ecg.ablated.accuracy · upper,,"0,55",0.554,,"new: not in the thesis yet; earlier segments without loops, the high cases left out (the rule at Maass's scale)"
+"Calibration, recall and the simulator · 4.10",III-1001.35,recall.ecg.ablated.all · lower,,"0,48",0.476,,"new: not in the thesis yet; earlier segments without loops, every case"
+"Calibration, recall and the simulator · 4.10",III-1001.36,recall.ecg.ablated.all · upper,,"0,81",0.806,,"new: not in the thesis yet; earlier segments without loops, every case"
 "Calibration, recall and the simulator · 4.10",III-1002,sim.batch.ecg.diff,0,0,0,,stacked against plain
 "Calibration, recall and the simulator · 4.10",III-1003,sim.batch.ecg.n,42.945,49.458,49458,changed,"(seed, beat) pairs: 16,486 beats x 3 seeds"
 "Calibration, recall and the simulator · 4.10",III-1004,sim.batch.maass.diff,0,0,0,,stacked against plain

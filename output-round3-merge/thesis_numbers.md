@@ -9,6 +9,50 @@
 - 1097 numbers, 833 differ from the thesis, 0 not computed.
 
 
+## Rankings of the configurations · 4.2
+
+Cross-validation on DS1, means over the 12 runs. 'Rank' is shared by configurations with the same mean rank
+(marked '='); 'Order' is the run's own order (mean rank, then the higher macro F1, then the lower number), and
+pick (a) is order 1. 'Against the first': Wilcoxon signed-rank test with Holm's correction (4.1.3).
+
+| Model | Rank | Order | Configuration | Setting | Mean rank | Macro F1 | SVEB F1 | VEB F1 | N F1 | Against the first | Pick |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| A1 | 1 | 1 | 6 | morph-standard-multi, lr | 3.42 | 0.5765 | 0.1736 | 0.6190 | 0.9369 | the first | (a) |
+| A1 | 2 | 2 | 5 | morph-standard-multi, svm | 3.58 | 0.5794 | 0.1842 | 0.6159 | 0.9380 | not significantly worse (p = 0.622) | (b) |
+| A1 | 3 | 3 | 23 | median-robust-multi, svm | 4.50 | 0.5698 | 0.1654 | 0.5991 | 0.9448 | not significantly worse (p = 0.424) |  |
+| A1 | 4= | 4 | 24 | median-robust-multi, lr | 5.08 | 0.5583 | 0.1805 | 0.5530 | 0.9415 | not significantly worse (p = 0.129) |  |
+| A1 | 4= | 5 | 11 | morph-robust-multi, svm | 5.08 | 0.5534 | 0.1751 | 0.5434 | 0.9417 | not significantly worse (p = 0.151) |  |
+| A1 | 6 | 6 | 12 | morph-robust-multi, lr | 5.33 | 0.5547 | 0.1740 | 0.5474 | 0.9427 | not significantly worse (p = 0.151) |  |
+| B1 | 1 | 1 | 24 | median-robust-multi, lr | 4.00 | 0.6384 | 0.2447 | 0.7100 | 0.9606 | the first | (a) |
+| B1 | 2 | 2 | 23 | median-robust-multi, svm | 4.42 | 0.6380 | 0.2439 | 0.7100 | 0.9602 | not significantly worse (p = 0.569) |  |
+| B1 | 3= | 3 | 12 | morph-robust-multi, lr | 4.58 | 0.6393 | 0.2594 | 0.6987 | 0.9598 | not significantly worse (p = 0.97) | (b) |
+| B1 | 3= | 4 | 11 | morph-robust-multi, svm | 4.58 | 0.6388 | 0.2572 | 0.6992 | 0.9600 | not significantly worse (p = 0.91) |  |
+| B1 | 3= | 5 | 6 | morph-standard-multi, lr | 4.58 | 0.6167 | 0.2279 | 0.6776 | 0.9445 | not significantly worse (p = 0.266) |  |
+| B1 | 6 | 6 | 5 | morph-standard-multi, svm | 5.50 | 0.6148 | 0.2234 | 0.6770 | 0.9440 | not significantly worse (p = 0.266) |  |
+| P1 | 1 | 1 | 11 | morph-robust-multi, svm | 2.17 | 0.6437 | 0.2585 | 0.7101 | 0.9625 | the first | (a) (b) |
+| P1 | 2 | 2 | 12 | morph-robust-multi, lr | 2.50 | 0.6443 | 0.2558 | 0.7140 | 0.9630 | not different (Friedman p >= 0.05) |  |
+| P1 | 3= | 3 | 23 | median-robust-multi, svm | 2.67 | 0.6423 | 0.2405 | 0.7230 | 0.9634 | not different (Friedman p >= 0.05) |  |
+| P1 | 3= | 4 | 24 | median-robust-multi, lr | 2.67 | 0.6415 | 0.2375 | 0.7236 | 0.9634 | not different (Friedman p >= 0.05) |  |
+| M1 | 1 | 1 | 11 | morph-robust-multi, svm | 2.08 | 0.5850 | 0.1256 | 0.6633 | 0.9660 | the first | (a) |
+| M1 | 2 | 2 | 24 | median-robust-multi, lr | 2.33 | 0.5966 | 0.1731 | 0.6514 | 0.9654 | not different (Friedman p >= 0.05) | (b) |
+| M1 | 3 | 3 | 23 | median-robust-multi, svm | 2.75 | 0.5947 | 0.1671 | 0.6517 | 0.9654 | not different (Friedman p >= 0.05) |  |
+| M1 | 4 | 4 | 12 | morph-robust-multi, lr | 2.83 | 0.5842 | 0.1251 | 0.6616 | 0.9659 | not different (Friedman p >= 0.05) |  |
+| Q1 | 1 | 1 | 6 | morph-standard-multi, lr | 5.33 | 0.6262 | 0.1621 | 0.7502 | 0.9662 | the first | (a) |
+| Q1 | 2 | 2 | 5 | morph-standard-multi, svm | 5.42 | 0.6270 | 0.1642 | 0.7506 | 0.9661 | not significantly worse (p = 0.47) |  |
+| Q1 | 3 | 3 | 18 | median-standard-multi, lr | 5.83 | 0.6228 | 0.1639 | 0.7402 | 0.9643 | not significantly worse (p = 0.47) |  |
+| Q1 | 4 | 4 | 17 | median-standard-multi, svm | 6.33 | 0.6203 | 0.1581 | 0.7389 | 0.9640 | not significantly worse (p = 0.233) |  |
+| Q1 | 5 | 5 | 23 | median-robust-multi, svm | 7.83 | 0.5973 | 0.1882 | 0.6399 | 0.9638 | not significantly worse (p = 0.176) | (b) |
+| Q1 | 6 | 6 | 24 | median-robust-multi, lr | 8.17 | 0.5957 | 0.1853 | 0.6378 | 0.9642 | not significantly worse (p = 0.151) |  |
+| Q1 | 7= | 7 | 12 | morph-robust-multi, lr | 9.00 | 0.5923 | 0.1502 | 0.6610 | 0.9657 | not significantly worse (p = 0.0269) |  |
+| Q1 | 7= | 8 | 19 | median-robust-rate, svm | 9.00 | 0.5506 | 0.0844 | 0.6162 | 0.9511 | not significantly worse (p = 0.00928) |  |
+| Q1 | 9 | 9 | 11 | morph-robust-multi, svm | 9.08 | 0.5912 | 0.1482 | 0.6599 | 0.9656 | not significantly worse (p = 0.021) |  |
+| Q1 | 10 | 10 | 8 | morph-robust-rate, lr | 9.33 | 0.5493 | 0.0907 | 0.6090 | 0.9481 | not significantly worse (p = 0.0161) |  |
+| Q1 | 11 | 11 | 20 | median-robust-rate, lr | 9.42 | 0.5504 | 0.0844 | 0.6157 | 0.9512 | not significantly worse (p = 0.00928) |  |
+| Q1 | 12 | 12 | 7 | morph-robust-rate, svm | 9.50 | 0.5492 | 0.0903 | 0.6095 | 0.9478 | not significantly worse (p = 0.0161) |  |
+| Q1 | 13 | 13 | 22 | median-robust-latency, lr | 14.00 | 0.5053 | 0.0981 | 0.4806 | 0.9371 | not significantly worse (p = 0.00928) |  |
+| Q1 | 14 | 14 | 21 | median-robust-latency, svm | 14.25 | 0.5047 | 0.0979 | 0.4791 | 0.9370 | not significantly worse (p = 0.0122) |  |
+
+
 ## Data, splits and feature sizes · Chapter 3
 
 | Identifier | Key | Thesis now | New | Full precision | | Note |
@@ -85,36 +129,36 @@
 | III-0066 | selection.A1.top1 | 11 | 6 | 6 | changed |  |
 | III-0067 | selection.B1.top1 | 11 | 24 | 24 | changed |  |
 | III-0068 | selection.Q1.top1 | 11 | 6 | 6 | changed |  |
-| III-0069 | cv.A1.6.meanrank | 3,25 | 3,42 | 3.4166666666666665 | changed | rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.meanrank) |
-| III-0070 | cv.A1.6.macro | 0,564 | 0,577 | 0.5765053696871297 | changed | rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.macro) |
-| III-0071 | cv.A1.6.sveb | 0,184 | 0,174 | 0.17358635711453818 | changed | rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.sveb) |
+| III-0069 | cv.A1.6.meanrank | 3,25 | 3,42 | 3.4166666666666665 | changed | rank 1: configuration 6; the thesis has configuration 11 here |
+| III-0070 | cv.A1.6.macro | 0,564 | 0,577 | 0.5765053696871297 | changed | rank 1: configuration 6; the thesis has configuration 11 here |
+| III-0071 | cv.A1.6.sveb | 0,184 | 0,174 | 0.17358635711453818 | changed | rank 1: configuration 6; the thesis has configuration 11 here |
 | III-0072 | selection.A1.top2 | 12 | 5 | 5 | changed |  |
-| III-0073 | cv.A1.5.meanrank | 4,08 | 3,58 | 3.5833333333333335 | changed | rank 2: configuration 5 (the thesis has configuration 12 at this rank, key cv.A1.12.meanrank) |
-| III-0074 | cv.A1.5.macro | 0,561 | 0,579 | 0.5793946366558321 | changed | rank 2: configuration 5 (the thesis has configuration 12 at this rank, key cv.A1.12.macro) |
-| III-0075 | cv.A1.5.sveb | 0,180 | 0,184 | 0.1842367150206523 | changed | rank 2: configuration 5 (the thesis has configuration 12 at this rank, key cv.A1.12.sveb) |
-| III-0076 | cv.B1.24.meanrank | 3,67 | 4,00 | 4.0 | changed | rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.meanrank) |
-| III-0077 | cv.B1.24.macro | 0,6192 | 0,6384 | 0.6383953512194399 | changed | rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.macro) |
-| III-0078 | cv.B1.24.sveb | 0,227 | 0,245 | 0.2446539673690794 | changed | rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.sveb) |
+| III-0073 | cv.A1.5.meanrank | 4,08 | 3,58 | 3.5833333333333335 | changed | rank 2: configuration 5; the thesis has configuration 12 here |
+| III-0074 | cv.A1.5.macro | 0,561 | 0,579 | 0.5793946366558321 | changed | rank 2: configuration 5; the thesis has configuration 12 here |
+| III-0075 | cv.A1.5.sveb | 0,180 | 0,184 | 0.1842367150206523 | changed | rank 2: configuration 5; the thesis has configuration 12 here |
+| III-0076 | cv.B1.24.meanrank | 3,67 | 4,00 | 4.0 | changed | rank 1: configuration 24; the thesis has configuration 11 here |
+| III-0077 | cv.B1.24.macro | 0,6192 | 0,6384 | 0.6383953512194399 | changed | rank 1: configuration 24; the thesis has configuration 11 here |
+| III-0078 | cv.B1.24.sveb | 0,227 | 0,245 | 0.2446539673690794 | changed | rank 1: configuration 24; the thesis has configuration 11 here |
 | III-0079 | selection.B1.top2 | 23 | 23 | 23 |  |  |
 | III-0080 | cv.B1.23.meanrank | 3,83 | 4,42 | 4.416666666666667 | changed | rank 2: configuration 23 |
 | III-0081 | cv.B1.23.macro | 0,6165 | 0,6380 | 0.6380140740077235 | changed | rank 2: configuration 23 |
 | III-0082 | cv.B1.23.sveb | 0,208 | 0,244 | 0.24388143094476467 | changed | rank 2: configuration 23 |
 | III-0083 | selection.B1.top3 | 24 | 12 | 12 | changed |  |
-| III-0084 | cv.B1.12.meanrank | 4,08 | 4,58 | 4.583333333333333 | changed | rank 3: configuration 12 (the thesis has configuration 24 at this rank, key cv.B1.24.meanrank) |
-| III-0085 | cv.B1.12.macro | 0,6156 | 0,6393 | 0.6392910468147998 | changed | rank 3: configuration 12 (the thesis has configuration 24 at this rank, key cv.B1.24.macro) |
-| III-0086 | cv.B1.12.sveb | 0,206 | 0,259 | 0.2593677169133763 | changed | rank 3: configuration 12 (the thesis has configuration 24 at this rank, key cv.B1.24.sveb) |
+| III-0084 | cv.B1.12.meanrank | 4,08 | 4,58 | 4.583333333333333 | changed | rank 3=: configuration 12, tied on mean rank with 11, 6 (order 3 by the run's rule); the thesis has configuration 24 here |
+| III-0085 | cv.B1.12.macro | 0,6156 | 0,6393 | 0.6392910468147998 | changed | rank 3=: configuration 12, tied on mean rank with 11, 6 (order 3 by the run's rule); the thesis has configuration 24 here |
+| III-0086 | cv.B1.12.sveb | 0,206 | 0,259 | 0.2593677169133763 | changed | rank 3=: configuration 12, tied on mean rank with 11, 6 (order 3 by the run's rule); the thesis has configuration 24 here |
 | III-0087 | selection.B1.top4 | 12 | 11 | 11 | changed |  |
-| III-0088 | cv.B1.11.meanrank | 4,17 | 4,58 | 4.583333333333333 | changed | rank 4: configuration 11 (the thesis has configuration 12 at this rank, key cv.B1.12.meanrank) |
-| III-0089 | cv.B1.11.macro | 0,6179 | 0,6388 | 0.6387796300675174 | changed | rank 4: configuration 11 (the thesis has configuration 12 at this rank, key cv.B1.12.macro) |
-| III-0090 | cv.B1.11.sveb | 0,224 | 0,257 | 0.2571910976343938 | changed | rank 4: configuration 11 (the thesis has configuration 12 at this rank, key cv.B1.12.sveb) |
+| III-0088 | cv.B1.11.meanrank | 4,17 | 4,58 | 4.583333333333333 | changed | rank 3=: configuration 11, tied on mean rank with 12, 6 (order 4 by the run's rule); the thesis has configuration 12 here |
+| III-0089 | cv.B1.11.macro | 0,6179 | 0,6388 | 0.6387796300675174 | changed | rank 3=: configuration 11, tied on mean rank with 12, 6 (order 4 by the run's rule); the thesis has configuration 12 here |
+| III-0090 | cv.B1.11.sveb | 0,224 | 0,257 | 0.2571910976343938 | changed | rank 3=: configuration 11, tied on mean rank with 12, 6 (order 4 by the run's rule); the thesis has configuration 12 here |
 | III-0091 | selection.B1.top5 | 5 | 6 | 6 | changed |  |
-| III-0092 | cv.B1.6.meanrank | 4,75 | 4,58 | 4.583333333333333 | changed | rank 5: configuration 6 (the thesis has configuration 5 at this rank, key cv.B1.5.meanrank) |
-| III-0093 | cv.B1.6.macro | 0,5985 | 0,6167 | 0.6166770379861266 | changed | rank 5: configuration 6 (the thesis has configuration 5 at this rank, key cv.B1.5.macro) |
-| III-0094 | cv.B1.6.sveb | 0,204 | 0,228 | 0.22793245414257424 | changed | rank 5: configuration 6 (the thesis has configuration 5 at this rank, key cv.B1.5.sveb) |
+| III-0092 | cv.B1.6.meanrank | 4,75 | 4,58 | 4.583333333333333 | changed | rank 3=: configuration 6, tied on mean rank with 12, 11 (order 5 by the run's rule); the thesis has configuration 5 here |
+| III-0093 | cv.B1.6.macro | 0,5985 | 0,6167 | 0.6166770379861266 | changed | rank 3=: configuration 6, tied on mean rank with 12, 11 (order 5 by the run's rule); the thesis has configuration 5 here |
+| III-0094 | cv.B1.6.sveb | 0,204 | 0,228 | 0.22793245414257424 | changed | rank 3=: configuration 6, tied on mean rank with 12, 11 (order 5 by the run's rule); the thesis has configuration 5 here |
 | III-0095 | selection.B1.top6 | 6 | 5 | 5 | changed |  |
-| III-0096 | cv.B1.5.meanrank | 5,42 | 5,50 | 5.5 | changed | rank 6: configuration 5 (the thesis has configuration 6 at this rank, key cv.B1.6.meanrank) |
-| III-0097 | cv.B1.5.macro | 0,5994 | 0,6148 | 0.6148072672631099 | changed | rank 6: configuration 5 (the thesis has configuration 6 at this rank, key cv.B1.6.macro) |
-| III-0098 | cv.B1.5.sveb | 0,204 | 0,223 | 0.2234497722088987 | changed | rank 6: configuration 5 (the thesis has configuration 6 at this rank, key cv.B1.6.sveb) |
+| III-0096 | cv.B1.5.meanrank | 5,42 | 5,50 | 5.5 | changed | rank 6: configuration 5; the thesis has configuration 6 here |
+| III-0097 | cv.B1.5.macro | 0,5994 | 0,6148 | 0.6148072672631099 | changed | rank 6: configuration 5; the thesis has configuration 6 here |
+| III-0098 | cv.B1.5.sveb | 0,204 | 0,223 | 0.2234497722088987 | changed | rank 6: configuration 5; the thesis has configuration 6 here |
 | III-0099 | selection.B1.top7 | 18 | 18 | 18 |  |  |
 | III-0100 | cv.B1.18.meanrank | 7,75 | 7,67 | 7.666666666666667 | changed | rank 7: configuration 18 |
 | III-0101 | cv.B1.18.macro | 0,5839 | 0,5970 | 0.5970042707447433 | changed | rank 7: configuration 18 |
@@ -123,17 +167,17 @@
 | III-0104 | cv.B1.17.meanrank | 7,75 | 8,50 | 8.5 | changed | rank 8: configuration 17 |
 | III-0105 | cv.B1.17.macro | 0,5833 | 0,5954 | 0.5953845049856769 | changed | rank 8: configuration 17 |
 | III-0106 | cv.B1.17.sveb | 0,180 | 0,195 | 0.19470936201931652 | changed | rank 8: configuration 17 |
-| III-0107 | cv.Q1.6.meanrank | 3,50 | 5,33 | 5.333333333333333 | changed | rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.Q1.11.meanrank) |
-| III-0108 | cv.Q1.6.macro | 0,614 | 0,626 | 0.6261714957564398 | changed | rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.Q1.11.macro) |
-| III-0109 | cv.Q1.6.sveb | 0,220 | 0,162 | 0.1620602771095618 | changed | rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.Q1.11.sveb) |
+| III-0107 | cv.Q1.6.meanrank | 3,50 | 5,33 | 5.333333333333333 | changed | rank 1: configuration 6; the thesis has configuration 11 here |
+| III-0108 | cv.Q1.6.macro | 0,614 | 0,626 | 0.6261714957564398 | changed | rank 1: configuration 6; the thesis has configuration 11 here |
+| III-0109 | cv.Q1.6.sveb | 0,220 | 0,162 | 0.1620602771095618 | changed | rank 1: configuration 6; the thesis has configuration 11 here |
 | III-0110 | selection.Q1.top2 | 23 | 5 | 5 | changed |  |
-| III-0111 | cv.Q1.5.meanrank | 3,92 | 5,42 | 5.416666666666667 | changed | rank 2: configuration 5 (the thesis has configuration 23 at this rank, key cv.Q1.23.meanrank) |
-| III-0112 | cv.Q1.5.macro | 0,611 | 0,627 | 0.6269752855970693 | changed | rank 2: configuration 5 (the thesis has configuration 23 at this rank, key cv.Q1.23.macro) |
-| III-0113 | cv.Q1.5.sveb | 0,206 | 0,164 | 0.16424627689302854 | changed | rank 2: configuration 5 (the thesis has configuration 23 at this rank, key cv.Q1.23.sveb) |
+| III-0111 | cv.Q1.5.meanrank | 3,92 | 5,42 | 5.416666666666667 | changed | rank 2: configuration 5; the thesis has configuration 23 here |
+| III-0112 | cv.Q1.5.macro | 0,611 | 0,627 | 0.6269752855970693 | changed | rank 2: configuration 5; the thesis has configuration 23 here |
+| III-0113 | cv.Q1.5.sveb | 0,206 | 0,164 | 0.16424627689302854 | changed | rank 2: configuration 5; the thesis has configuration 23 here |
 | III-0114 | selection.Q1.top3 | 12 | 18 | 18 | changed |  |
-| III-0115 | cv.Q1.18.meanrank | 4,17 | 5,83 | 5.833333333333333 | changed | rank 3: configuration 18 (the thesis has configuration 12 at this rank, key cv.Q1.12.meanrank) |
-| III-0116 | cv.Q1.18.macro | 0,612 | 0,623 | 0.6227749497079871 | changed | rank 3: configuration 18 (the thesis has configuration 12 at this rank, key cv.Q1.12.macro) |
-| III-0117 | cv.Q1.18.sveb | 0,215 | 0,164 | 0.163910680582627 | changed | rank 3: configuration 18 (the thesis has configuration 12 at this rank, key cv.Q1.12.sveb) |
+| III-0115 | cv.Q1.18.meanrank | 4,17 | 5,83 | 5.833333333333333 | changed | rank 3: configuration 18; the thesis has configuration 12 here |
+| III-0116 | cv.Q1.18.macro | 0,612 | 0,623 | 0.6227749497079871 | changed | rank 3: configuration 18; the thesis has configuration 12 here |
+| III-0117 | cv.Q1.18.sveb | 0,215 | 0,164 | 0.163910680582627 | changed | rank 3: configuration 18; the thesis has configuration 12 here |
 | III-0118 | cv.A1.friedman.chi2 | 212,33 | 205,59 | 205.58999999999997 | changed | 24 configurations x 12 runs, ranks within runs (ties: mean rank), no tie correction |
 | III-0119 | cv.A1.friedman.p | 1,37 × 10^-32 | 2,84 × 10^-31 | 2.8388992677382587e-31 | changed | 24 configurations x 12 runs, ranks within runs (ties: mean rank), no tie correction; chi2 with 23 df |
 | III-0120 | cv.A1.imanF | 36,68 | 32,12 | 32.118875159778426 | changed | 24 configurations x 12 runs, ranks within runs (ties: mean rank), no tie correction; F(23, 253) |
@@ -383,14 +427,14 @@
 | III-0354 | cv.B1-A1.sveb.ci · lower | -0,095 | -0,066 | -0.06628599539753614 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201 |
 | III-0355 | cv.B1-A1.sveb.ci · upper | +0,182 | +0,208 | 0.20842121590661872 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201 |
 | III-0356 | cv.B1-A1.sveb.p | 0,51 | 0,28 | 0.2789788499778537 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201; t = 1.139 |
-| III-0357 | cv.A1.6.veb | 0,567 | 0,619 | 0.6189955516291773 | changed | rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.veb) |
-| III-0358 | cv.B1.24.veb | 0,676 | 0,710 | 0.7099798077279357 | changed | rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.veb) |
+| III-0357 | cv.A1.6.veb | 0,567 | 0,619 | 0.6189955516291773 | changed | rank 1: configuration 6; the thesis has configuration 11 here |
+| III-0358 | cv.B1.24.veb | 0,676 | 0,710 | 0.7099798077279357 | changed | rank 1: configuration 24; the thesis has configuration 11 here |
 | III-0359 | cv.B1-A1.veb.delta | +0,109 | +0,091 | 0.09098425609875845 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201 |
 | III-0360 | cv.B1-A1.veb.ci · lower | -0,039 | -0,042 | -0.04223977115103984 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201 |
 | III-0361 | cv.B1-A1.veb.ci · upper | +0,258 | +0,224 | 0.22420828334855675 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201 |
 | III-0362 | cv.B1-A1.veb.p | 0,13 | 0,16 | 0.16095670303701276 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201; t = 1.503 |
-| III-0363 | cv.A1.6.n | 0,942 | 0,937 | 0.9369342003176735 | changed | rank 1: configuration 6 (the thesis has configuration 11 at this rank, key cv.A1.11.n) |
-| III-0364 | cv.B1.24.n | 0,954 | 0,961 | 0.9605522785613045 | changed | rank 1: configuration 24 (the thesis has configuration 11 at this rank, key cv.B1.11.n) |
+| III-0363 | cv.A1.6.n | 0,942 | 0,937 | 0.9369342003176735 | changed | rank 1: configuration 6; the thesis has configuration 11 here |
+| III-0364 | cv.B1.24.n | 0,954 | 0,961 | 0.9605522785613045 | changed | rank 1: configuration 24; the thesis has configuration 11 here |
 | III-0365 | cv.B1-A1.n.delta | +0,012 | +0,024 | 0.023618078243630946 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201 |
 | III-0366 | cv.B1-A1.n.ci · lower | -0,003 | -0,031 | -0.03064078865298991 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201 |
 | III-0367 | cv.B1-A1.n.ci · upper | +0,027 | +0,078 | 0.0778769451402518 | changed | B1 c24 - A1 c6, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201 |
@@ -577,7 +621,7 @@
 | III-0531 | cv.M1-B1.macro.ci · upper | +0,083 | +0,019 | 0.018899305591780366 | changed | M1 c11 - B1 c24, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201 |
 | III-0532 | cv.M1-B1.macro.p | 0,17 | 0,13 | 0.13227534812879654 | changed | M1 c11 - B1 c24, 12 runs; SE = s_d x sqrt(1/12 + 0.3357); t(11) = 2.201; t = -1.626 |
 
-## Controls without internal connections · 4.6
+## Controls without loops · 4.6
 
 | Identifier | Key | Thesis now | New | Full precision | | Note |
 |---|---|---|---|---|---|---|
@@ -1089,12 +1133,12 @@
 | III-0993 | recall.last.ecg.full · upper | 0,93 | 1,00 | 1.0 | changed | last segment, per seed: 1.000, 1.000, 1.000 |
 | III-0994 | recall.last.ecg.ablated · lower | 0,82 | 1,00 | 1.0 | changed | last segment, per seed: 1.000, 1.000, 1.000 |
 | III-0995 | recall.last.ecg.ablated · upper | 0,88 | 1,00 | 1.0 | changed | last segment, per seed: 1.000, 1.000, 1.000 |
-| III-0996 | recall.ablated.exceptionSegments | 1 | 1 | 1 |  | at Maass's scale; high = accuracy >= 0.75; (seed, earlier segment) cases without connections |
+| III-0996 | recall.ablated.exceptionSegments | 1 | 1 | 1 |  | at Maass's scale; high = accuracy >= 0.75; (seed, earlier segment) cases without loops |
 | III-0997 | recall.ablated.exceptionSeeds | 1 | 1 | 1 |  | at Maass's scale; high = accuracy >= 0.75 |
 | III-0998 | recall.full.accuracy · lower | 0,79 | 0,57 | 0.574 | changed | earlier segments, every seed, at Maass's scale; at M1's settings 0.578-0.902 |
 | III-0999 | recall.full.accuracy · upper | 0,88 | 1,00 | 1.0 | changed | earlier segments, every seed, at Maass's scale; at M1's settings 0.578-0.902 |
-| III-1000 | recall.ablated.accuracy · lower | 0,49 | 0,49 | 0.49 |  | earlier segments without connections, the high cases left out; at M1's settings 0.476-0.554, 1 high case(s) |
-| III-1001 | recall.ablated.accuracy · upper | 0,62 | 0,70 | 0.7 | changed | earlier segments without connections, the high cases left out; at M1's settings 0.476-0.554, 1 high case(s) |
+| III-1000 | recall.ablated.accuracy · lower | 0,49 | 0,49 | 0.49 |  | earlier segments without loops, the high cases left out; at M1's settings 0.476-0.554, 1 high case(s) |
+| III-1001 | recall.ablated.accuracy · upper | 0,62 | 0,70 | 0.7 | changed | earlier segments without loops, the high cases left out; at M1's settings 0.476-0.554, 1 high case(s) |
 | III-1001.1 | recall.ecg.full.seed2026.position1 |  | 0,826 | 0.826 |  | new: not in the thesis yet; M1's settings: 413 of 500 test inputs right |
 | III-1001.2 | recall.ecg.full.seed2026.position2 |  | 0,596 | 0.596 |  | new: not in the thesis yet; M1's settings: 298 of 500 test inputs right |
 | III-1001.3 | recall.ecg.full.seed2026.position3 |  | 0,594 | 0.594 |  | new: not in the thesis yet; M1's settings: 297 of 500 test inputs right |
@@ -1113,24 +1157,24 @@
 | III-1001.16 | recall.ecg.ablated.seed420.position1 |  | 0,520 | 0.52 |  | new: not in the thesis yet; M1's settings: 260 of 500 test inputs right |
 | III-1001.17 | recall.ecg.ablated.seed420.position2 |  | 0,510 | 0.51 |  | new: not in the thesis yet; M1's settings: 255 of 500 test inputs right |
 | III-1001.18 | recall.ecg.ablated.seed420.position3 |  | 0,806 | 0.806 |  | new: not in the thesis yet; M1's settings: 403 of 500 test inputs right |
-| III-1001.19 | recall.ecg.difference.seed2026.position1 |  | +0,328 | 0.32799999999999996 |  | new: not in the thesis yet; with minus without the internal connections, same seed and position |
-| III-1001.20 | recall.ecg.difference.seed2026.position2 |  | +0,078 | 0.07799999999999996 |  | new: not in the thesis yet; with minus without the internal connections, same seed and position |
-| III-1001.21 | recall.ecg.difference.seed2026.position3 |  | +0,086 | 0.08599999999999997 |  | new: not in the thesis yet; with minus without the internal connections, same seed and position |
-| III-1001.22 | recall.ecg.difference.seed69.position1 |  | +0,114 | 0.11399999999999999 |  | new: not in the thesis yet; with minus without the internal connections, same seed and position |
-| III-1001.23 | recall.ecg.difference.seed69.position2 |  | +0,102 | 0.10199999999999998 |  | new: not in the thesis yet; with minus without the internal connections, same seed and position |
-| III-1001.24 | recall.ecg.difference.seed69.position3 |  | +0,116 | 0.11599999999999999 |  | new: not in the thesis yet; with minus without the internal connections, same seed and position |
-| III-1001.25 | recall.ecg.difference.seed420.position1 |  | +0,382 | 0.382 |  | new: not in the thesis yet; with minus without the internal connections, same seed and position |
-| III-1001.26 | recall.ecg.difference.seed420.position2 |  | +0,306 | 0.30599999999999994 |  | new: not in the thesis yet; with minus without the internal connections, same seed and position |
-| III-1001.27 | recall.ecg.difference.seed420.position3 |  | -0,008 | -0.008000000000000007 |  | new: not in the thesis yet; with minus without the internal connections, same seed and position |
+| III-1001.19 | recall.ecg.difference.seed2026.position1 |  | +0,328 | 0.32799999999999996 |  | new: not in the thesis yet; with minus without the loops, same seed and position |
+| III-1001.20 | recall.ecg.difference.seed2026.position2 |  | +0,078 | 0.07799999999999996 |  | new: not in the thesis yet; with minus without the loops, same seed and position |
+| III-1001.21 | recall.ecg.difference.seed2026.position3 |  | +0,086 | 0.08599999999999997 |  | new: not in the thesis yet; with minus without the loops, same seed and position |
+| III-1001.22 | recall.ecg.difference.seed69.position1 |  | +0,114 | 0.11399999999999999 |  | new: not in the thesis yet; with minus without the loops, same seed and position |
+| III-1001.23 | recall.ecg.difference.seed69.position2 |  | +0,102 | 0.10199999999999998 |  | new: not in the thesis yet; with minus without the loops, same seed and position |
+| III-1001.24 | recall.ecg.difference.seed69.position3 |  | +0,116 | 0.11599999999999999 |  | new: not in the thesis yet; with minus without the loops, same seed and position |
+| III-1001.25 | recall.ecg.difference.seed420.position1 |  | +0,382 | 0.382 |  | new: not in the thesis yet; with minus without the loops, same seed and position |
+| III-1001.26 | recall.ecg.difference.seed420.position2 |  | +0,306 | 0.30599999999999994 |  | new: not in the thesis yet; with minus without the loops, same seed and position |
+| III-1001.27 | recall.ecg.difference.seed420.position3 |  | -0,008 | -0.008000000000000007 |  | new: not in the thesis yet; with minus without the loops, same seed and position |
 | III-1001.28 | recall.ecg.full.earlySegments |  | 0 | 0 |  | new: not in the thesis yet; at M1's settings; high = accuracy >= 0.75, in every seed; of the 3 earlier segments |
 | III-1001.29 | recall.ecg.full.accuracy · lower |  | 0,58 | 0.578 |  | new: not in the thesis yet; earlier segments, every seed, at M1's settings |
 | III-1001.30 | recall.ecg.full.accuracy · upper |  | 0,90 | 0.902 |  | new: not in the thesis yet; earlier segments, every seed, at M1's settings |
-| III-1001.31 | recall.ecg.ablated.exceptionSegments |  | 1 | 1 |  | new: not in the thesis yet; at M1's settings; high = accuracy >= 0.75; (seed, earlier segment) cases without connections |
+| III-1001.31 | recall.ecg.ablated.exceptionSegments |  | 1 | 1 |  | new: not in the thesis yet; at M1's settings; high = accuracy >= 0.75; (seed, earlier segment) cases without loops |
 | III-1001.32 | recall.ecg.ablated.exceptionSeeds |  | 1 | 1 |  | new: not in the thesis yet; at M1's settings; high = accuracy >= 0.75 |
-| III-1001.33 | recall.ecg.ablated.accuracy · lower |  | 0,48 | 0.476 |  | new: not in the thesis yet; earlier segments without connections, the high cases left out (the rule at Maass's scale) |
-| III-1001.34 | recall.ecg.ablated.accuracy · upper |  | 0,55 | 0.554 |  | new: not in the thesis yet; earlier segments without connections, the high cases left out (the rule at Maass's scale) |
-| III-1001.35 | recall.ecg.ablated.all · lower |  | 0,48 | 0.476 |  | new: not in the thesis yet; earlier segments without connections, every case |
-| III-1001.36 | recall.ecg.ablated.all · upper |  | 0,81 | 0.806 |  | new: not in the thesis yet; earlier segments without connections, every case |
+| III-1001.33 | recall.ecg.ablated.accuracy · lower |  | 0,48 | 0.476 |  | new: not in the thesis yet; earlier segments without loops, the high cases left out (the rule at Maass's scale) |
+| III-1001.34 | recall.ecg.ablated.accuracy · upper |  | 0,55 | 0.554 |  | new: not in the thesis yet; earlier segments without loops, the high cases left out (the rule at Maass's scale) |
+| III-1001.35 | recall.ecg.ablated.all · lower |  | 0,48 | 0.476 |  | new: not in the thesis yet; earlier segments without loops, every case |
+| III-1001.36 | recall.ecg.ablated.all · upper |  | 0,81 | 0.806 |  | new: not in the thesis yet; earlier segments without loops, every case |
 | III-1002 | sim.batch.ecg.diff | 0 | 0 | 0 |  | stacked against plain |
 | III-1003 | sim.batch.ecg.n | 42.945 | 49.458 | 49458 | changed | (seed, beat) pairs: 16,486 beats x 3 seeds |
 | III-1004 | sim.batch.maass.diff | 0 | 0 | 0 |  | stacked against plain |
@@ -1198,22 +1242,4 @@
 
 ## Problems
 
-- III-0069: the thesis's key cv.A1.11.meanrank names a configuration that is no longer at any of these ranks of A1; no value is written under it
-- III-0070: the thesis's key cv.A1.11.macro names a configuration that is no longer at any of these ranks of A1; no value is written under it
-- III-0071: the thesis's key cv.A1.11.sveb names a configuration that is no longer at any of these ranks of A1; no value is written under it
-- III-0073: the thesis's key cv.A1.12.meanrank names a configuration that is no longer at any of these ranks of A1; no value is written under it
-- III-0074: the thesis's key cv.A1.12.macro names a configuration that is no longer at any of these ranks of A1; no value is written under it
-- III-0075: the thesis's key cv.A1.12.sveb names a configuration that is no longer at any of these ranks of A1; no value is written under it
-- III-0107: the thesis's key cv.Q1.11.meanrank names a configuration that is no longer at any of these ranks of Q1; no value is written under it
-- III-0108: the thesis's key cv.Q1.11.macro names a configuration that is no longer at any of these ranks of Q1; no value is written under it
-- III-0109: the thesis's key cv.Q1.11.sveb names a configuration that is no longer at any of these ranks of Q1; no value is written under it
-- III-0111: the thesis's key cv.Q1.23.meanrank names a configuration that is no longer at any of these ranks of Q1; no value is written under it
-- III-0112: the thesis's key cv.Q1.23.macro names a configuration that is no longer at any of these ranks of Q1; no value is written under it
-- III-0113: the thesis's key cv.Q1.23.sveb names a configuration that is no longer at any of these ranks of Q1; no value is written under it
-- III-0115: the thesis's key cv.Q1.12.meanrank names a configuration that is no longer at any of these ranks of Q1; no value is written under it
-- III-0116: the thesis's key cv.Q1.12.macro names a configuration that is no longer at any of these ranks of Q1; no value is written under it
-- III-0117: the thesis's key cv.Q1.12.sveb names a configuration that is no longer at any of these ranks of Q1; no value is written under it
-- III-0357: the thesis's key cv.A1.11.veb names a configuration that is no longer at any of these ranks of A1; no value is written under it
-- III-0358: the thesis's key cv.B1.11.veb names a configuration that is no longer at any of these ranks of B1; no value is written under it
-- III-0363: the thesis's key cv.A1.11.n names a configuration that is no longer at any of these ranks of A1; no value is written under it
-- III-0364: the thesis's key cv.B1.11.n names a configuration that is no longer at any of these ranks of B1; no value is written under it
+- none

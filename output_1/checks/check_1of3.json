@@ -1,7 +1,7 @@
 {
  "frontends_vs_authors": {
   "ok": true,
-  "session": "20261205_182734",
+  "session": "20261206_012056",
   "beats": 16,
   "morph-standard-latency/final": "same",
   "morph-standard-latency/cv-r1f1": "same",
@@ -22,7 +22,7 @@
  },
  "encoding_alignment_morph": {
   "ok": true,
-  "session": "20261205_182734",
+  "session": "20261206_012056",
   "final/DS1": "0 of 200 beats differ",
   "final/DS2": "0 of 200 beats differ",
   "cv-r1f1/DS1": "0 of 200 beats differ"
@@ -35,13 +35,13 @@
  },
  "picks_hand_example": {
   "ok": true,
-  "session": "20261205_182734",
+  "session": "20261206_012056",
   "pick_a": 11,
   "pick_b": 3
  },
  "brian2_paper_liquid": {
   "ok": true,
-  "session": "20261205_182734",
+  "session": "20261206_012056",
   "beats": 3,
   "spikes": 18622,
   "worst_open_loop_diff": 8.881784197001252e-16,
@@ -49,17 +49,17 @@
  },
  "fast_path": {
   "ok": true,
-  "session": "20261205_182734",
+  "session": "20261206_012056",
   "paper": true,
   "maass": true
  },
  "folds_and_order_match_authors": {
   "ok": true,
-  "session": "20261205_182734"
+  "session": "20261206_012056"
  },
  "class_counts_table_3_2": {
   "ok": true,
-  "session": "20261205_182734",
+  "session": "20261206_012056",
   "DS1": [
    45827,
    943,
@@ -82,5 +82,11 @@
   "final/DS1": "0 of 3000 beats differ",
   "final/DS2": "0 of 3000 beats differ",
   "cv-r1f1/DS1": "0 of 3000 beats differ"
+ },
+ "controls_without_loops": {
+  "ok": true,
+  "session": "20261206_012056",
+  "paper": "parent 157 synapses, control 155 (stored exact minimum); neurons and input identical: True; kept synapses as the parent's: True; no loop: True; every removed synapse closes a loop: True; window counts differing from the parent with the removed synapses at 0: 0.00e+00",
+  "maass": "parent 620 synapses, control 504 (stored exact minimum); neurons and input identical: True; kept synapses as the parent's: True; no loop: True; every removed synapse closes a loop: True; window counts differing from the parent with the removed synapses at 0: 0.00e+00"
  }
 }

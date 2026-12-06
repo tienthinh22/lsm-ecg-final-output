@@ -1,12 +1,12 @@
-# Status (2026-12-05T18:51:59+00:00 UTC, session 20261205_182734)
+# Status (2026-12-06T04:04:14+00:00 UTC, session 20261206_012056)
 
 ready = can run now on that share's machine; waiting = needs other work first.
 
 | share | jobs | done | ready | waiting |
 |---|---|---|---|---|
 | 1/3 | 207 | 207 | 0 | 0 |
-| 2/3 | 207 | 196 | 9 | 2 |
-| 3/3 | 208 | 178 | 22 | 8 |
+| 2/3 | 207 | 175 | 30 | 2 |
+| 3/3 | 208 | 164 | 36 | 8 |
 | ANY | 5 | 5 | 0 | 0 |
 - share 2/3 waiting: refit/P2/morph-robust-multi/from30s <- P2/morph-robust-multi/final
 - share 2/3 waiting: refit/P2/morph-robust-multi/no201 <- P2/morph-robust-multi/final

@@ -11,16 +11,16 @@
  {
   "share": "2/3",
   "jobs": 207,
-  "done": 196,
-  "ready": 9,
+  "done": 175,
+  "ready": 30,
   "waiting": 2,
   "ready_examples": [
-   "P2/morph-robust-multi/final",
-   "M2/morph-robust-multi/cv-r1f2",
-   "M2/morph-robust-multi/cv-r2f1",
-   "M2/morph-robust-multi/cv-r2f4",
-   "M2/morph-robust-multi/cv-r3f3",
-   "Q2/morph-standard-multi/cv-r1f2"
+   "B2/morph-robust-multi/cv-r1f2",
+   "B2/morph-robust-multi/cv-r2f1",
+   "B2/morph-robust-multi/cv-r2f4",
+   "B2/morph-robust-multi/cv-r3f3",
+   "B2/median-robust-multi/cv-r1f2",
+   "B2/median-robust-multi/cv-r2f1"
   ],
   "waiting_examples": [
    "refit/P2/morph-robust-multi/from30s <- P2/morph-robust-multi/final",
@@ -30,16 +30,16 @@
  {
   "share": "3/3",
   "jobs": 208,
-  "done": 178,
-  "ready": 22,
+  "done": 164,
+  "ready": 36,
   "waiting": 8,
   "ready_examples": [
    "B2/morph-robust-multi/final",
-   "B2/median-robust-multi/final",
-   "M2/morph-robust-multi/final",
-   "M2/morph-robust-multi/cv-r1f3",
-   "M2/morph-robust-multi/cv-r2f2",
-   "M2/morph-robust-multi/cv-r3f1"
+   "B2/morph-robust-multi/cv-r1f3",
+   "B2/morph-robust-multi/cv-r2f2",
+   "B2/morph-robust-multi/cv-r3f1",
+   "B2/morph-robust-multi/cv-r3f4",
+   "B2/median-robust-multi/final"
   ],
   "waiting_examples": [
    "refit/B2/morph-robust-multi/no201 <- B2/morph-robust-multi/final",

@@ -1,164 +1,4 @@
 {
- "median-robust-multi": {
-  "segments": 4,
-  "segment_ms": 250.0,
-  "train": 1000,
-  "test": 500,
-  "seeds": {
-   "2026": {
-    "on": {
-     "accuracy_per_segment_oldest_first": [
-      0.952,
-      0.654,
-      0.682,
-      0.992
-     ],
-     "rate_hz": 3.14399012345679
-    },
-    "off": {
-     "accuracy_per_segment_oldest_first": [
-      0.484,
-      0.492,
-      0.614,
-      0.998
-     ],
-     "rate_hz": 1.3807407407407408
-    }
-   },
-   "69": {
-    "on": {
-     "accuracy_per_segment_oldest_first": [
-      0.804,
-      0.684,
-      0.874,
-      1.0
-     ],
-     "rate_hz": 3.071540740740741
-    },
-    "off": {
-     "accuracy_per_segment_oldest_first": [
-      0.47,
-      0.514,
-      0.996,
-      1.0
-     ],
-     "rate_hz": 1.2695506172839506
-    }
-   },
-   "420": {
-    "on": {
-     "accuracy_per_segment_oldest_first": [
-      0.682,
-      0.632,
-      0.856,
-      0.994
-     ],
-     "rate_hz": 3.035935802469136
-    },
-    "off": {
-     "accuracy_per_segment_oldest_first": [
-      0.506,
-      0.524,
-      0.874,
-      1.0
-     ],
-     "rate_hz": 0.8663456790123457
-    }
-   }
-  },
-  "maass_scale": {
-   "2026": {
-    "g": 4.83286393763682,
-    "input_size": 0.12,
-    "on": {
-     "accuracy_per_segment_oldest_first": [
-      0.708,
-      1.0,
-      0.844,
-      1.0
-     ],
-     "rate_hz": 4.90201975308642
-    },
-    "off": {
-     "accuracy_per_segment_oldest_first": [
-      0.526,
-      0.514,
-      0.49,
-      1.0
-     ],
-     "rate_hz": 2.4326172839506173
-    }
-   },
-   "69": {
-    "g": 4.852865690499893,
-    "input_size": 0.12,
-    "on": {
-     "accuracy_per_segment_oldest_first": [
-      0.818,
-      0.966,
-      0.638,
-      0.986
-     ],
-     "rate_hz": 4.617856790123457
-    },
-    "off": {
-     "accuracy_per_segment_oldest_first": [
-      0.522,
-      0.878,
-      0.492,
-      0.982
-     ],
-     "rate_hz": 2.178498765432099
-    }
-   },
-   "420": {
-    "g": 4.728350668578601,
-    "input_size": 0.12,
-    "on": {
-     "accuracy_per_segment_oldest_first": [
-      0.574,
-      0.782,
-      0.99,
-      0.996
-     ],
-     "rate_hz": 4.7334962962962965
-    },
-    "off": {
-     "accuracy_per_segment_oldest_first": [
-      0.53,
-      0.502,
-      0.7,
-      0.996
-     ],
-     "rate_hz": 2.2425185185185184
-    }
-   }
-  },
-  "m1_settings": {
-   "2026": {
-    "g": 3.6443148688046656,
-    "input_size": 0.005488288001166561,
-    "target_rate_hz": 3.165095198135198,
-    "template_rate_hz": 2.440257326058528,
-    "bisection_rate_hz": 3.169814814814815
-   },
-   "69": {
-    "g": 3.6443148688046656,
-    "input_size": 0.005488288001166561,
-    "target_rate_hz": 3.0667613986013986,
-    "template_rate_hz": 2.362463342438392,
-    "bisection_rate_hz": 3.0757777777777777
-   },
-   "420": {
-    "g": 3.6443148688046656,
-    "input_size": 0.005488288001166561,
-    "target_rate_hz": 3.108570815850816,
-    "template_rate_hz": 2.1436478263474275,
-    "bisection_rate_hz": 3.0467037037037037
-   }
-  },
-  "front_end": "median-robust-multi"
- },
  "morph-robust-multi": {
   "segments": 4,
   "segment_ms": 250.0,
@@ -177,12 +17,12 @@
     },
     "off": {
      "accuracy_per_segment_oldest_first": [
-      0.498,
-      0.518,
-      0.508,
+      0.59,
+      0.554,
+      0.626,
       1.0
      ],
-     "rate_hz": 1.9321580246913581
+     "rate_hz": 2.471520987654321
     }
    },
    "69": {
@@ -197,12 +37,12 @@
     },
     "off": {
      "accuracy_per_segment_oldest_first": [
-      0.498,
-      0.476,
+      0.574,
       0.554,
+      0.638,
       1.0
      ],
-     "rate_hz": 1.9294271604938271
+     "rate_hz": 2.403649382716049
     }
    },
    "420": {
@@ -217,12 +57,12 @@
     },
     "off": {
      "accuracy_per_segment_oldest_first": [
-      0.52,
-      0.51,
+      0.78,
       0.806,
+      0.772,
       1.0
      ],
-     "rate_hz": 1.5347259259259258
+     "rate_hz": 2.141604938271605
     }
    }
   },
@@ -241,12 +81,12 @@
     },
     "off": {
      "accuracy_per_segment_oldest_first": [
-      0.526,
-      0.514,
-      0.49,
+      0.994,
+      1.0,
+      0.884,
       1.0
      ],
-     "rate_hz": 2.4326172839506173
+     "rate_hz": 3.7950666666666666
     }
    },
    "69": {
@@ -263,12 +103,12 @@
     },
     "off": {
      "accuracy_per_segment_oldest_first": [
-      0.522,
-      0.878,
-      0.492,
-      0.982
+      0.952,
+      0.968,
+      0.704,
+      0.98
      ],
-     "rate_hz": 2.178498765432099
+     "rate_hz": 3.633698765432099
     }
    },
    "420": {
@@ -285,12 +125,12 @@
     },
     "off": {
      "accuracy_per_segment_oldest_first": [
-      0.53,
-      0.502,
-      0.7,
+      0.508,
+      0.75,
+      0.994,
       0.996
      ],
-     "rate_hz": 2.2425185185185184
+     "rate_hz": 3.5033777777777777
     }
    }
   },
